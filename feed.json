@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-29T13:14:27.168Z",
+  "generatedAt": "2026-11-29T20:58:40.879Z",
   "duck": {
     "route": "shikoku-88",
     "routeName": "Shikoku Henro",
@@ -13,7 +13,8 @@
     "progress": 1,
     "kmFromStart": 1200,
     "totalKm": 1200,
-    "daysOnRoute": 123
+    "daysOnRoute": 123,
+    "stageNameJa": "高野山奥之院"
   },
   "entries": [
     {
@@ -32,9 +33,8 @@
       ],
       "ageDays": 0,
       "weather": "clear, 1°C",
-      "kmFromStart": 9,
-      "kmSinceLastEntry": 0,
-      "heardId": "e38eeb6c"
+      "heardId": "e38eeb6c",
+      "stageNameJa": "高野山奥之院"
     },
     {
       "date": "2026-11-28",
@@ -52,9 +52,8 @@
       ],
       "ageDays": 1,
       "weather": "overcast, 6°C",
-      "kmFromStart": 9,
-      "kmSinceLastEntry": 0,
-      "heardId": "9733cfa8"
+      "heardId": "9733cfa8",
+      "stageNameJa": "高野山奥之院"
     },
     {
       "date": "2026-11-27",
@@ -72,9 +71,8 @@
       ],
       "ageDays": 2,
       "weather": "rain, 11°C",
-      "kmFromStart": 9,
-      "kmSinceLastEntry": 0,
-      "heardId": "89d3ff33"
+      "heardId": "89d3ff33",
+      "stageNameJa": "高野山奥之院"
     },
     {
       "date": "2026-11-26",
@@ -92,9 +90,8 @@
       ],
       "ageDays": 3,
       "weather": "overcast, 7°C",
-      "kmFromStart": 9,
-      "kmSinceLastEntry": 0,
-      "heardId": "bfc04861"
+      "heardId": "bfc04861",
+      "stageNameJa": "高野山奥之院"
     },
     {
       "date": "2026-11-25",
@@ -112,9 +109,8 @@
       ],
       "ageDays": 4,
       "weather": "clear, -2°C",
-      "kmFromStart": 9,
-      "kmSinceLastEntry": 0,
-      "heardId": "9276c79b"
+      "heardId": "9276c79b",
+      "stageNameJa": "高野山奥之院"
     },
     {
       "date": "2026-11-24",
@@ -132,9 +128,8 @@
       ],
       "ageDays": 5,
       "weather": "overcast, 2°C",
-      "kmFromStart": 9,
-      "kmSinceLastEntry": 0,
-      "heardId": "4b3eb9a5"
+      "heardId": "4b3eb9a5",
+      "stageNameJa": "高野山奥之院"
     },
     {
       "date": "2026-11-23",
@@ -152,9 +147,8 @@
       ],
       "ageDays": 6,
       "weather": "overcast, 6°C",
-      "kmFromStart": 9,
-      "kmSinceLastEntry": 0,
-      "heardId": "5b44687f"
+      "heardId": "5b44687f",
+      "stageNameJa": "高野山奥之院"
     },
     {
       "date": "2026-11-20",
@@ -172,9 +166,8 @@
       ],
       "ageDays": 9,
       "weather": "overcast, 2°C",
-      "kmFromStart": 9,
-      "kmSinceLastEntry": 0,
-      "heardId": "b84d2cdf"
+      "heardId": "b84d2cdf",
+      "stageNameJa": "高野山奥之院"
     },
     {
       "date": "2026-11-19",
@@ -192,9 +185,8 @@
       ],
       "ageDays": 10,
       "weather": "overcast, 3°C",
-      "kmFromStart": 9,
-      "kmSinceLastEntry": 0,
-      "heardId": "823dd461"
+      "heardId": "823dd461",
+      "stageNameJa": "高野山奥之院"
     },
     {
       "date": "2026-11-18",
@@ -212,9 +204,8 @@
       ],
       "ageDays": 11,
       "weather": "light rain, 9°C",
-      "kmFromStart": 9,
-      "kmSinceLastEntry": 0,
-      "heardId": "9c9f4d8b"
+      "heardId": "9c9f4d8b",
+      "stageNameJa": "高野山奥之院"
     },
     {
       "date": "2026-11-17",
@@ -232,9 +223,8 @@
       ],
       "ageDays": 12,
       "weather": "light rain, 9°C",
-      "kmFromStart": 9,
-      "kmSinceLastEntry": 0,
-      "heardId": "e438da2a"
+      "heardId": "e438da2a",
+      "stageNameJa": "高野山奥之院"
     },
     {
       "date": "2026-11-16",
@@ -252,9 +242,8 @@
       ],
       "ageDays": 13,
       "weather": "overcast, 6°C",
-      "kmFromStart": 9,
-      "kmSinceLastEntry": 0,
-      "heardId": "808ead58"
+      "heardId": "808ead58",
+      "stageNameJa": "高野山奥之院"
     },
     {
       "date": "2026-11-15",
@@ -272,9 +261,8 @@
       ],
       "ageDays": 14,
       "weather": "overcast, 9°C",
-      "kmFromStart": 9,
-      "kmSinceLastEntry": 0,
-      "heardId": "e7ef287f"
+      "heardId": "e7ef287f",
+      "stageNameJa": "高野山奥之院"
     },
     {
       "date": "2026-11-13",
@@ -292,9 +280,8 @@
       ],
       "ageDays": 16,
       "weather": "overcast, 10°C",
-      "kmFromStart": 9,
-      "kmSinceLastEntry": 0,
-      "heardId": "7891ce72"
+      "heardId": "7891ce72",
+      "stageNameJa": "高野山奥之院"
     },
     {
       "date": "2026-11-12",
@@ -312,9 +299,8 @@
       ],
       "ageDays": 17,
       "weather": "clear, 10°C",
-      "kmFromStart": 9,
-      "kmSinceLastEntry": 0,
-      "heardId": "6e063062"
+      "heardId": "6e063062",
+      "stageNameJa": "高野山奥之院"
     },
     {
       "date": "2026-11-11",
@@ -332,9 +318,8 @@
       ],
       "ageDays": 18,
       "weather": "clear, 6°C",
-      "kmFromStart": 9,
-      "kmSinceLastEntry": 0,
-      "heardId": "025a3a07"
+      "heardId": "025a3a07",
+      "stageNameJa": "高野山奥之院"
     },
     {
       "date": "2026-11-10",
@@ -352,9 +337,8 @@
       ],
       "ageDays": 19,
       "weather": "clear, 3°C",
-      "kmFromStart": 9,
-      "kmSinceLastEntry": 0,
-      "heardId": "c78aff55"
+      "heardId": "c78aff55",
+      "stageNameJa": "高野山奥之院"
     },
     {
       "date": "2026-11-09",
@@ -372,9 +356,8 @@
       ],
       "ageDays": 20,
       "weather": "overcast, 8°C",
-      "kmFromStart": 9,
-      "kmSinceLastEntry": 0,
-      "heardId": "c0a43b3b"
+      "heardId": "c0a43b3b",
+      "stageNameJa": "高野山奥之院"
     },
     {
       "date": "2026-11-08",
@@ -392,9 +375,8 @@
       ],
       "ageDays": 21,
       "weather": "clear, 6°C",
-      "kmFromStart": 9,
-      "kmSinceLastEntry": 0,
-      "heardId": "8751023e"
+      "heardId": "8751023e",
+      "stageNameJa": "高野山奥之院"
     },
     {
       "date": "2026-11-07",
@@ -412,9 +394,8 @@
       ],
       "ageDays": 22,
       "weather": "clear, 5°C",
-      "kmFromStart": 9,
-      "kmSinceLastEntry": 0,
-      "heardId": "bd52a143"
+      "heardId": "bd52a143",
+      "stageNameJa": "高野山奥之院"
     },
     {
       "date": "2026-11-06",
@@ -432,9 +413,8 @@
       ],
       "ageDays": 23,
       "weather": "overcast, 9°C",
-      "kmFromStart": 9,
-      "kmSinceLastEntry": 0,
-      "heardId": "20ed645e"
+      "heardId": "20ed645e",
+      "stageNameJa": "高野山奥之院"
     },
     {
       "date": "2026-11-05",
@@ -452,9 +432,8 @@
       ],
       "ageDays": 24,
       "weather": "overcast, 15°C",
-      "kmFromStart": 9,
-      "kmSinceLastEntry": 0,
-      "heardId": "7e64ea85"
+      "heardId": "7e64ea85",
+      "stageNameJa": "高野山奥之院"
     },
     {
       "date": "2026-11-04",
@@ -472,9 +451,8 @@
       ],
       "ageDays": 25,
       "weather": "overcast, 11°C",
-      "kmFromStart": 9,
-      "kmSinceLastEntry": 0,
-      "heardId": "4346d1f7"
+      "heardId": "4346d1f7",
+      "stageNameJa": "高野山奥之院"
     },
     {
       "date": "2026-11-03",
@@ -492,9 +470,8 @@
       ],
       "ageDays": 26,
       "weather": "clear, 9°C",
-      "kmFromStart": 9,
-      "kmSinceLastEntry": 0,
-      "heardId": "a8f760c3"
+      "heardId": "a8f760c3",
+      "stageNameJa": "高野山奥之院"
     },
     {
       "date": "2026-11-02",
@@ -512,9 +489,8 @@
       ],
       "ageDays": 27,
       "weather": "overcast, 10°C",
-      "kmFromStart": 9,
-      "kmSinceLastEntry": 0,
-      "heardId": "79478677"
+      "heardId": "79478677",
+      "stageNameJa": "高野山奥之院"
     },
     {
       "date": "2026-10-31",
@@ -532,9 +508,8 @@
       ],
       "ageDays": 29,
       "weather": "clear, 9°C",
-      "kmFromStart": 9,
-      "kmSinceLastEntry": 0,
-      "heardId": "dedac9a9"
+      "heardId": "dedac9a9",
+      "stageNameJa": "高野山奥之院"
     },
     {
       "date": "2026-10-30",
@@ -552,9 +527,8 @@
       ],
       "ageDays": 30,
       "weather": "rain, 14°C",
-      "kmFromStart": 9,
-      "kmSinceLastEntry": 0,
-      "heardId": "69da3eba"
+      "heardId": "69da3eba",
+      "stageNameJa": "高野山奥之院"
     },
     {
       "date": "2026-10-29",
@@ -572,9 +546,8 @@
       ],
       "ageDays": 31,
       "weather": "overcast, 12°C",
-      "kmFromStart": 9,
-      "kmSinceLastEntry": 0,
-      "heardId": "9bd2460d"
+      "heardId": "9bd2460d",
+      "stageNameJa": "高野山奥之院"
     },
     {
       "date": "2026-10-28",
@@ -592,9 +565,8 @@
       ],
       "ageDays": 32,
       "weather": "clear, 6°C",
-      "kmFromStart": 9,
-      "kmSinceLastEntry": 0,
-      "heardId": "bed76e51"
+      "heardId": "bed76e51",
+      "stageNameJa": "高野山奥之院"
     },
     {
       "date": "2026-10-27",
@@ -612,9 +584,8 @@
       ],
       "ageDays": 33,
       "weather": "overcast, 13°C",
-      "kmFromStart": 9,
-      "kmSinceLastEntry": 0,
-      "heardId": "65c82e6a"
+      "heardId": "65c82e6a",
+      "stageNameJa": "高野山奥之院"
     },
     {
       "date": "2026-10-26",
@@ -632,9 +603,8 @@
       ],
       "ageDays": 34,
       "weather": "light rain, 16°C",
-      "kmFromStart": 9,
-      "kmSinceLastEntry": 0,
-      "heardId": "fcc013ad"
+      "heardId": "fcc013ad",
+      "stageNameJa": "高野山奥之院"
     },
     {
       "date": "2026-10-25",
@@ -652,9 +622,8 @@
       ],
       "ageDays": 35,
       "weather": "overcast, 15°C",
-      "kmFromStart": 9,
-      "kmSinceLastEntry": 0,
-      "heardId": "d71b4c44"
+      "heardId": "d71b4c44",
+      "stageNameJa": "高野山奥之院"
     },
     {
       "date": "2026-10-24",
@@ -672,9 +641,8 @@
       ],
       "ageDays": 36,
       "weather": "overcast, 19°C",
-      "kmFromStart": 9,
-      "kmSinceLastEntry": 0,
-      "heardId": "ce988f4e"
+      "heardId": "ce988f4e",
+      "stageNameJa": "高野山奥之院"
     },
     {
       "date": "2026-10-23",
@@ -692,9 +660,8 @@
       ],
       "ageDays": 37,
       "weather": "overcast, 17°C",
-      "kmFromStart": 9,
-      "kmSinceLastEntry": 0,
-      "heardId": "1e35cfa0"
+      "heardId": "1e35cfa0",
+      "stageNameJa": "高野山奥之院"
     },
     {
       "date": "2026-10-22",
@@ -712,9 +679,8 @@
       ],
       "ageDays": 38,
       "weather": "overcast, 10°C",
-      "kmFromStart": 9,
-      "kmSinceLastEntry": 0,
-      "heardId": "c5919739"
+      "heardId": "c5919739",
+      "stageNameJa": "高野山奥之院"
     },
     {
       "date": "2026-10-21",
@@ -732,9 +698,8 @@
       ],
       "ageDays": 39,
       "weather": "light rain, 15°C",
-      "kmFromStart": 9,
-      "kmSinceLastEntry": 0,
-      "heardId": "c43ed78c"
+      "heardId": "c43ed78c",
+      "stageNameJa": "高野山奥之院"
     },
     {
       "date": "2026-10-20",
@@ -752,9 +717,8 @@
       ],
       "ageDays": 40,
       "weather": "overcast, 19°C",
-      "kmFromStart": 9,
-      "kmSinceLastEntry": 0,
-      "heardId": "f405c026"
+      "heardId": "f405c026",
+      "stageNameJa": "高野山奥之院"
     },
     {
       "date": "2026-10-19",
@@ -772,9 +736,8 @@
       ],
       "ageDays": 41,
       "weather": "light rain, 18°C",
-      "kmFromStart": 9,
-      "kmSinceLastEntry": 0,
-      "heardId": "556d9b07"
+      "heardId": "556d9b07",
+      "stageNameJa": "高野山奥之院"
     },
     {
       "date": "2026-10-17",
@@ -792,9 +755,8 @@
       ],
       "ageDays": 43,
       "weather": "clear, 12°C",
-      "kmFromStart": 9,
-      "kmSinceLastEntry": 0,
-      "heardId": "d32d4fb5"
+      "heardId": "d32d4fb5",
+      "stageNameJa": "高野山奥之院"
     },
     {
       "date": "2026-10-16",
@@ -812,9 +774,8 @@
       ],
       "ageDays": 44,
       "weather": "overcast, 14°C",
-      "kmFromStart": 9,
-      "kmSinceLastEntry": 0,
-      "heardId": "c4703785"
+      "heardId": "c4703785",
+      "stageNameJa": "高野山奥之院"
     },
     {
       "date": "2026-10-15",
@@ -832,9 +793,8 @@
       ],
       "ageDays": 45,
       "weather": "clear, 11°C",
-      "kmFromStart": 9,
-      "kmSinceLastEntry": 0,
-      "heardId": "ce84d223"
+      "heardId": "ce84d223",
+      "stageNameJa": "高野山奥之院"
     },
     {
       "date": "2026-10-14",
@@ -852,9 +812,8 @@
       ],
       "ageDays": 46,
       "weather": "overcast, 12°C",
-      "kmFromStart": 9,
-      "kmSinceLastEntry": 0,
-      "heardId": "eedaee4f"
+      "heardId": "eedaee4f",
+      "stageNameJa": "高野山奥之院"
     },
     {
       "date": "2026-10-13",
@@ -872,9 +831,8 @@
       ],
       "ageDays": 47,
       "weather": "overcast, 17°C",
-      "kmFromStart": 9,
-      "kmSinceLastEntry": 0,
-      "heardId": "6f30cdc4"
+      "heardId": "6f30cdc4",
+      "stageNameJa": "高野山奥之院"
     },
     {
       "date": "2026-10-12",
@@ -892,9 +850,8 @@
       ],
       "ageDays": 48,
       "weather": "overcast, 15°C",
-      "kmFromStart": 9,
-      "kmSinceLastEntry": 0,
-      "heardId": "bb269541"
+      "heardId": "bb269541",
+      "stageNameJa": "高野山奥之院"
     },
     {
       "date": "2026-10-11",
@@ -912,9 +869,8 @@
       ],
       "ageDays": 49,
       "weather": "clear, 14°C",
-      "kmFromStart": 9,
-      "kmSinceLastEntry": 0,
-      "heardId": "b81725bb"
+      "heardId": "b81725bb",
+      "stageNameJa": "高野山奥之院"
     },
     {
       "date": "2026-10-10",
@@ -932,9 +888,8 @@
       ],
       "ageDays": 50,
       "weather": "clear, 14°C",
-      "kmFromStart": 9,
-      "kmSinceLastEntry": 0,
-      "heardId": "fb06dd81"
+      "heardId": "fb06dd81",
+      "stageNameJa": "高野山奥之院"
     },
     {
       "date": "2026-10-09",
@@ -952,9 +907,8 @@
       ],
       "ageDays": 51,
       "weather": "clear, 15°C",
-      "kmFromStart": 9,
-      "kmSinceLastEntry": 0,
-      "heardId": "3f5be530"
+      "heardId": "3f5be530",
+      "stageNameJa": "高野山奥之院"
     },
     {
       "date": "2026-10-08",
@@ -972,9 +926,8 @@
       ],
       "ageDays": 52,
       "weather": "clear, 15°C",
-      "kmFromStart": 9,
-      "kmSinceLastEntry": 0,
-      "heardId": "690b4957"
+      "heardId": "690b4957",
+      "stageNameJa": "高野山奥之院"
     },
     {
       "date": "2026-10-07",
@@ -992,9 +945,8 @@
       ],
       "ageDays": 53,
       "weather": "clear, 11°C",
-      "kmFromStart": 9,
-      "kmSinceLastEntry": 0,
-      "heardId": "c1925d11"
+      "heardId": "c1925d11",
+      "stageNameJa": "高野山奥之院"
     },
     {
       "date": "2026-10-06",
@@ -1012,9 +964,8 @@
       ],
       "ageDays": 54,
       "weather": "clear, 13°C",
-      "kmFromStart": 9,
-      "kmSinceLastEntry": 0,
-      "heardId": "a2da3cac"
+      "heardId": "a2da3cac",
+      "stageNameJa": "高野山奥之院"
     },
     {
       "date": "2026-10-05",
@@ -1032,9 +983,8 @@
       ],
       "ageDays": 55,
       "weather": "light rain, 15°C",
-      "kmFromStart": 9,
-      "kmSinceLastEntry": 0,
-      "heardId": "f0551114"
+      "heardId": "f0551114",
+      "stageNameJa": "高野山奥之院"
     },
     {
       "date": "2026-10-02",
@@ -1052,9 +1002,8 @@
       ],
       "ageDays": 58,
       "weather": "overcast, 13°C",
-      "kmFromStart": 9,
-      "kmSinceLastEntry": 0,
-      "heardId": "0db50bb2"
+      "heardId": "0db50bb2",
+      "stageNameJa": "高野山奥之院"
     },
     {
       "date": "2026-10-01",
@@ -1072,9 +1021,8 @@
       ],
       "ageDays": 59,
       "weather": "clear, 16°C",
-      "kmFromStart": 9,
-      "kmSinceLastEntry": 0,
-      "heardId": "5d975528"
+      "heardId": "5d975528",
+      "stageNameJa": "高野山奥之院"
     },
     {
       "date": "2026-09-30",
@@ -1092,9 +1040,8 @@
       ],
       "ageDays": 60,
       "weather": "overcast, 16°C",
-      "kmFromStart": 9,
-      "kmSinceLastEntry": 0,
-      "heardId": "260f8317"
+      "heardId": "260f8317",
+      "stageNameJa": "高野山奥之院"
     },
     {
       "date": "2026-09-29",
@@ -1112,9 +1059,8 @@
       ],
       "ageDays": 61,
       "weather": "rain, 14°C",
-      "kmFromStart": 9,
-      "kmSinceLastEntry": 0,
-      "heardId": "512303ba"
+      "heardId": "512303ba",
+      "stageNameJa": "高野山奥之院"
     },
     {
       "date": "2026-09-28",
@@ -1132,9 +1078,8 @@
       ],
       "ageDays": 62,
       "weather": "light rain, 18°C",
-      "kmFromStart": 9,
-      "kmSinceLastEntry": 0,
-      "heardId": "a92237d3"
+      "heardId": "a92237d3",
+      "stageNameJa": "高野山奥之院"
     },
     {
       "date": "2026-09-27",
@@ -1152,9 +1097,8 @@
       ],
       "ageDays": 63,
       "weather": "overcast, 18°C",
-      "kmFromStart": 9,
-      "kmSinceLastEntry": 0,
-      "heardId": "51c17145"
+      "heardId": "51c17145",
+      "stageNameJa": "高野山奥之院"
     },
     {
       "date": "2026-09-26",
@@ -1172,9 +1116,8 @@
       ],
       "ageDays": 64,
       "weather": "light rain, 18°C",
-      "kmFromStart": 9,
-      "kmSinceLastEntry": 0,
-      "heardId": "e375e26c"
+      "heardId": "e375e26c",
+      "stageNameJa": "高野山奥之院"
     },
     {
       "date": "2026-09-25",
@@ -1192,9 +1135,8 @@
       ],
       "ageDays": 65,
       "weather": "overcast, 18°C",
-      "kmFromStart": 9,
-      "kmSinceLastEntry": 0,
-      "heardId": "6ef84d30"
+      "heardId": "6ef84d30",
+      "stageNameJa": "高野山奥之院"
     },
     {
       "date": "2026-09-24",
@@ -1212,9 +1154,8 @@
       ],
       "ageDays": 66,
       "weather": "clear, 16°C",
-      "kmFromStart": 9,
-      "kmSinceLastEntry": 0,
-      "heardId": "84133563"
+      "heardId": "84133563",
+      "stageNameJa": "高野山奥之院"
     },
     {
       "date": "2026-09-23",
@@ -1232,9 +1173,8 @@
       ],
       "ageDays": 67,
       "weather": "light rain, 18°C",
-      "kmFromStart": 9,
-      "kmSinceLastEntry": 0,
-      "heardId": "e2b1c7c0"
+      "heardId": "e2b1c7c0",
+      "stageNameJa": "高野山奥之院"
     },
     {
       "date": "2026-09-22",
@@ -1252,9 +1192,8 @@
       ],
       "ageDays": 68,
       "weather": "overcast, 16°C",
-      "kmFromStart": 9,
-      "kmSinceLastEntry": 0,
-      "heardId": "b04e2719"
+      "heardId": "b04e2719",
+      "stageNameJa": "高野山奥之院"
     },
     {
       "date": "2026-09-21",
@@ -1272,9 +1211,8 @@
       ],
       "ageDays": 69,
       "weather": "overcast, 17°C",
-      "kmFromStart": 9,
-      "kmSinceLastEntry": 0,
-      "heardId": "944c852e"
+      "heardId": "944c852e",
+      "stageNameJa": "高野山奥之院"
     },
     {
       "date": "2026-09-20",
@@ -1292,9 +1230,8 @@
       ],
       "ageDays": 70,
       "weather": "overcast, 18°C",
-      "kmFromStart": 9,
-      "kmSinceLastEntry": 0,
-      "heardId": "6425ab60"
+      "heardId": "6425ab60",
+      "stageNameJa": "高野山奥之院"
     },
     {
       "date": "2026-09-19",
@@ -1312,9 +1249,8 @@
       ],
       "ageDays": 71,
       "weather": "light rain, 19°C",
-      "kmFromStart": 9,
-      "kmSinceLastEntry": 0,
-      "heardId": "c344fbf4"
+      "heardId": "c344fbf4",
+      "stageNameJa": "高野山奥之院"
     },
     {
       "date": "2026-09-18",
@@ -1332,9 +1268,8 @@
       ],
       "ageDays": 72,
       "weather": "overcast, 19°C",
-      "kmFromStart": 9,
-      "kmSinceLastEntry": 0,
-      "heardId": "361b6226"
+      "heardId": "361b6226",
+      "stageNameJa": "高野山奥之院"
     },
     {
       "date": "2026-09-17",
@@ -1352,9 +1287,8 @@
       ],
       "ageDays": 73,
       "weather": "overcast, 18°C",
-      "kmFromStart": 9,
-      "kmSinceLastEntry": 0,
-      "heardId": "dfb4ded4"
+      "heardId": "dfb4ded4",
+      "stageNameJa": "高野山奥之院"
     },
     {
       "date": "2026-09-16",
@@ -1372,9 +1306,8 @@
       ],
       "ageDays": 74,
       "weather": "overcast, 17°C",
-      "kmFromStart": 9,
-      "kmSinceLastEntry": 0,
-      "heardId": "ea44e98e"
+      "heardId": "ea44e98e",
+      "stageNameJa": "高野山奥之院"
     },
     {
       "date": "2026-09-15",
@@ -1392,9 +1325,8 @@
       ],
       "ageDays": 75,
       "weather": "overcast, 18°C",
-      "kmFromStart": 9,
-      "kmSinceLastEntry": 0,
-      "heardId": "d6fbac91"
+      "heardId": "d6fbac91",
+      "stageNameJa": "高野山奥之院"
     },
     {
       "date": "2026-09-14",
@@ -1412,9 +1344,8 @@
       ],
       "ageDays": 76,
       "weather": "overcast, 20°C",
-      "kmFromStart": 9,
-      "kmSinceLastEntry": 0,
-      "heardId": "02b77c6c"
+      "heardId": "02b77c6c",
+      "stageNameJa": "高野山奥之院"
     },
     {
       "date": "2026-09-13",
@@ -1432,9 +1363,8 @@
       ],
       "ageDays": 77,
       "weather": "clear, 21°C",
-      "kmFromStart": 9,
-      "kmSinceLastEntry": 0,
-      "heardId": "7e45624b"
+      "heardId": "7e45624b",
+      "stageNameJa": "高野山奥之院"
     },
     {
       "date": "2026-09-12",
@@ -1452,9 +1382,8 @@
       ],
       "ageDays": 78,
       "weather": "overcast, 20°C",
-      "kmFromStart": 9,
-      "kmSinceLastEntry": 0,
-      "heardId": "e979179e"
+      "heardId": "e979179e",
+      "stageNameJa": "高野山奥之院"
     },
     {
       "date": "2026-09-11",
@@ -1472,9 +1401,8 @@
       ],
       "ageDays": 79,
       "weather": "overcast, 19°C",
-      "kmFromStart": 9,
-      "kmSinceLastEntry": 0,
-      "heardId": "34c6b4d8"
+      "heardId": "34c6b4d8",
+      "stageNameJa": "高野山奥之院"
     },
     {
       "date": "2026-09-10",
@@ -1492,9 +1420,8 @@
       ],
       "ageDays": 80,
       "weather": "light rain, 18°C",
-      "kmFromStart": 9,
-      "kmSinceLastEntry": 0,
-      "heardId": "7436d3b3"
+      "heardId": "7436d3b3",
+      "stageNameJa": "高野山奥之院"
     },
     {
       "date": "2026-09-09",
@@ -1512,9 +1439,8 @@
       ],
       "ageDays": 81,
       "weather": "overcast, 17°C",
-      "kmFromStart": 9,
-      "kmSinceLastEntry": 0,
-      "heardId": "85017bf8"
+      "heardId": "85017bf8",
+      "stageNameJa": "高野山奥之院"
     },
     {
       "date": "2026-09-08",
@@ -1532,9 +1458,8 @@
       ],
       "ageDays": 82,
       "weather": "overcast, 23°C",
-      "kmFromStart": 9,
-      "kmSinceLastEntry": 0,
-      "heardId": "dbe21952"
+      "heardId": "dbe21952",
+      "stageNameJa": "高野山奥之院"
     },
     {
       "date": "2026-09-07",
@@ -1552,9 +1477,8 @@
       ],
       "ageDays": 83,
       "weather": "light rain, 20°C",
-      "kmFromStart": 9,
-      "kmSinceLastEntry": 0,
-      "heardId": "4604a57b"
+      "heardId": "4604a57b",
+      "stageNameJa": "高野山奥之院"
     },
     {
       "date": "2026-09-06",
@@ -1572,9 +1496,8 @@
       ],
       "ageDays": 84,
       "weather": "light rain, 19°C",
-      "kmFromStart": 9,
-      "kmSinceLastEntry": 0,
-      "heardId": "6441e458"
+      "heardId": "6441e458",
+      "stageNameJa": "高野山奥之院"
     },
     {
       "date": "2026-09-05",
@@ -1592,9 +1515,8 @@
       ],
       "ageDays": 85,
       "weather": "overcast, 20°C",
-      "kmFromStart": 9,
-      "kmSinceLastEntry": 0,
-      "heardId": "c527a22b"
+      "heardId": "c527a22b",
+      "stageNameJa": "高野山奥之院"
     },
     {
       "date": "2026-09-04",
@@ -1612,9 +1534,8 @@
       ],
       "ageDays": 86,
       "weather": "light rain, 16°C",
-      "kmFromStart": 9,
-      "kmSinceLastEntry": 0,
-      "heardId": "0abc7a91"
+      "heardId": "0abc7a91",
+      "stageNameJa": "高野山奥之院"
     },
     {
       "date": "2026-09-03",
@@ -1632,9 +1553,8 @@
       ],
       "ageDays": 87,
       "weather": "overcast, 19°C",
-      "kmFromStart": 9,
-      "kmSinceLastEntry": 0,
-      "heardId": "976d7cbf"
+      "heardId": "976d7cbf",
+      "stageNameJa": "高野山奥之院"
     },
     {
       "date": "2026-09-02",
@@ -1652,9 +1572,8 @@
       ],
       "ageDays": 88,
       "weather": "overcast, 22°C",
-      "kmFromStart": 9,
-      "kmSinceLastEntry": 0,
-      "heardId": "60804b60"
+      "heardId": "60804b60",
+      "stageNameJa": "高野山奥之院"
     },
     {
       "date": "2026-09-01",
@@ -1672,9 +1591,8 @@
       ],
       "ageDays": 89,
       "weather": "clear, 21°C",
-      "kmFromStart": 9,
-      "kmSinceLastEntry": 0,
-      "heardId": "d065668b"
+      "heardId": "d065668b",
+      "stageNameJa": "高野山奥之院"
     },
     {
       "date": "2026-08-31",
@@ -1692,9 +1610,8 @@
       ],
       "ageDays": 90,
       "weather": "clear, 21°C",
-      "kmFromStart": 9,
-      "kmSinceLastEntry": 0,
-      "heardId": "4821eb14"
+      "heardId": "4821eb14",
+      "stageNameJa": "高野山奥之院"
     },
     {
       "date": "2026-08-30",
@@ -1712,9 +1629,8 @@
       ],
       "ageDays": 91,
       "weather": "overcast, 22°C",
-      "kmFromStart": 9,
-      "kmSinceLastEntry": 0,
-      "heardId": "be704db4"
+      "heardId": "be704db4",
+      "stageNameJa": "高野山奥之院"
     },
     {
       "date": "2026-08-28",
@@ -1732,9 +1648,8 @@
       ],
       "ageDays": 93,
       "weather": "overcast, 21°C",
-      "kmFromStart": 9,
-      "kmSinceLastEntry": 0,
-      "heardId": "3626ce67"
+      "heardId": "3626ce67",
+      "stageNameJa": "高野山奥之院"
     },
     {
       "date": "2026-08-27",
@@ -1752,9 +1667,8 @@
       ],
       "ageDays": 94,
       "weather": "overcast, 23°C",
-      "kmFromStart": 9,
-      "kmSinceLastEntry": 0,
-      "heardId": "0f2c1876"
+      "heardId": "0f2c1876",
+      "stageNameJa": "高野山奥之院"
     },
     {
       "date": "2026-08-26",
@@ -1772,9 +1686,8 @@
       ],
       "ageDays": 95,
       "weather": "clear, 23°C",
-      "kmFromStart": 9,
-      "kmSinceLastEntry": 0,
-      "heardId": "ef3d3276"
+      "heardId": "ef3d3276",
+      "stageNameJa": "高野山奥之院"
     },
     {
       "date": "2026-08-25",
@@ -1792,9 +1705,8 @@
       ],
       "ageDays": 96,
       "weather": "clear, 22°C",
-      "kmFromStart": 9,
-      "kmSinceLastEntry": 0,
-      "heardId": "e32aea54"
+      "heardId": "e32aea54",
+      "stageNameJa": "高野山奥之院"
     },
     {
       "date": "2026-08-24",
@@ -1812,9 +1724,8 @@
       ],
       "ageDays": 97,
       "weather": "overcast, 22°C",
-      "kmFromStart": 9,
-      "kmSinceLastEntry": 0,
-      "heardId": "58c1290d"
+      "heardId": "58c1290d",
+      "stageNameJa": "高野山奥之院"
     },
     {
       "date": "2026-08-23",
@@ -1832,9 +1743,8 @@
       ],
       "ageDays": 98,
       "weather": "overcast, 22°C",
-      "kmFromStart": 9,
-      "kmSinceLastEntry": 0,
-      "heardId": "9442823b"
+      "heardId": "9442823b",
+      "stageNameJa": "高野山奥之院"
     },
     {
       "date": "2026-08-22",
@@ -1852,9 +1762,8 @@
       ],
       "ageDays": 99,
       "weather": "clear, 22°C",
-      "kmFromStart": 9,
-      "kmSinceLastEntry": 0,
-      "heardId": "d3ab6aa6"
+      "heardId": "d3ab6aa6",
+      "stageNameJa": "高野山奥之院"
     },
     {
       "date": "2026-08-21",
@@ -1872,9 +1781,8 @@
       ],
       "ageDays": 100,
       "weather": "clear, 21°C",
-      "kmFromStart": 9,
-      "kmSinceLastEntry": 0,
-      "heardId": "df568ee4"
+      "heardId": "df568ee4",
+      "stageNameJa": "高野山奥之院"
     },
     {
       "date": "2026-08-20",
@@ -1892,9 +1800,8 @@
       ],
       "ageDays": 101,
       "weather": "overcast, 21°C",
-      "kmFromStart": 9,
-      "kmSinceLastEntry": 0,
-      "heardId": "aafcb834"
+      "heardId": "aafcb834",
+      "stageNameJa": "高野山奥之院"
     },
     {
       "date": "2026-08-19",
@@ -1912,9 +1819,8 @@
       ],
       "ageDays": 102,
       "weather": "clear, 21°C",
-      "kmFromStart": 9,
-      "kmSinceLastEntry": 0,
-      "heardId": "36406489"
+      "heardId": "36406489",
+      "stageNameJa": "高野山奥之院"
     },
     {
       "date": "2026-08-18",
@@ -1932,9 +1838,8 @@
       ],
       "ageDays": 103,
       "weather": "overcast, 21°C",
-      "kmFromStart": 9,
-      "kmSinceLastEntry": 0,
-      "heardId": "270d5834"
+      "heardId": "270d5834",
+      "stageNameJa": "高野山奥之院"
     },
     {
       "date": "2026-08-17",
@@ -1951,9 +1856,8 @@
         "it is not necessary to hope in order to persevere"
       ],
       "ageDays": 104,
-      "kmFromStart": 9,
-      "kmSinceLastEntry": 0,
-      "heardId": "d282555a"
+      "heardId": "d282555a",
+      "stageNameJa": "高野山奥之院"
     },
     {
       "date": "2026-08-15",
@@ -1971,9 +1875,8 @@
       ],
       "ageDays": 106,
       "weather": "overcast, 21°C",
-      "kmFromStart": 9,
-      "kmSinceLastEntry": 0,
-      "heardId": "18c8a6f5"
+      "heardId": "18c8a6f5",
+      "stageNameJa": "高野山奥之院"
     },
     {
       "date": "2026-08-14",
@@ -1991,9 +1894,8 @@
       ],
       "ageDays": 107,
       "weather": "light rain, 19°C",
-      "kmFromStart": 9,
-      "kmSinceLastEntry": 0,
-      "heardId": "549bd0b7"
+      "heardId": "549bd0b7",
+      "stageNameJa": "高野山奥之院"
     },
     {
       "date": "2026-08-13",
@@ -2011,9 +1913,8 @@
       ],
       "ageDays": 108,
       "weather": "overcast, 20°C",
-      "kmFromStart": 9,
-      "kmSinceLastEntry": 0,
-      "heardId": "3fd2135a"
+      "heardId": "3fd2135a",
+      "stageNameJa": "高野山奥之院"
     },
     {
       "date": "2026-08-12",
@@ -2031,9 +1932,8 @@
       ],
       "ageDays": 109,
       "weather": "overcast, 18°C",
-      "kmFromStart": 9,
-      "kmSinceLastEntry": 0,
-      "heardId": "db2a0686"
+      "heardId": "db2a0686",
+      "stageNameJa": "高野山奥之院"
     },
     {
       "date": "2026-08-11",
@@ -2051,9 +1951,8 @@
       ],
       "ageDays": 110,
       "weather": "overcast, 18°C",
-      "kmFromStart": 9,
-      "kmSinceLastEntry": 0,
-      "heardId": "fcb23eb9"
+      "heardId": "fcb23eb9",
+      "stageNameJa": "高野山奥之院"
     },
     {
       "date": "2026-08-10",
@@ -2071,9 +1970,8 @@
       ],
       "ageDays": 111,
       "weather": "clear, 19°C",
-      "kmFromStart": 9,
-      "kmSinceLastEntry": 0,
-      "heardId": "777bb97e"
+      "heardId": "777bb97e",
+      "stageNameJa": "高野山奥之院"
     },
     {
       "date": "2026-08-09",
@@ -2091,9 +1989,8 @@
       ],
       "ageDays": 112,
       "weather": "overcast, 21°C",
-      "kmFromStart": 9,
-      "kmSinceLastEntry": 0,
-      "heardId": "60ff8836"
+      "heardId": "60ff8836",
+      "stageNameJa": "高野山奥之院"
     },
     {
       "date": "2026-08-06",
@@ -2111,9 +2008,8 @@
       ],
       "ageDays": 115,
       "weather": "overcast, 23°C",
-      "kmFromStart": 9,
-      "kmSinceLastEntry": 0,
-      "heardId": "d3339782"
+      "heardId": "d3339782",
+      "stageNameJa": "高野山奥之院"
     },
     {
       "date": "2026-08-05",
@@ -2131,9 +2027,8 @@
       ],
       "ageDays": 116,
       "weather": "overcast, 23°C",
-      "kmFromStart": 9,
-      "kmSinceLastEntry": 0,
-      "heardId": "57b966e3"
+      "heardId": "57b966e3",
+      "stageNameJa": "高野山奥之院"
     },
     {
       "date": "2026-08-04",
@@ -2151,9 +2046,8 @@
       ],
       "ageDays": 117,
       "weather": "clear, 21°C",
-      "kmFromStart": 9,
-      "kmSinceLastEntry": 0,
-      "heardId": "1b8c1367"
+      "heardId": "1b8c1367",
+      "stageNameJa": "高野山奥之院"
     },
     {
       "date": "2026-08-02",
@@ -2171,9 +2065,8 @@
       ],
       "ageDays": 119,
       "weather": "clear, 24°C",
-      "kmFromStart": 9,
-      "kmSinceLastEntry": 0,
-      "heardId": "fbe55313"
+      "heardId": "fbe55313",
+      "stageNameJa": "高野山奥之院"
     },
     {
       "date": "2026-08-01",
@@ -2191,9 +2084,8 @@
       ],
       "ageDays": 120,
       "weather": "overcast, 24°C",
-      "kmFromStart": 9,
-      "kmSinceLastEntry": 0,
-      "heardId": "ba854063"
+      "heardId": "ba854063",
+      "stageNameJa": "高野山奥之院"
     },
     {
       "date": "2026-07-31",
@@ -2211,9 +2103,8 @@
       ],
       "ageDays": 121,
       "weather": "clear, 22°C",
-      "kmFromStart": 9,
-      "kmSinceLastEntry": 0,
-      "heardId": "76d9718b"
+      "heardId": "76d9718b",
+      "stageNameJa": "高野山奥之院"
     },
     {
       "date": "2026-07-30",
@@ -2231,9 +2122,8 @@
       ],
       "ageDays": 122,
       "weather": "clear, 23°C",
-      "kmFromStart": 9,
-      "kmSinceLastEntry": 0,
-      "heardId": "873542ab"
+      "heardId": "873542ab",
+      "stageNameJa": "高野山奥之院"
     },
     {
       "date": "2026-07-29",
@@ -2251,10 +2141,9 @@
       ],
       "ageDays": 123,
       "weather": "overcast, 22°C",
-      "kmFromStart": 9,
-      "kmSinceLastEntry": 5,
       "heard": "ego thinks, consciousness knows, Self is",
-      "heardId": "c95133b2"
+      "heardId": "c95133b2",
+      "stageNameJa": "高野山奥之院"
     },
     {
       "date": "2026-07-28",
@@ -2272,10 +2161,9 @@
       ],
       "ageDays": 124,
       "weather": "light rain, 28°C",
-      "kmFromStart": 4,
-      "kmSinceLastEntry": 2.6,
       "heard": "potentiality into actuality",
-      "heardId": "fbe8c961"
+      "heardId": "fbe8c961",
+      "stageNameJa": "橋本"
     },
     {
       "date": "2026-07-27",
@@ -2293,9 +2181,8 @@
       ],
       "ageDays": 125,
       "weather": "overcast, 28°C",
-      "kmFromStart": 1.4,
-      "kmSinceLastEntry": 1.4,
-      "heardId": "aa9c238d"
+      "heardId": "aa9c238d",
+      "stageNameJa": "和歌山"
     },
     {
       "date": "2026-07-26",
@@ -2313,9 +2200,8 @@
       ],
       "ageDays": 126,
       "weather": "overcast, 30°C",
-      "kmFromStart": 0,
-      "kmSinceLastEntry": 0,
-      "heardId": "01b4d1a0"
+      "heardId": "01b4d1a0",
+      "stageNameJa": "徳島港"
     },
     {
       "date": "2026-07-25",
@@ -2335,7 +2221,8 @@
       "weather": "overcast, 26°C",
       "kmFromStart": 1080.5,
       "kmSinceLastEntry": 12.299999999999955,
-      "heardId": "6a76ca5b"
+      "heardId": "6a76ca5b",
+      "stageNameJa": "大窪寺"
     },
     {
       "date": "2026-07-24",
@@ -2356,7 +2243,8 @@
       "kmFromStart": 1068.2,
       "kmSinceLastEntry": 7,
       "heard": "today's profits are tomorrow's debts",
-      "heardId": "c9de7c1c"
+      "heardId": "c9de7c1c",
+      "stageNameJa": "長尾寺"
     },
     {
       "date": "2026-07-23",
@@ -2376,7 +2264,8 @@
       "weather": "clear, 30°C",
       "kmFromStart": 1061.2,
       "kmSinceLastEntry": 6.5,
-      "heardId": "e100e1df"
+      "heardId": "e100e1df",
+      "stageNameJa": "志度寺"
     },
     {
       "date": "2026-07-22",
@@ -2397,7 +2286,8 @@
       "kmFromStart": 1054.7,
       "kmSinceLastEntry": 5.400000000000091,
       "heard": "don't do anything that someone else could do",
-      "heardId": "13159127"
+      "heardId": "13159127",
+      "stageNameJa": "八栗寺"
     },
     {
       "date": "2026-07-21",
@@ -2417,7 +2307,8 @@
       "weather": "overcast, 27°C",
       "kmFromStart": 1049.3,
       "kmSinceLastEntry": 14.099999999999909,
-      "heardId": "e14cfa7c"
+      "heardId": "e14cfa7c",
+      "stageNameJa": "屋島寺"
     },
     {
       "date": "2026-07-20",
@@ -2437,7 +2328,8 @@
       "weather": "clear, 29°C",
       "kmFromStart": 1035.2,
       "kmSinceLastEntry": 11.5,
-      "heardId": "bd914ab0"
+      "heardId": "bd914ab0",
+      "stageNameJa": "一宮寺"
     },
     {
       "date": "2026-07-19",
@@ -2458,7 +2350,8 @@
       "kmFromStart": 1023.7,
       "kmSinceLastEntry": 5,
       "heard": "ideas come spontaneously not logically",
-      "heardId": "2c0b55c0"
+      "heardId": "2c0b55c0",
+      "stageNameJa": "根香寺"
     },
     {
       "date": "2026-07-18",
@@ -2478,7 +2371,8 @@
       "weather": "overcast, 27°C",
       "kmFromStart": 1018.7,
       "kmSinceLastEntry": 6.5,
-      "heardId": "4195ec2d"
+      "heardId": "4195ec2d",
+      "stageNameJa": "白峯寺"
     },
     {
       "date": "2026-07-17",
@@ -2498,7 +2392,8 @@
       "weather": "overcast, 27°C",
       "kmFromStart": 1012.2,
       "kmSinceLastEntry": 6.900000000000091,
-      "heardId": "fb8b9941"
+      "heardId": "fb8b9941",
+      "stageNameJa": "讃岐国分寺"
     },
     {
       "date": "2026-07-16",
@@ -2518,7 +2413,8 @@
       "weather": "overcast, 28°C",
       "kmFromStart": 1005.3,
       "kmSinceLastEntry": 5.899999999999977,
-      "heardId": "412b5d0d"
+      "heardId": "412b5d0d",
+      "stageNameJa": "天皇寺"
     },
     {
       "date": "2026-07-15",
@@ -2539,7 +2435,8 @@
       "kmFromStart": 999.4,
       "kmSinceLastEntry": 7.199999999999932,
       "heard": "everything sacred moves in a circle",
-      "heardId": "4a9999d2"
+      "heardId": "4a9999d2",
+      "stageNameJa": "郷照寺"
     },
     {
       "date": "2026-07-14",
@@ -2559,7 +2456,8 @@
       "weather": "overcast, 27°C",
       "kmFromStart": 992.2,
       "kmSinceLastEntry": 3.900000000000091,
-      "heardId": "f9dd8bfc"
+      "heardId": "f9dd8bfc",
+      "stageNameJa": "道隆寺"
     },
     {
       "date": "2026-07-13",
@@ -2579,7 +2477,8 @@
       "weather": "overcast, 29°C",
       "kmFromStart": 988.3,
       "kmSinceLastEntry": 3.8999999999999773,
-      "heardId": "bf241869"
+      "heardId": "bf241869",
+      "stageNameJa": "金倉寺"
     },
     {
       "date": "2026-07-12",
@@ -2600,7 +2499,8 @@
       "kmFromStart": 984.4,
       "kmSinceLastEntry": 3.7999999999999545,
       "heard": "desire plus energy toward fulfillment is will power",
-      "heardId": "122084c3"
+      "heardId": "122084c3",
+      "stageNameJa": "善通寺"
     },
     {
       "date": "2026-07-11",
@@ -2621,7 +2521,8 @@
       "kmFromStart": 980.6,
       "kmSinceLastEntry": 3.800000000000068,
       "heard": "the greatest superpower is the ability to change yourself",
-      "heardId": "ffd381ae"
+      "heardId": "ffd381ae",
+      "stageNameJa": "甲山寺"
     },
     {
       "date": "2026-07-10",
@@ -2642,7 +2543,8 @@
       "kmFromStart": 976.8,
       "kmSinceLastEntry": 0.5,
       "heard": "how you do anything is how you do everything",
-      "heardId": "5facd45f"
+      "heardId": "5facd45f",
+      "stageNameJa": "出釈迦寺"
     },
     {
       "date": "2026-07-09",
@@ -2663,7 +2565,8 @@
       "kmFromStart": 976.3,
       "kmSinceLastEntry": 4.099999999999909,
       "heard": "inspiration channels unlimited energy",
-      "heardId": "807bc351"
+      "heardId": "807bc351",
+      "stageNameJa": "曼荼羅寺"
     },
     {
       "date": "2026-07-08",
@@ -2684,7 +2587,8 @@
       "kmFromStart": 972.2,
       "kmSinceLastEntry": 11.300000000000068,
       "heard": "it seemed like a good idea at the time",
-      "heardId": "f2d0ac0b"
+      "heardId": "f2d0ac0b",
+      "stageNameJa": "弥谷寺"
     },
     {
       "date": "2026-07-07",
@@ -2704,7 +2608,8 @@
       "weather": "overcast, 26°C",
       "kmFromStart": 960.9,
       "kmSinceLastEntry": 4.5,
-      "heardId": "9e717a17"
+      "heardId": "9e717a17",
+      "stageNameJa": "本山寺"
     },
     {
       "date": "2026-07-06",
@@ -2724,7 +2629,8 @@
       "weather": "overcast, 25°C",
       "kmFromStart": 956.4,
       "kmSinceLastEntry": 0,
-      "heardId": "087cf4ec"
+      "heardId": "087cf4ec",
+      "stageNameJa": "観音寺"
     },
     {
       "date": "2026-07-05",
@@ -2745,7 +2651,8 @@
       "kmFromStart": 956.4,
       "kmSinceLastEntry": 18.100000000000023,
       "heard": "the sacrifice of the mind is the totality of all sacred sacrifices",
-      "heardId": "eb195256"
+      "heardId": "eb195256",
+      "stageNameJa": "神恵院"
     },
     {
       "date": "2026-07-03",
@@ -2766,7 +2673,8 @@
       "kmFromStart": 938.3,
       "kmSinceLastEntry": 64.5,
       "heard": "dying and birthing is the same coin of opposite sides",
-      "heardId": "9052ba9c"
+      "heardId": "9052ba9c",
+      "stageNameJa": "雲辺寺"
     },
     {
       "date": "2026-07-01",
@@ -2786,7 +2694,8 @@
       "weather": "light rain, 26°C",
       "kmFromStart": 873.8,
       "kmSinceLastEntry": 3.199999999999932,
-      "heardId": "5facd45f"
+      "heardId": "5facd45f",
+      "stageNameJa": "前神寺"
     },
     {
       "date": "2026-06-30",
@@ -2807,7 +2716,8 @@
       "kmFromStart": 870.6,
       "kmSinceLastEntry": 1.3999999999999773,
       "heard": "words have limited meaning but words stringed into a story is powerful",
-      "heardId": "8a1b575f"
+      "heardId": "8a1b575f",
+      "stageNameJa": "吉祥寺"
     },
     {
       "date": "2026-06-29",
@@ -2827,7 +2737,8 @@
       "weather": "overcast, 24°C",
       "kmFromStart": 869.2,
       "kmSinceLastEntry": 1.3000000000000682,
-      "heardId": "6139a896"
+      "heardId": "6139a896",
+      "stageNameJa": "宝寿寺"
     },
     {
       "date": "2026-06-27",
@@ -2848,7 +2759,8 @@
       "kmFromStart": 867.9,
       "kmSinceLastEntry": 9.600000000000023,
       "heard": "wear the world like a light garment",
-      "heardId": "8f7ff3be"
+      "heardId": "8f7ff3be",
+      "stageNameJa": "香園寺"
     },
     {
       "date": "2026-06-26",
@@ -2869,7 +2781,8 @@
       "kmFromStart": 858.3,
       "kmSinceLastEntry": 33.09999999999991,
       "heard": "God Christ Guru",
-      "heardId": "80eb4960"
+      "heardId": "80eb4960",
+      "stageNameJa": "横峰寺"
     },
     {
       "date": "2026-06-24",
@@ -2890,7 +2803,8 @@
       "kmFromStart": 825.2,
       "kmSinceLastEntry": 5.5,
       "heard": "do different things than the norm and life comes back with different outcomes",
-      "heardId": "4301d160"
+      "heardId": "4301d160",
+      "stageNameJa": "仙遊寺"
     },
     {
       "date": "2026-06-22",
@@ -2911,7 +2825,8 @@
       "kmFromStart": 819.7,
       "kmSinceLastEntry": 6.400000000000091,
       "heard": "when the breath is turned back on itself, it becomes light",
-      "heardId": "6a27361e"
+      "heardId": "6a27361e",
+      "stageNameJa": "太山寺"
     },
     {
       "date": "2026-06-20",
@@ -2931,7 +2846,8 @@
       "weather": "light rain, 26°C",
       "kmFromStart": 813.3,
       "kmSinceLastEntry": 36.89999999999998,
-      "heardId": "25395297"
+      "heardId": "25395297",
+      "stageNameJa": "延命寺"
     },
     {
       "date": "2026-06-18",
@@ -2951,7 +2867,8 @@
       "weather": "overcast, 21°C",
       "kmFromStart": 776.4,
       "kmSinceLastEntry": 11.199999999999932,
-      "heardId": "ce3bfd3a"
+      "heardId": "ce3bfd3a",
+      "stageNameJa": "太山寺"
     },
     {
       "date": "2026-06-17",
@@ -2972,7 +2889,8 @@
       "kmFromStart": 765.2,
       "kmSinceLastEntry": 2.800000000000068,
       "heard": "self-reliance is breaking away from self-centeredness",
-      "heardId": "3e3f53b2"
+      "heardId": "3e3f53b2",
+      "stageNameJa": "石手寺"
     },
     {
       "date": "2026-06-16",
@@ -2993,7 +2911,8 @@
       "kmFromStart": 762.4,
       "kmSinceLastEntry": 1.7999999999999545,
       "heard": "there is sensual eating and wise eating",
-      "heardId": "81b71cba"
+      "heardId": "81b71cba",
+      "stageNameJa": "繁多寺"
     },
     {
       "date": "2026-06-15",
@@ -3014,7 +2933,8 @@
       "kmFromStart": 760.6,
       "kmSinceLastEntry": 3.2000000000000455,
       "heard": "your words are the seeds of your soul, your soul is the farmer, the world is your field",
-      "heardId": "2d4aa033"
+      "heardId": "2d4aa033",
+      "stageNameJa": "浄土寺"
     },
     {
       "date": "2026-06-14",
@@ -3035,7 +2955,8 @@
       "kmFromStart": 757.4,
       "kmSinceLastEntry": 4.399999999999977,
       "heard": "transcend the tendencies of humanness",
-      "heardId": "5de16830"
+      "heardId": "5de16830",
+      "stageNameJa": "西林寺"
     },
     {
       "date": "2026-06-13",
@@ -3056,7 +2977,8 @@
       "kmFromStart": 753,
       "kmSinceLastEntry": 0.8999999999999773,
       "heard": "there is something nice about organizing and its completion",
-      "heardId": "4261f001"
+      "heardId": "4261f001",
+      "stageNameJa": "八坂寺"
     },
     {
       "date": "2026-06-12",
@@ -3076,7 +2998,8 @@
       "weather": "overcast, 21°C",
       "kmFromStart": 752.1,
       "kmSinceLastEntry": 29.5,
-      "heardId": "819bf13e"
+      "heardId": "819bf13e",
+      "stageNameJa": "浄瑠璃寺"
     },
     {
       "date": "2026-06-11",
@@ -3097,7 +3020,8 @@
       "kmFromStart": 722.6,
       "kmSinceLastEntry": 8.399999999999977,
       "heard": "easy is right; begin right, and you are easy",
-      "heardId": "924c8554"
+      "heardId": "924c8554",
+      "stageNameJa": "岩屋寺"
     },
     {
       "date": "2026-06-10",
@@ -3118,7 +3042,8 @@
       "kmFromStart": 714.2,
       "kmSinceLastEntry": 67.20000000000005,
       "heard": "i learn only to be contented",
-      "heardId": "3d64ba58"
+      "heardId": "3d64ba58",
+      "stageNameJa": "大宝寺"
     },
     {
       "date": "2026-06-09",
@@ -3138,7 +3063,8 @@
       "weather": "overcast, 16°C",
       "kmFromStart": 647,
       "kmSinceLastEntry": 10.600000000000023,
-      "heardId": "2b4418ac"
+      "heardId": "2b4418ac",
+      "stageNameJa": "明石寺"
     },
     {
       "date": "2026-06-08",
@@ -3159,7 +3085,8 @@
       "kmFromStart": 636.4,
       "kmSinceLastEntry": 2.6000000000000227,
       "heard": "pursuits that cannot scale",
-      "heardId": "1329fb1c"
+      "heardId": "1329fb1c",
+      "stageNameJa": "佛木寺"
     },
     {
       "date": "2026-06-07",
@@ -3179,7 +3106,8 @@
       "weather": "clear, 20°C",
       "kmFromStart": 633.8,
       "kmSinceLastEntry": 50.19999999999993,
-      "heardId": "d04c79da"
+      "heardId": "d04c79da",
+      "stageNameJa": "竜光寺"
     },
     {
       "date": "2026-06-06",
@@ -3200,7 +3128,8 @@
       "kmFromStart": 583.6,
       "kmSinceLastEntry": 25.800000000000068,
       "heard": "when the wise meet, there is only harmony and understanding",
-      "heardId": "733e5a20"
+      "heardId": "733e5a20",
+      "stageNameJa": "観自在寺"
     },
     {
       "date": "2026-06-05",
@@ -3220,7 +3149,8 @@
       "weather": "overcast, 21°C",
       "kmFromStart": 557.8,
       "kmSinceLastEntry": 53.099999999999966,
-      "heardId": "95d3071b"
+      "heardId": "95d3071b",
+      "stageNameJa": "延光寺"
     },
     {
       "date": "2026-06-04",
@@ -3241,7 +3171,8 @@
       "kmFromStart": 504.7,
       "kmSinceLastEntry": 80.69999999999999,
       "heard": "to play in the Play",
-      "heardId": "cf122115"
+      "heardId": "cf122115",
+      "stageNameJa": "金剛福寺"
     },
     {
       "date": "2026-06-03",
@@ -3261,7 +3192,8 @@
       "weather": "overcast, 22°C",
       "kmFromStart": 424,
       "kmSinceLastEntry": 58.5,
-      "heardId": "1f93bd28"
+      "heardId": "1f93bd28",
+      "stageNameJa": "岩本寺"
     },
     {
       "date": "2026-06-02",
@@ -3282,7 +3214,8 @@
       "kmFromStart": 365.5,
       "kmSinceLastEntry": 13.899999999999977,
       "heard": "all experience is a magic show",
-      "heardId": "7489bf2b"
+      "heardId": "7489bf2b",
+      "stageNameJa": "青竜寺"
     },
     {
       "date": "2026-06-01",
@@ -3303,7 +3236,8 @@
       "kmFromStart": 351.6,
       "kmSinceLastEntry": 9.800000000000011,
       "heard": "habit develops remembrance",
-      "heardId": "d00ceef4"
+      "heardId": "d00ceef4",
+      "stageNameJa": "清滝寺"
     },
     {
       "date": "2026-05-31",
@@ -3323,7 +3257,8 @@
       "weather": "clear, 22°C",
       "kmFromStart": 341.8,
       "kmSinceLastEntry": 6.300000000000011,
-      "heardId": "a4ed46ec"
+      "heardId": "a4ed46ec",
+      "stageNameJa": "種間寺"
     },
     {
       "date": "2026-05-30",
@@ -3344,7 +3279,8 @@
       "kmFromStart": 335.5,
       "kmSinceLastEntry": 13.199999999999989,
       "heard": "travel light physically, mentally and spiritually",
-      "heardId": "5081f290"
+      "heardId": "5081f290",
+      "stageNameJa": "雪蹊寺"
     },
     {
       "date": "2026-05-28",
@@ -3365,7 +3301,8 @@
       "kmFromStart": 322.3,
       "kmSinceLastEntry": 5.699999999999989,
       "heard": "thoughts aren't tied to the real self",
-      "heardId": "d93317a1"
+      "heardId": "d93317a1",
+      "stageNameJa": "竹林寺"
     },
     {
       "date": "2026-05-27",
@@ -3385,7 +3322,8 @@
       "weather": "light rain, 22°C",
       "kmFromStart": 316.6,
       "kmSinceLastEntry": 6.900000000000034,
-      "heardId": "1e245d96"
+      "heardId": "1e245d96",
+      "stageNameJa": "善楽寺"
     },
     {
       "date": "2026-05-26",
@@ -3406,7 +3344,8 @@
       "kmFromStart": 309.7,
       "kmSinceLastEntry": 9.199999999999989,
       "heard": "50-50 odds that pays three to one",
-      "heardId": "9db5ebeb"
+      "heardId": "9db5ebeb",
+      "stageNameJa": "土佐国分寺"
     },
     {
       "date": "2026-05-25",
@@ -3427,7 +3366,8 @@
       "kmFromStart": 300.5,
       "kmSinceLastEntry": 37.5,
       "heard": "the attraction for drugs is spiritual",
-      "heardId": "1453f7c8"
+      "heardId": "1453f7c8",
+      "stageNameJa": "大日寺"
     },
     {
       "date": "2026-05-24",
@@ -3447,7 +3387,8 @@
       "weather": "overcast, 18°C",
       "kmFromStart": 263,
       "kmSinceLastEntry": 31.30000000000001,
-      "heardId": "3eefe344"
+      "heardId": "3eefe344",
+      "stageNameJa": "神峰寺"
     },
     {
       "date": "2026-05-22",
@@ -3468,7 +3409,8 @@
       "kmFromStart": 231.7,
       "kmSinceLastEntry": 6.5,
       "heard": "vividness of a memory equals to the intensity of an experience plus elapsed time",
-      "heardId": "4e3c1eb2"
+      "heardId": "4e3c1eb2",
+      "stageNameJa": "津照寺"
     },
     {
       "date": "2026-05-21",
@@ -3488,7 +3430,8 @@
       "weather": "overcast, 23°C",
       "kmFromStart": 225.2,
       "kmSinceLastEntry": 75.39999999999998,
-      "heardId": "4cc509a6"
+      "heardId": "4cc509a6",
+      "stageNameJa": "最御崎寺"
     },
     {
       "date": "2026-05-20",
@@ -3509,7 +3452,8 @@
       "kmFromStart": 149.8,
       "kmSinceLastEntry": 30.60000000000001,
       "heard": "there’s no point in trying to save the world, for the world you see does not even exist",
-      "heardId": "fa315cfe"
+      "heardId": "fa315cfe",
+      "stageNameJa": "薬王寺"
     },
     {
       "date": "2026-05-18",
@@ -3530,7 +3474,8 @@
       "kmFromStart": 119.2,
       "kmSinceLastEntry": 6.700000000000003,
       "heard": "do not do what you want so that you may do what you like",
-      "heardId": "3feca2be"
+      "heardId": "3feca2be",
+      "stageNameJa": "太龍寺"
     },
     {
       "date": "2026-05-17",
@@ -3550,7 +3495,8 @@
       "weather": "clear, 17°C",
       "kmFromStart": 112.5,
       "kmSinceLastEntry": 13.099999999999994,
-      "heardId": "8344b3f1"
+      "heardId": "8344b3f1",
+      "stageNameJa": "鶴林寺"
     },
     {
       "date": "2026-05-16",
@@ -3571,7 +3517,8 @@
       "kmFromStart": 99.4,
       "kmSinceLastEntry": 4,
       "heard": "conflict only exists in the observer but not the observed",
-      "heardId": "c27d009b"
+      "heardId": "c27d009b",
+      "stageNameJa": "立江寺"
     },
     {
       "date": "2026-05-15",
@@ -3591,7 +3538,8 @@
       "weather": "clear, 19°C",
       "kmFromStart": 95.4,
       "kmSinceLastEntry": 16.80000000000001,
-      "heardId": "b7e6b43c"
+      "heardId": "b7e6b43c",
+      "stageNameJa": "恩山寺"
     },
     {
       "date": "2026-05-14",
@@ -3612,7 +3560,8 @@
       "kmFromStart": 78.6,
       "kmSinceLastEntry": 2.799999999999997,
       "heard": "find work you want to keep doing is the great work of your life",
-      "heardId": "65b4b8ca"
+      "heardId": "65b4b8ca",
+      "stageNameJa": "井戸寺"
     },
     {
       "date": "2026-05-13",
@@ -3633,7 +3582,8 @@
       "kmFromStart": 75.8,
       "kmSinceLastEntry": 1.7999999999999972,
       "heard": "bad luck borne nobly is good luck",
-      "heardId": "e82a32cf"
+      "heardId": "e82a32cf",
+      "stageNameJa": "観音寺"
     },
     {
       "date": "2026-05-12",
@@ -3654,7 +3604,8 @@
       "kmFromStart": 74,
       "kmSinceLastEntry": 0.7999999999999972,
       "heard": "the truly move the world you must first become unmoved by it",
-      "heardId": "6336917c"
+      "heardId": "6336917c",
+      "stageNameJa": "阿波国分寺"
     },
     {
       "date": "2026-05-11",
@@ -3675,7 +3626,8 @@
       "kmFromStart": 73.2,
       "kmSinceLastEntry": 2.299999999999997,
       "heard": "many hands make miracle",
-      "heardId": "85b7c447"
+      "heardId": "85b7c447",
+      "stageNameJa": "常楽寺"
     },
     {
       "date": "2026-05-10",
@@ -3694,7 +3646,8 @@
       "ageDays": 203,
       "kmFromStart": 70.9,
       "kmSinceLastEntry": 0,
-      "heardId": "909e3310"
+      "heardId": "909e3310",
+      "stageNameJa": "大日寺"
     },
     {
       "date": "2026-05-09",
@@ -3713,7 +3666,8 @@
       "ageDays": 204,
       "kmFromStart": 70.9,
       "kmSinceLastEntry": 0,
-      "heardId": "bdd941ba"
+      "heardId": "bdd941ba",
+      "stageNameJa": "大日寺"
     },
     {
       "date": "2026-05-08",
@@ -3732,7 +3686,8 @@
       "ageDays": 205,
       "kmFromStart": 70.9,
       "kmSinceLastEntry": 0,
-      "heardId": "100ac6ee"
+      "heardId": "100ac6ee",
+      "stageNameJa": "大日寺"
     },
     {
       "date": "2026-05-07",
@@ -3751,7 +3706,8 @@
       "ageDays": 206,
       "kmFromStart": 70.9,
       "kmSinceLastEntry": 0,
-      "heardId": "8c39797a"
+      "heardId": "8c39797a",
+      "stageNameJa": "大日寺"
     },
     {
       "date": "2026-05-06",
@@ -3770,7 +3726,8 @@
       "ageDays": 207,
       "kmFromStart": 70.9,
       "kmSinceLastEntry": 0,
-      "heardId": "c710ee24"
+      "heardId": "c710ee24",
+      "stageNameJa": "大日寺"
     },
     {
       "date": "2026-05-05",
@@ -3789,7 +3746,8 @@
       "ageDays": 208,
       "weather": "overcast, 15°C",
       "kmFromStart": 70.9,
-      "kmSinceLastEntry": 20.800000000000004
+      "kmSinceLastEntry": 20.800000000000004,
+      "stageNameJa": "大日寺"
     },
     {
       "date": "2026-05-03",
@@ -3808,7 +3766,8 @@
       "ageDays": 210,
       "weather": "light rain, 18°C",
       "kmFromStart": 50.1,
-      "kmSinceLastEntry": 12.899999999999999
+      "kmSinceLastEntry": 12.899999999999999,
+      "stageNameJa": "焼山寺"
     },
     {
       "date": "2026-05-02",
@@ -3827,7 +3786,8 @@
       "ageDays": 211,
       "weather": "overcast, 18°C",
       "kmFromStart": 37.2,
-      "kmSinceLastEntry": 9.300000000000004
+      "kmSinceLastEntry": 9.300000000000004,
+      "stageNameJa": "藤井寺"
     },
     {
       "date": "2026-05-01",
@@ -3846,7 +3806,8 @@
       "ageDays": 212,
       "weather": "overcast, 14°C",
       "kmFromStart": 27.9,
-      "kmSinceLastEntry": 3.799999999999997
+      "kmSinceLastEntry": 3.799999999999997,
+      "stageNameJa": "切幡寺"
     },
     {
       "date": "2026-04-30",
@@ -3865,7 +3826,8 @@
       "ageDays": 213,
       "weather": "rain, 16°C",
       "kmFromStart": 24.1,
-      "kmSinceLastEntry": 7.800000000000001
+      "kmSinceLastEntry": 7.800000000000001,
+      "stageNameJa": "法輪寺"
     },
     {
       "date": "2026-04-27",
@@ -3884,7 +3846,8 @@
       "ageDays": 216,
       "weather": "overcast, 18°C",
       "kmFromStart": 16.3,
-      "kmSinceLastEntry": 5.300000000000001
+      "kmSinceLastEntry": 5.300000000000001,
+      "stageNameJa": "安楽寺"
     },
     {
       "date": "2026-04-26",
@@ -3903,7 +3866,8 @@
       "ageDays": 217,
       "weather": "rain, 14°C",
       "kmFromStart": 11,
-      "kmSinceLastEntry": 2
+      "kmSinceLastEntry": 2,
+      "stageNameJa": "地蔵寺"
     },
     {
       "date": "2026-04-25",
@@ -3922,7 +3886,8 @@
       "ageDays": 218,
       "weather": "clear, 15°C",
       "kmFromStart": 9,
-      "kmSinceLastEntry": 5
+      "kmSinceLastEntry": 5,
+      "stageNameJa": "大日寺"
     },
     {
       "date": "2026-04-24",
@@ -3941,7 +3906,8 @@
       "ageDays": 219,
       "weather": "overcast, 15°C",
       "kmFromStart": 4,
-      "kmSinceLastEntry": 2.6
+      "kmSinceLastEntry": 2.6,
+      "stageNameJa": "金泉寺"
     },
     {
       "date": "2026-04-23",
@@ -3960,7 +3926,8 @@
       "ageDays": 220,
       "weather": "overcast, 14°C",
       "kmFromStart": 1.4,
-      "kmSinceLastEntry": 1.4
+      "kmSinceLastEntry": 1.4,
+      "stageNameJa": "極楽寺"
     },
     {
       "date": "2026-04-22",
@@ -3977,7 +3944,8 @@
         "The gate. The gate was always going to be open."
       ],
       "ageDays": 221,
-      "kmFromStart": 0
+      "kmFromStart": 0,
+      "stageNameJa": "霊山寺"
     }
   ],
   "routePath": {
@@ -4335,5 +4303,18 @@
         34.191
       ]
     ]
-  }
+  },
+  "pilgrimages": [
+    {
+      "route": "shikoku-88",
+      "name": "Shikoku Henro",
+      "startedAt": "2026-04-22",
+      "restedAt": "2026-07-29",
+      "lastDate": "2026-11-29",
+      "km": 1200,
+      "archive": "https://cdn.jsdelivr.net/gh/walktalkmeditate/rubberduck-walk@main/archive/shikoku-88.json",
+      "nameJa": "四国八十八箇所",
+      "sealJa": "高野山"
+    }
+  ]
 }
