@@ -2,8 +2,13 @@ import type { Catalog, Closure, Coords, OpStage, Route, RouteStage } from "./typ
 import type { Choice } from "./choose.ts";
 
 function point(index: number, place: OpStage["start"], km: number): RouteStage {
-  const [lon, lat] = place.coordinates;
-  const stage: RouteStage = { index, name: place.name.en, coords: [lon, lat] as Coords, kmFromStart: km };
+  const name = place.name?.en;
+  if (!name) throw new Error("stage point without an English name");
+  const [lon, lat] = place.coordinates ?? [];
+  if (!Number.isFinite(lon) || !Number.isFinite(lat)) {
+    throw new Error(`stage point ${name} has no finite coordinates`);
+  }
+  const stage: RouteStage = { index, name, coords: [lon, lat] as Coords, kmFromStart: km };
   if (place.name.ja) stage.nameJa = place.name.ja;
   return stage;
 }
