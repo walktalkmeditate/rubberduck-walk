@@ -121,6 +121,9 @@
       width: 380px;
       height: 380px;
       display: block;
+      /* A rest place off the route lands on the frame's edge; its label must
+         not be cut off by the viewBox. */
+      overflow: visible;
     }
     .map-duck-img {
       position: absolute;
@@ -262,53 +265,64 @@
     }
 
     async function main() {
-      const params = new URLSearchParams(location.search);
-      const routeId = params.get("route");
-
       const [stateRes, feedRes] = await Promise.all([
         fetch("../state.json").then((r) => r.json()),
         fetch("../feed.json").then((r) => r.json()),
       ]);
 
-      const routeIdFinal = routeId || feedRes.duck.route || stateRes.route;
-      let route = null;
-      try {
-        route = await fetch("../routes/" + routeIdFinal + ".json").then((r) => r.json());
-      } catch {
-        route = null;
-      }
-
       renderBrand();
       renderPoem(feedRes);
-      renderMap(feedRes, route);
+      renderMap(feedRes);
       renderMapDuck(feedRes);
       renderMoon();
-      renderGoshuin(stateRes, route);
+      renderGoshuin(stateRes, feedRes);
       renderMetadata(feedRes);
       document.documentElement.dataset.ready = "1";
     }
 
-    // Place the duck image on top of the current-stage dot in the SVG map.
-    function renderMapDuck(feed) {
-      const img = document.getElementById("map-duck-img");
-      if (!feed.routePath) return;
+    // After the walk the duck rests at a closure stage whose index collides
+    // with the walk's stage numbers, and the place may lie off the route
+    // entirely (Kōya-san), so it is placed by its own coords and the map
+    // bounds stretch to keep it in frame.
+    function mapGeometry(feed) {
+      if (!feed.routePath) return null;
       const path = feed.routePath[feed.duck.route];
-      if (!Array.isArray(path) || path.length < 2) return;
+      if (!Array.isArray(path) || path.length < 2) return null;
 
-      const lons = path.map((p) => p[0]);
-      const lats = path.map((p) => p[1]);
+      const rested = feed.duck.mode === "completing" || feed.duck.mode === "resting";
+      const restingAt = rested && Array.isArray(feed.duck.coords) ? feed.duck.coords : null;
+      const framed = restingAt ? path.concat([restingAt]) : path;
+
+      const lons = framed.map((p) => p[0]);
+      const lats = framed.map((p) => p[1]);
       const minLon = Math.min(...lons);
       const maxLon = Math.max(...lons);
       const minLat = Math.min(...lats);
       const maxLat = Math.max(...lats);
       const lonRange = maxLon - minLon || 1;
       const latRange = maxLat - minLat || 1;
-      const mapW = 380;
-      const PAD = 28;
-      const stage = Math.max(1, Math.min(path.length, feed.duck.stage));
-      const curr = path[stage - 1];
-      const x = PAD + ((curr[0] - minLon) / lonRange) * (mapW - 2 * PAD);
-      const y = PAD + ((maxLat - curr[1]) / latRange) * (mapW - 2 * PAD);
+      const W = 380, H = 380, PAD = 28;
+
+      function project(lon, lat) {
+        return [
+          PAD + ((lon - minLon) / lonRange) * (W - 2 * PAD),
+          PAD + ((maxLat - lat) / latRange) * (H - 2 * PAD),
+        ];
+      }
+
+      const walked = restingAt
+        ? path
+        : path.slice(0, Math.max(1, Math.min(path.length, feed.duck.stage)));
+      const here = restingAt || walked[walked.length - 1];
+      return { path, walked, here, project };
+    }
+
+    // Place the duck image on top of the current-stage dot in the SVG map.
+    function renderMapDuck(feed) {
+      const img = document.getElementById("map-duck-img");
+      const geo = mapGeometry(feed);
+      if (!geo) return;
+      const [x, y] = geo.project(geo.here[0], geo.here[1]);
 
       // The map-wrap has padding 20px top + 10px right. The SVG sits centered in the 475px-ish cell.
       // Find the SVG's actual screen position inside map-wrap, then offset the img.
@@ -359,32 +373,14 @@
       }
     }
 
-    function renderMap(feed, route) {
+    function renderMap(feed) {
       const svg = document.getElementById("map");
       clear(svg);
-      if (!feed.routePath) return;
-      const path = feed.routePath[feed.duck.route];
-      if (!Array.isArray(path) || path.length < 2) return;
-
-      const lons = path.map((p) => p[0]);
-      const lats = path.map((p) => p[1]);
-      const minLon = Math.min(...lons);
-      const maxLon = Math.max(...lons);
-      const minLat = Math.min(...lats);
-      const maxLat = Math.max(...lats);
-      const lonRange = maxLon - minLon || 1;
-      const latRange = maxLat - minLat || 1;
-      const W = 380, H = 380, PAD = 28;
-
-      function project(lon, lat) {
-        return [
-          PAD + ((lon - minLon) / lonRange) * (W - 2 * PAD),
-          PAD + ((maxLat - lat) / latRange) * (H - 2 * PAD),
-        ];
-      }
+      const geo = mapGeometry(feed);
+      if (!geo) return;
+      const { path, walked, here, project } = geo;
 
       const fullPts = path.map((p) => project(p[0], p[1]).join(",")).join(" ");
-      const walked = path.slice(0, Math.max(1, Math.min(path.length, feed.duck.stage)));
       const walkedPts = walked.map((p) => project(p[0], p[1]).join(",")).join(" ");
 
       const full = document.createElementNS(SVG_NS, "polyline");
@@ -399,7 +395,7 @@
         svg.append(w);
       }
 
-      const last = project(walked[walked.length - 1][0], walked[walked.length - 1][1]);
+      const last = project(here[0], here[1]);
       const halo = document.createElementNS(SVG_NS, "circle");
       halo.setAttribute("cx", last[0]);
       halo.setAttribute("cy", last[1]);
@@ -417,25 +413,25 @@
       const stageName = (feed.duck.stageName || "").trim();
       const labelX = last[0];
       const labelY = last[1] + 26;
+      // A rest place off the route sits on the frame's edge; anchoring the
+      // label inward keeps it from being clipped by the SVG.
+      const anchor = labelX > 285 ? "end" : labelX < 95 ? "start" : "middle";
       const label = document.createElementNS(SVG_NS, "text");
       label.setAttribute("x", labelX);
       label.setAttribute("y", labelY);
-      label.setAttribute("text-anchor", "middle");
+      label.setAttribute("text-anchor", anchor);
       label.setAttribute("class", "map-label");
       label.textContent = stageName;
       svg.append(label);
 
-      if (route) {
-        const stage = (route.stages || []).find((s) => s.index === feed.duck.stage);
-        if (stage && stage.nameJa) {
-          const ja = document.createElementNS(SVG_NS, "text");
-          ja.setAttribute("x", labelX);
-          ja.setAttribute("y", labelY + 18);
-          ja.setAttribute("text-anchor", "middle");
-          ja.setAttribute("class", "map-label-kanji");
-          ja.textContent = stage.nameJa;
-          svg.append(ja);
-        }
+      if (feed.duck.stageNameJa) {
+        const ja = document.createElementNS(SVG_NS, "text");
+        ja.setAttribute("x", labelX);
+        ja.setAttribute("y", labelY + 18);
+        ja.setAttribute("text-anchor", anchor);
+        ja.setAttribute("class", "map-label-kanji");
+        ja.textContent = feed.duck.stageNameJa;
+        svg.append(ja);
       }
     }
 
@@ -481,18 +477,13 @@
       svg.append(path);
     }
 
-    function renderGoshuin(state, route) {
+    function renderGoshuin(state, feed) {
       const kanjiEl = document.getElementById("goshuin-kanji");
       const dateEl = document.getElementById("goshuin-date");
-      let kanji = "";
-      if (route && Array.isArray(route.stages)) {
-        const s = route.stages.find((x) => x.index === state.stage);
-        if (s && s.nameJa) kanji = s.nameJa;
-      }
-      if (!kanji) kanji = "巡礼";
+      const kanji = feed.duck.stageNameJa || "巡礼";
       kanjiEl.textContent = kanji;
       const chars = [...kanji].length;
-      const size = chars <= 2 ? 36 : chars === 3 ? 28 : chars === 4 ? 23 : 19;
+      const size = chars <= 2 ? 36 : chars === 3 ? 28 : chars === 4 ? 23 : Math.floor(80 / chars);
       kanjiEl.setAttribute("font-size", String(size));
 
       const date = (state.lastAdvancedAt || state.modeEnteredAt || "").split("-").join(".");

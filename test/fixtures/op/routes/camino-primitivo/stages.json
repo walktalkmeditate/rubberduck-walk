@@ -1,0 +1,316 @@
+{
+  "routeId": "camino-primitivo",
+  "stages": [
+    {
+      "index": 0,
+      "name": {
+        "en": "Oviedo to Grado",
+        "es": "Oviedo a Grado",
+        "ast": "Uviéu a Grau"
+      },
+      "start": {
+        "name": {
+          "en": "Cathedral of San Salvador, Oviedo"
+        },
+        "coordinates": [
+          -5.845,
+          43.36,
+          232
+        ]
+      },
+      "end": {
+        "name": {
+          "en": "Grado",
+          "ast": "Grau"
+        },
+        "coordinates": [
+          -6.074,
+          43.388,
+          76
+        ]
+      },
+      "distanceKm": 25.2
+    },
+    {
+      "index": 1,
+      "name": {
+        "en": "Grado to Salas",
+        "ast": "Grau a Salas"
+      },
+      "start": {
+        "name": {
+          "en": "Grado",
+          "ast": "Grau"
+        },
+        "coordinates": [
+          -6.074,
+          43.388,
+          76
+        ]
+      },
+      "end": {
+        "name": {
+          "en": "Salas"
+        },
+        "coordinates": [
+          -6.2569,
+          43.4082,
+          239
+        ]
+      },
+      "distanceKm": 22
+    },
+    {
+      "index": 2,
+      "name": {
+        "en": "Salas to Tineo",
+        "ast": "Salas a Tinéu"
+      },
+      "start": {
+        "name": {
+          "en": "Salas"
+        },
+        "coordinates": [
+          -6.2569,
+          43.4082,
+          239
+        ]
+      },
+      "end": {
+        "name": {
+          "en": "Tineo",
+          "ast": "Tinéu"
+        },
+        "coordinates": [
+          -6.417,
+          43.333,
+          673
+        ]
+      },
+      "distanceKm": 20
+    },
+    {
+      "index": 3,
+      "name": {
+        "en": "Tineo to Pola de Allande",
+        "ast": "Tinéu a Pola d'Ayande"
+      },
+      "start": {
+        "name": {
+          "en": "Tineo"
+        },
+        "coordinates": [
+          -6.417,
+          43.333,
+          673
+        ]
+      },
+      "end": {
+        "name": {
+          "en": "Pola de Allande"
+        },
+        "coordinates": [
+          -6.617,
+          43.267,
+          524
+        ]
+      },
+      "distanceKm": 28
+    },
+    {
+      "index": 4,
+      "name": {
+        "en": "Pola de Allande to La Mesa",
+        "ast": "Pola d'Ayande a La Mesa"
+      },
+      "start": {
+        "name": {
+          "en": "Pola de Allande"
+        },
+        "coordinates": [
+          -6.617,
+          43.267,
+          524
+        ]
+      },
+      "end": {
+        "name": {
+          "en": "La Mesa"
+        },
+        "coordinates": [
+          -6.804,
+          43.218,
+          860
+        ]
+      },
+      "distanceKm": 21.7
+    },
+    {
+      "index": 5,
+      "name": {
+        "en": "La Mesa to Grandas de Salime"
+      },
+      "start": {
+        "name": {
+          "en": "La Mesa"
+        },
+        "coordinates": [
+          -6.804,
+          43.218,
+          860
+        ]
+      },
+      "end": {
+        "name": {
+          "en": "Grandas de Salime"
+        },
+        "coordinates": [
+          -6.876,
+          43.218,
+          557
+        ]
+      },
+      "distanceKm": 16.3
+    },
+    {
+      "index": 6,
+      "name": {
+        "en": "Grandas de Salime to A Fonsagrada",
+        "gl": "Grandas de Salime a A Fonsagrada"
+      },
+      "start": {
+        "name": {
+          "en": "Grandas de Salime"
+        },
+        "coordinates": [
+          -6.876,
+          43.218,
+          557
+        ]
+      },
+      "end": {
+        "name": {
+          "en": "A Fonsagrada"
+        },
+        "coordinates": [
+          -7.067,
+          43.133,
+          965
+        ]
+      },
+      "distanceKm": 26.3
+    },
+    {
+      "index": 7,
+      "name": {
+        "en": "A Fonsagrada to O Cádavo",
+        "gl": "A Fonsagrada a O Cádavo"
+      },
+      "start": {
+        "name": {
+          "en": "A Fonsagrada"
+        },
+        "coordinates": [
+          -7.067,
+          43.133,
+          965
+        ]
+      },
+      "end": {
+        "name": {
+          "en": "O Cádavo (Baleira)"
+        },
+        "coordinates": [
+          -7.246,
+          43.017,
+          720
+        ]
+      },
+      "distanceKm": 25.2
+    },
+    {
+      "index": 8,
+      "name": {
+        "en": "O Cádavo to Lugo",
+        "gl": "O Cádavo a Lugo"
+      },
+      "start": {
+        "name": {
+          "en": "O Cádavo (Baleira)"
+        },
+        "coordinates": [
+          -7.246,
+          43.017,
+          720
+        ]
+      },
+      "end": {
+        "name": {
+          "en": "Lugo"
+        },
+        "coordinates": [
+          -7.557,
+          43.012,
+          465
+        ]
+      },
+      "distanceKm": 30.5
+    },
+    {
+      "index": 9,
+      "name": {
+        "en": "Lugo to San Romao da Retorta",
+        "gl": "Lugo a San Romao da Retorta"
+      },
+      "start": {
+        "name": {
+          "en": "Lugo"
+        },
+        "coordinates": [
+          -7.557,
+          43.012,
+          465
+        ]
+      },
+      "end": {
+        "name": {
+          "en": "San Romao da Retorta"
+        },
+        "coordinates": [
+          -7.736,
+          42.956,
+          577
+        ]
+      },
+      "distanceKm": 19.2
+    },
+    {
+      "index": 10,
+      "name": {
+        "en": "San Romao da Retorta to Melide",
+        "gl": "San Romao da Retorta a Melide"
+      },
+      "start": {
+        "name": {
+          "en": "San Romao da Retorta"
+        },
+        "coordinates": [
+          -7.736,
+          42.956,
+          577
+        ]
+      },
+      "end": {
+        "name": {
+          "en": "Melide"
+        },
+        "coordinates": [
+          -8.017,
+          42.917,
+          456
+        ]
+      },
+      "distanceKm": 28.5
+    }
+  ]
+}

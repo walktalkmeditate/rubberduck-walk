@@ -1,0 +1,10 @@
+{
+  "name": "Kumano Nachi Taisha",
+  "nameJa": "熊野那智大社",
+  "sealJa": "那智",
+  "coords": [135.89017, 33.66858],
+  "transitStages": [
+    { "index": 1, "name": "Kumano Hayatama Taisha", "nameJa": "熊野速玉大社", "coords": [135.98489, 33.73138] },
+    { "index": 2, "name": "Kumano Nachi Taisha", "nameJa": "熊野那智大社", "coords": [135.89017, 33.66858] }
+  ]
+}

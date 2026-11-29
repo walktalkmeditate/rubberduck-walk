@@ -1,0 +1,59 @@
+{
+  "release": "v1.13.0",
+  "pilgrimages": [
+    {
+      "id": "camino-de-santiago",
+      "name": {
+        "en": "Camino de Santiago",
+        "es": "Camino de Santiago"
+      },
+      "kind": "alternatives",
+      "sections": [
+        "camino-frances",
+        "camino-norte",
+        "camino-primitivo",
+        "camino-ingles",
+        "camino-portugues"
+      ]
+    },
+    {
+      "id": "kumano-kodo",
+      "name": {
+        "en": "Kumano Kodō",
+        "ja": "熊野古道"
+      },
+      "kind": "alternatives",
+      "sections": [
+        "kumano-kodo-nakahechi",
+        "kumano-kodo-kohechi",
+        "kumano-kodo-iseji",
+        "kumano-kodo-ohechi"
+      ]
+    },
+    {
+      "id": "shikoku-88",
+      "name": {
+        "en": "Shikoku 88 Temple Pilgrimage",
+        "ja": "四国八十八箇所"
+      },
+      "kind": "legs",
+      "sections": [
+        "shikoku-88-awa",
+        "shikoku-88-tosa",
+        "shikoku-88-iyo",
+        "shikoku-88-sanuki"
+      ]
+    },
+    {
+      "id": "st-olav-ways",
+      "name": {
+        "en": "St. Olav Ways",
+        "nb": "St. Olavsvegene"
+      },
+      "kind": "alternatives",
+      "sections": [
+        "st-olav-ways-gudbrandsdalsleden"
+      ]
+    }
+  ]
+}

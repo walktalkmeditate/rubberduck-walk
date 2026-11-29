@@ -4,15 +4,15 @@ description: The duck's daily walk — advance, decide kind, write entry, build 
 
 Daily walk pipeline. All steps are shell commands; no inline tsx scripts needed.
 
-1. **Advance.** `./duck advance` — always runs, idempotent on `lastAdvancedAt`.
+1. **Advance.** `./duck advance` — always runs, idempotent on `lastAdvancedAt`. On a resting duck's departure day it may set out on a new route chosen from open-pilgrimages (writes `routes/<id>.json`, mode becomes `beginning`); if the catalog can't be fetched it stays resting — carry on as a resting day.
 
 2. **Entry-exists guard.** Check `entries/<today>-*.md` exists (today = UTC date via `date -u +%Y-%m-%d`). If a file matches: read its `heardId` from frontmatter and call `./duck record-usage <heardId> <kind>` (where kind = "meditation" if filename is `<today>-meditation.md`, else "heard"). Then skip ahead to step 7. (Reconciles a partial prior run.)
 
-3. **Pick day kind.** `./duck pick-kind` — prints JSON `{"dayKind": "walk-with-line"|"meditate", "entryKind": "offering"|"threshold"|"meditation"}`.
+3. **Pick day kind.** `./duck pick-kind` — prints JSON `{"dayKind": "walk-with-line"|"meditate", "entryKind": "offering"|"threshold"|"meditation"}`. It returns `threshold` on the departure day (mode `beginning` entered today) as well as on arrival.
 
 4. **Pick line.** `./duck pick-line` — prints `{"id": "...", "text": "..."}` or `null`. If `null`, treat as empty pool: force `dayKind=walk-with-line` and omit heard from the entry.
 
-5. **Weather + km.** `npm run weather 2>/dev/null || echo unknown`. Look up `kmFromStart` from `routes/<state.route>.json` for `state.stage`.
+5. **Weather + km.** `npm run weather 2>/dev/null || echo unknown`. Look up `kmFromStart` from `routes/<state.route>.json` for the stage whose `name` equals `state.stageName` (search `stages`, then `closure.transitStages`; indexes collide, names do not). Omit `kmFromStart` if that stage has none.
 
 6. **Write entry by dayKind.**
 
@@ -37,6 +37,8 @@ Daily walk pipeline. All steps are shell commands; no inline tsx scripts needed.
     git push
     bash scripts/purge.sh
     ```
+
+    On a departure day the commit also carries the new `routes/<id>.json`; on resting days it carries `archive/<route>.json`.
 
 Glyph palette, voice rules, banned-abstraction list, self-review checklist all live in `CLAUDE.md`.
 

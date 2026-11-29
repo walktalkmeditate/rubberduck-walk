@@ -30,13 +30,49 @@ export interface Route {
   country: string;
   distanceKm: number;
   stages: RouteStage[];
+  /** Japanese localized route name, sourced from open-pilgrimages. */
+  nameJa?: string;
+  pilgrimage?: string;
+  pilgrimageName?: string;
+  pilgrimageNameJa?: string;
+  sections?: string[];
+  source?: string;
   /** Optional route-specific closure site used when mode=completing. */
-  closure?: {
-    name: string;
-    coords: Coords;
-    transitStages: RouteStage[];
-  };
+  closure?: Closure;
 }
+
+export interface Closure {
+  name: string;
+  nameJa?: string;
+  sealJa?: string;
+  coords: Coords;
+  transitStages: RouteStage[];
+}
+
+export interface Localized { en: string; ja?: string; [lang: string]: string | undefined }
+
+export interface OpStage {
+  index: number;
+  name: Localized;
+  start: { name: Localized; coordinates: number[] };
+  end: { name: Localized; coordinates: number[] };
+  distanceKm: number;
+}
+
+export interface CatalogSection {
+  id: string;
+  pilgrimageId: string;
+  name: Localized;
+  start: Coords;
+  openMonths?: number[];
+  distanceKm: number;
+  country?: string;
+  stages: OpStage[] | null;
+}
+
+export interface CatalogPilgrimage { id: string; name: Localized; kind: "alternatives" | "legs"; sections: string[] }
+
+export interface Catalog { release: string; pilgrimages: CatalogPilgrimage[]; sections: Record<string, CatalogSection> }
 
 export interface EntryFrontmatter {
   date: string;          // "YYYY-MM-DD"
@@ -64,6 +100,7 @@ export interface Entry extends EntryFrontmatter {
 }
 
 export interface FeedDuck {
+  stageNameJa?: string;
   route: string;
   routeName: string;
   stage: number;
@@ -80,6 +117,7 @@ export interface FeedDuck {
 }
 
 export interface FeedEntry {
+  stageNameJa?: string;
   date: string;
   route: string;
   stage: number;
@@ -102,9 +140,21 @@ export interface FeedEntry {
   heardId?: string;
 }
 
+export interface Archive {
+  route: string; pilgrimage: string; name: string; nameJa?: string; sealJa?: string;
+  startedAt: string; restedAt: string; lastDate: string; km: number;
+  path: Coords[]; entries: FeedEntry[];
+}
+
+export interface PilgrimageSummary {
+  route: string; name: string; nameJa?: string; sealJa?: string;
+  startedAt: string; restedAt: string; lastDate: string; km: number; archive: string;
+}
+
 export interface Feed {
   generatedAt: string;  // ISO 8601 UTC
   duck: FeedDuck;
   entries: FeedEntry[];
   routePath: Record<string, Coords[]>;  // route id → ordered coords
+  pilgrimages?: PilgrimageSummary[];
 }

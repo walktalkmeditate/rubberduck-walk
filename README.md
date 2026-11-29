@@ -12,7 +12,7 @@ One stage a day. Most days nothing happens. Some days a sentence.
 
 ## how it works
 
-A cron fires once a day. The duck advances one stage on `state.json`.
+A cron fires once a day. The duck advances one stage on `state.json`, or, after its rest, sets out on a new route.
 On about half of walking days it drafts a small entry (≤20 words, no "I",
 present tense, no exclamation marks) and saves it to `entries/`. Then
 `feed.json` rebuilds, the OG card re-renders, the commit goes out as
@@ -32,9 +32,14 @@ present tense, no exclamation marks) and saves it to `entries/`. Then
 A linter enforces the hard rules. A bad draft never reaches the feed —
 the duck goes silent instead.
 
-## the route
+## the routes
 
-Shikoku 88 — 88 temples, ~1,200 km, walked one small step at a time.
+The duck walked the Shikoku 88 first (~1,200 km, finished at Kōya-san on
+2026-07-29). After each pilgrimage it rests one lunar cycle, then sets out
+on the new moon along a route it chooses itself from
+[open-pilgrimages](https://github.com/walktalkmeditate/open-pilgrimages):
+somewhere it has not walked, open in that season, nearest to where it stands.
+New routes added there are found on their own.
 
 See [`CLAUDE.md`](./CLAUDE.md) for the full playbook (voice, checklist, flow).
 

@@ -1,0 +1,133 @@
+{
+  "routeId": "kumano-kodo-kohechi",
+  "stages": [
+    {
+      "index": 0,
+      "name": {
+        "en": "Koyasan to Omata",
+        "ja": "高野山〜大股"
+      },
+      "start": {
+        "name": {
+          "en": "Koyasan",
+          "ja": "高野山"
+        },
+        "coordinates": [
+          135.582004,
+          34.212105,
+          830
+        ],
+        "note": "OpenStreetMap node/8735601530 (place=quarter, name=高野山, name:en=\"Koyasan\", official_name=大字高野山, wikidata=Q535065), 415 m from the walked line, which begins at the Kohechi relation's own northern terminus on the eastern edge of the town. One alternative was measured and not taken: node/2506691335 (place=town, name=高野町, name:en=\"Kōya\"), 369 m off — 46 m nearer, but it names the municipality rather than Koyasan itself. Both are inside the 500 m the build snaps across, so neither needs an offLineMeters declaration. The third ordinate is the SRTM 30 m elevation at this coordinate, 825 m, rounded to 830."
+      },
+      "end": {
+        "name": {
+          "en": "Omata",
+          "ja": "大股"
+        },
+        "coordinates": [
+          135.6311521,
+          34.1050563,
+          700
+        ],
+        "note": "OpenStreetMap node/4432308131 (place=neighbourhood, name=大股, name:en=\"Omata\"), 31 m from the walked line at 17.20 km. The third ordinate is the SRTM 30 m elevation at this coordinate, 700 m."
+      },
+      "distanceKm": 16.7
+    },
+    {
+      "index": 1,
+      "name": {
+        "en": "Omata to Miura-guchi",
+        "ja": "大股〜三浦口"
+      },
+      "start": {
+        "name": {
+          "en": "Omata",
+          "ja": "大股"
+        },
+        "coordinates": [
+          135.6311521,
+          34.1050563,
+          700
+        ],
+        "note": "OpenStreetMap node/4432308131 (place=neighbourhood, name=大股, name:en=\"Omata\"), 31 m from the walked line at 17.20 km. The third ordinate is the SRTM 30 m elevation at this coordinate, 700 m."
+      },
+      "end": {
+        "name": {
+          "en": "Miura-guchi",
+          "ja": "三浦口"
+        },
+        "coordinates": [
+          135.695589,
+          34.033871,
+          340
+        ],
+        "note": "OpenStreetMap node/1426712525 (place=quarter, name=五百瀬, name:en=\"Imoze\"), 148 m from the walked line at 30.54 km. OpenStreetMap carries no node named 三浦口, the name this overnight stop goes by; Imoze is the quarter at the valley crossing between the Obako-toge descent and the Miura-toge climb, and it is the settlement of that level here. Two nearer nodes were measured and not taken: node/7475989892 (place=neighbourhood, name=三田谷, name:en=\"Bitadani\"), 34 m off at 30.18 km, a neighbourhood inside Imoze at the mouth of the Bitadani stream, and node/1426712521 (place=quarter, name=三浦, name:en=\"Miura\"), 31 m off at 31.65 km, on the far side of the river where the climb to Miura-toge begins. All three sit well inside the 500 m the build snaps across, so the choice changes where the day is cut, not whether it can be. The third ordinate is the SRTM 30 m elevation at this coordinate, 339 m, rounded to 340."
+      },
+      "distanceKm": 13.1
+    },
+    {
+      "index": 2,
+      "name": {
+        "en": "Miura-guchi to Totsukawa Onsen",
+        "ja": "三浦口〜十津川温泉"
+      },
+      "start": {
+        "name": {
+          "en": "Miura-guchi",
+          "ja": "三浦口"
+        },
+        "coordinates": [
+          135.695589,
+          34.033871,
+          340
+        ],
+        "note": "OpenStreetMap node/1426712525 (place=quarter, name=五百瀬, name:en=\"Imoze\"), 148 m from the walked line at 30.54 km. OpenStreetMap carries no node named 三浦口, the name this overnight stop goes by; Imoze is the quarter at the valley crossing between the Obako-toge descent and the Miura-toge climb, and it is the settlement of that level here. Two nearer nodes were measured and not taken: node/7475989892 (place=neighbourhood, name=三田谷, name:en=\"Bitadani\"), 34 m off at 30.18 km, a neighbourhood inside Imoze at the mouth of the Bitadani stream, and node/1426712521 (place=quarter, name=三浦, name:en=\"Miura\"), 31 m off at 31.65 km, on the far side of the river where the climb to Miura-toge begins. All three sit well inside the 500 m the build snaps across, so the choice changes where the day is cut, not whether it can be. The third ordinate is the SRTM 30 m elevation at this coordinate, 339 m, rounded to 340."
+      },
+      "end": {
+        "name": {
+          "en": "Totsukawa Onsen",
+          "ja": "十津川温泉"
+        },
+        "coordinates": [
+          135.7582237,
+          33.9368855,
+          170
+        ],
+        "note": "OpenStreetMap node/5702160126 (tourism=attraction, name=小辺路 果無集落登山口 — the Kohechi's Hatenashi settlement trailhead), 3 m from the walked line at 49.60 km. The onsen village itself is 1,042 m east across the Totsukawa and the walked line does not enter it: node/2970208333 (amenity=public_bath, bath:type=onsen, name=十津川温泉 庵の湯) and node/1707260812 (amenity=bus_station, name=十津川バスセンター) each measure 1,042 m from the line, twice the 500 m the build can snap across. Anchoring on the village would have required an offLineMeters declaration and would have counted a kilometre of road nobody walks as trail; anchoring where the Kohechi reaches the valley keeps the measured day equal to the walked one, and the walker's kilometre to the lodging is the same detour on both evenings. The third ordinate is the SRTM 30 m elevation at this coordinate, 172 m, rounded to 170."
+      },
+      "distanceKm": 18.8
+    },
+    {
+      "index": 3,
+      "name": {
+        "en": "Totsukawa Onsen to Kumano Hongu Taisha",
+        "ja": "十津川温泉〜熊野本宮大社"
+      },
+      "start": {
+        "name": {
+          "en": "Totsukawa Onsen",
+          "ja": "十津川温泉"
+        },
+        "coordinates": [
+          135.7582237,
+          33.9368855,
+          170
+        ],
+        "note": "OpenStreetMap node/5702160126 (tourism=attraction, name=小辺路 果無集落登山口 — the Kohechi's Hatenashi settlement trailhead), 3 m from the walked line at 49.60 km. The onsen village itself is 1,042 m east across the Totsukawa and the walked line does not enter it: node/2970208333 (amenity=public_bath, bath:type=onsen, name=十津川温泉 庵の湯) and node/1707260812 (amenity=bus_station, name=十津川バスセンター) each measure 1,042 m from the line, twice the 500 m the build can snap across. Anchoring on the village would have required an offLineMeters declaration and would have counted a kilometre of road nobody walks as trail; anchoring where the Kohechi reaches the valley keeps the measured day equal to the walked one, and the walker's kilometre to the lodging is the same detour on both evenings. The third ordinate is the SRTM 30 m elevation at this coordinate, 172 m, rounded to 170."
+      },
+      "end": {
+        "name": {
+          "en": "Kumano Hongu Taisha",
+          "ja": "熊野本宮大社"
+        },
+        "coordinates": [
+          135.7736668,
+          33.8403988,
+          80
+        ],
+        "note": "OpenStreetMap way/797748245 (amenity=place_of_worship, religion=shinto, name=熊野本宮大社, name:en=\"Kumano Hongū Taisha\", wikidata=Q705035, ref:whc=1142-07bis), whose centre is 51 m from the walked line's last vertex. The Nakahechi's own final anchor for the same shrine sits at 135.774,33.840, 3 m from that vertex; this section pins the shrine's OpenStreetMap way instead, and both are inside the 500 m the build snaps across. The third ordinate is 80 m, the figure the Nakahechi already declares for this shrine, kept so the dataset does not give one place two heights; the SRTM 30 m model reads 96 m at the way's centre and 90 m at the line's last vertex."
+      },
+      "distanceKm": 14.6
+    }
+  ]
+}

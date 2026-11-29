@@ -1,0 +1,56 @@
+{
+  "id": "camino-portugues",
+  "name": {
+    "en": "Camino Portugués (Central)",
+    "pt": "Caminho Português (Central)",
+    "es": "Camino Portugués (Central)",
+    "gl": "Camiño Portugués (Central)",
+    "ja": "ポルトガル人の道（中央ルート）"
+  },
+  "pilgrimage": {
+    "id": "camino-de-santiago",
+    "name": {
+      "en": "Camino de Santiago",
+      "es": "Camino de Santiago"
+    },
+    "kind": "alternatives",
+    "order": 5
+  },
+  "overview": {
+    "distanceKm": 243,
+    "startPoint": {
+      "name": {
+        "en": "Porto Cathedral (Sé do Porto)",
+        "pt": "Sé do Porto",
+        "es": "Catedral de Oporto"
+      },
+      "coordinates": [
+        -8.611,
+        41.143,
+        80
+      ]
+    },
+    "countries": [
+      "PT",
+      "ES"
+    ]
+  },
+  "logistics": {
+    "seasonalAvailability": {
+      "openMonths": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ]
+    }
+  }
+}

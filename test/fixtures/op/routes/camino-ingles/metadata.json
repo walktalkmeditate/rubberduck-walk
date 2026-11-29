@@ -1,0 +1,54 @@
+{
+  "id": "camino-ingles",
+  "name": {
+    "en": "Camino Inglés (English Way)",
+    "es": "Camino Inglés",
+    "gl": "Camiño Inglés",
+    "ja": "イギリス人の道"
+  },
+  "pilgrimage": {
+    "id": "camino-de-santiago",
+    "name": {
+      "en": "Camino de Santiago",
+      "es": "Camino de Santiago"
+    },
+    "kind": "alternatives",
+    "order": 4
+  },
+  "overview": {
+    "distanceKm": 112,
+    "startPoint": {
+      "name": {
+        "en": "Curuxeiras pier, Ferrol (historic port of arrival)",
+        "es": "Muelle de Curuxeiras, Ferrol",
+        "gl": "Peirao de Curuxeiras, Ferrol"
+      },
+      "coordinates": [
+        -8.2436,
+        43.4777,
+        2
+      ]
+    },
+    "countries": [
+      "ES"
+    ]
+  },
+  "logistics": {
+    "seasonalAvailability": {
+      "openMonths": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ]
+    }
+  }
+}

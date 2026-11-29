@@ -1,0 +1,56 @@
+{
+  "id": "camino-frances",
+  "name": {
+    "en": "Camino de Santiago (Frances)",
+    "es": "Camino de Santiago (Francés)",
+    "fr": "Chemin de Saint-Jacques (Voie française)",
+    "gl": "Camiño de Santiago (Francés)",
+    "ja": "サンティアゴ巡礼路（フランス人の道）"
+  },
+  "pilgrimage": {
+    "id": "camino-de-santiago",
+    "name": {
+      "en": "Camino de Santiago",
+      "es": "Camino de Santiago"
+    },
+    "kind": "alternatives",
+    "order": 1
+  },
+  "overview": {
+    "distanceKm": 764,
+    "startPoint": {
+      "name": {
+        "en": "Saint-Jean-Pied-de-Port",
+        "fr": "Saint-Jean-Pied-de-Port",
+        "eu": "Donibane Garazi"
+      },
+      "coordinates": [
+        -1.236,
+        43.163,
+        172
+      ]
+    },
+    "countries": [
+      "FR",
+      "ES"
+    ]
+  },
+  "logistics": {
+    "seasonalAvailability": {
+      "openMonths": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ]
+    }
+  }
+}

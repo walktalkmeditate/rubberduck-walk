@@ -1,0 +1,725 @@
+{
+  "routeId": "st-olav-ways-gudbrandsdalsleden",
+  "stages": [
+    {
+      "index": 0,
+      "name": {
+        "en": "Mariakirken to Sæteren gård",
+        "nb": "Mariakirken–Sæteren gård"
+      },
+      "start": {
+        "name": {
+          "en": "Mariakirken"
+        },
+        "coordinates": [
+          10.7617508,
+          59.9034732,
+          10
+        ],
+        "note": "OpenStreetMap node/2452502718 (historic=monument, name=Mariakirken), at the ruins of St Mary's Church in Oslo's medieval town — way/257875433 (historic=ruins, wikidata=Q1133099), which Wikidata's item for the church, Q1133099, names as its OpenStreetMap way (P10689). The walked line begins at relation 1370273's own southern end, 65 m from this node."
+      },
+      "end": {
+        "name": {
+          "en": "Sæteren gård"
+        },
+        "coordinates": [
+          10.5621885,
+          59.9478038,
+          190
+        ],
+        "note": "OpenStreetMap node/530783833 (name=Sæteren gård, tourism=wilderness_hut), 372 m from the walked line. Chosen inside the 20-30 km band. The lodging is itself the anchor: no settlement node lies within 1.5 km of it."
+      },
+      "distanceKm": 23.4
+    },
+    {
+      "index": 1,
+      "name": {
+        "en": "Sæteren gård to Sundvollen",
+        "nb": "Sæteren gård–Sundvollen"
+      },
+      "start": {
+        "name": {
+          "en": "Sæteren gård"
+        },
+        "coordinates": [
+          10.5621885,
+          59.9478038,
+          190
+        ],
+        "note": "OpenStreetMap node/530783833 (name=Sæteren gård, tourism=wilderness_hut), 372 m from the walked line. Chosen inside the 20-30 km band. The lodging is itself the anchor: no settlement node lies within 1.5 km of it."
+      },
+      "end": {
+        "name": {
+          "en": "Sundvollen"
+        },
+        "coordinates": [
+          10.3071438,
+          60.062583,
+          70
+        ],
+        "note": "OpenStreetMap node/6234312533 (name=Sundvollen, place=village, wikidata=Q2385157), 8 m from the walked line. Chosen inside the 20-30 km band. Chosen for Sundvolden hotell (OpenStreetMap way/697935467), a named lodging within 1.5 km."
+      },
+      "distanceKm": 24.9
+    },
+    {
+      "index": 2,
+      "name": {
+        "en": "Sundvollen to Klekken",
+        "nb": "Sundvollen–Klekken"
+      },
+      "start": {
+        "name": {
+          "en": "Sundvollen"
+        },
+        "coordinates": [
+          10.3071438,
+          60.062583,
+          70
+        ],
+        "note": "OpenStreetMap node/6234312533 (name=Sundvollen, place=village, wikidata=Q2385157), 8 m from the walked line. Chosen inside the 20-30 km band. Chosen for Sundvolden hotell (OpenStreetMap way/697935467), a named lodging within 1.5 km."
+      },
+      "end": {
+        "name": {
+          "en": "Klekken"
+        },
+        "coordinates": [
+          10.3180985,
+          60.1649375,
+          200
+        ],
+        "note": "OpenStreetMap node/9665422415 (name=Klekken, place=hamlet), 476 m from the walked line. Chosen inside the 20-30 km band. Chosen for Klækken Hotell (OpenStreetMap node/1259163400), a named lodging within 1.5 km."
+      },
+      "distanceKm": 24.9
+    },
+    {
+      "index": 3,
+      "name": {
+        "en": "Klekken to Granavollen",
+        "nb": "Klekken–Granavollen"
+      },
+      "start": {
+        "name": {
+          "en": "Klekken"
+        },
+        "coordinates": [
+          10.3180985,
+          60.1649375,
+          200
+        ],
+        "note": "OpenStreetMap node/9665422415 (name=Klekken, place=hamlet), 476 m from the walked line. Chosen inside the 20-30 km band. Chosen for Klækken Hotell (OpenStreetMap node/1259163400), a named lodging within 1.5 km."
+      },
+      "end": {
+        "name": {
+          "en": "Granavollen"
+        },
+        "coordinates": [
+          10.5286056,
+          60.366825,
+          350
+        ],
+        "note": "OpenStreetMap node/9076113060 (name=Granavollen, place=hamlet), 0 m from the walked line. Chosen by the fallback arm, the band holding no candidate. Chosen for Granavolden Gjæstgiveri (OpenStreetMap node/1902970226), a named lodging within 1.5 km."
+      },
+      "distanceKm": 31.3
+    },
+    {
+      "index": 4,
+      "name": {
+        "en": "Granavollen to Alstad",
+        "nb": "Granavollen–Alstad"
+      },
+      "start": {
+        "name": {
+          "en": "Granavollen"
+        },
+        "coordinates": [
+          10.5286056,
+          60.366825,
+          350
+        ],
+        "note": "OpenStreetMap node/9076113060 (name=Granavollen, place=hamlet), 0 m from the walked line. Chosen by the fallback arm, the band holding no candidate. Chosen for Granavolden Gjæstgiveri (OpenStreetMap node/1902970226), a named lodging within 1.5 km."
+      },
+      "end": {
+        "name": {
+          "en": "Alstad"
+        },
+        "coordinates": [
+          10.8203049,
+          60.6811228,
+          250
+        ],
+        "note": "OpenStreetMap node/9702200235 (name=Alstad, place=hamlet), 383 m from the walked line. Chosen by the fallback arm, the band holding no candidate. Chosen for Hoff Gjestgiveri (OpenStreetMap way/928625231), a named lodging within 1.5 km."
+      },
+      "distanceKm": 49.6
+    },
+    {
+      "index": 5,
+      "name": {
+        "en": "Alstad to Gjøvik",
+        "nb": "Alstad–Gjøvik"
+      },
+      "start": {
+        "name": {
+          "en": "Alstad"
+        },
+        "coordinates": [
+          10.8203049,
+          60.6811228,
+          250
+        ],
+        "note": "OpenStreetMap node/9702200235 (name=Alstad, place=hamlet), 383 m from the walked line. Chosen by the fallback arm, the band holding no candidate. Chosen for Hoff Gjestgiveri (OpenStreetMap way/928625231), a named lodging within 1.5 km."
+      },
+      "end": {
+        "name": {
+          "en": "Gjøvik"
+        },
+        "coordinates": [
+          10.6934904,
+          60.796633,
+          160
+        ],
+        "note": "OpenStreetMap node/31264090 (name=Gjøvik, place=town, wikidata=Q5420717), 414 m from the walked line. Chosen inside the 20-30 km band. Chosen for Brusveen gård (OpenStreetMap node/6808271311), a named lodging within 1.5 km."
+      },
+      "distanceKm": 24.4
+    },
+    {
+      "index": 6,
+      "name": {
+        "en": "Gjøvik to Biri",
+        "nb": "Gjøvik–Biri"
+      },
+      "start": {
+        "name": {
+          "en": "Gjøvik"
+        },
+        "coordinates": [
+          10.6934904,
+          60.796633,
+          160
+        ],
+        "note": "OpenStreetMap node/31264090 (name=Gjøvik, place=town, wikidata=Q5420717), 414 m from the walked line. Chosen inside the 20-30 km band. Chosen for Brusveen gård (OpenStreetMap node/6808271311), a named lodging within 1.5 km."
+      },
+      "end": {
+        "name": {
+          "en": "Biri"
+        },
+        "coordinates": [
+          10.6094855,
+          60.9565725,
+          140
+        ],
+        "note": "OpenStreetMap node/317608349 (name=Biri, place=village), 25 m from the walked line. Chosen inside the 20-30 km band. Chosen for Vertshuset V-E6 (OpenStreetMap node/6808271312), a named lodging within 1.5 km."
+      },
+      "distanceKm": 22.7
+    },
+    {
+      "index": 7,
+      "name": {
+        "en": "Biri to Vingnes",
+        "nb": "Biri–Vingnes"
+      },
+      "start": {
+        "name": {
+          "en": "Biri"
+        },
+        "coordinates": [
+          10.6094855,
+          60.9565725,
+          140
+        ],
+        "note": "OpenStreetMap node/317608349 (name=Biri, place=village), 25 m from the walked line. Chosen inside the 20-30 km band. Chosen for Vertshuset V-E6 (OpenStreetMap node/6808271312), a named lodging within 1.5 km."
+      },
+      "end": {
+        "name": {
+          "en": "Vingnes"
+        },
+        "coordinates": [
+          10.4444687,
+          61.1053344,
+          130
+        ],
+        "note": "OpenStreetMap node/7157414792 (name=Vingnes, place=suburb), 13 m from the walked line. Chosen inside the 20-30 km band. Chosen for Suttestad gård (OpenStreetMap node/6808271322), a named lodging within 1.5 km."
+      },
+      "distanceKm": 25.4
+    },
+    {
+      "index": 8,
+      "name": {
+        "en": "Vingnes to Kruke",
+        "nb": "Vingnes–Kruke"
+      },
+      "start": {
+        "name": {
+          "en": "Vingnes"
+        },
+        "coordinates": [
+          10.4444687,
+          61.1053344,
+          130
+        ],
+        "note": "OpenStreetMap node/7157414792 (name=Vingnes, place=suburb), 13 m from the walked line. Chosen inside the 20-30 km band. Chosen for Suttestad gård (OpenStreetMap node/6808271322), a named lodging within 1.5 km."
+      },
+      "end": {
+        "name": {
+          "en": "Kruke"
+        },
+        "coordinates": [
+          10.4221119,
+          61.2763732,
+          480
+        ],
+        "note": "OpenStreetMap node/9659906306 (name=Kruke, place=hamlet), 116 m from the walked line. Chosen inside the 20-30 km band. Chosen for Skåden Gard (OpenStreetMap node/1821221821), a named lodging within 1.5 km."
+      },
+      "distanceKm": 25.2
+    },
+    {
+      "index": 9,
+      "name": {
+        "en": "Kruke to Sletring",
+        "nb": "Kruke–Sletring"
+      },
+      "start": {
+        "name": {
+          "en": "Kruke"
+        },
+        "coordinates": [
+          10.4221119,
+          61.2763732,
+          480
+        ],
+        "note": "OpenStreetMap node/9659906306 (name=Kruke, place=hamlet), 116 m from the walked line. Chosen inside the 20-30 km band. Chosen for Skåden Gard (OpenStreetMap node/1821221821), a named lodging within 1.5 km."
+      },
+      "end": {
+        "name": {
+          "en": "Sletring"
+        },
+        "coordinates": [
+          10.2409167,
+          61.4125389,
+          290
+        ],
+        "note": "OpenStreetMap node/9634874637 (name=Sletring, place=hamlet), 379 m from the walked line. Chosen inside the 20-30 km band. Chosen for Fåvang Turistsenter (OpenStreetMap node/3663314987), a named lodging within 1.5 km."
+      },
+      "distanceKm": 24.9
+    },
+    {
+      "index": 10,
+      "name": {
+        "en": "Sletring to Frya",
+        "nb": "Sletring–Frya"
+      },
+      "start": {
+        "name": {
+          "en": "Sletring"
+        },
+        "coordinates": [
+          10.2409167,
+          61.4125389,
+          290
+        ],
+        "note": "OpenStreetMap node/9634874637 (name=Sletring, place=hamlet), 379 m from the walked line. Chosen inside the 20-30 km band. Chosen for Fåvang Turistsenter (OpenStreetMap node/3663314987), a named lodging within 1.5 km."
+      },
+      "end": {
+        "name": {
+          "en": "Frya"
+        },
+        "coordinates": [
+          10.0452592,
+          61.5488438,
+          230
+        ],
+        "note": "OpenStreetMap node/3042543294 (name=Frya, place=village), 188 m from the walked line. Chosen inside the 20-30 km band. Chosen for Enden Camping (OpenStreetMap node/3663314596), a named lodging within 1.5 km."
+      },
+      "distanceKm": 24.7
+    },
+    {
+      "index": 11,
+      "name": {
+        "en": "Frya to Klomstad",
+        "nb": "Frya–Klomstad"
+      },
+      "start": {
+        "name": {
+          "en": "Frya"
+        },
+        "coordinates": [
+          10.0452592,
+          61.5488438,
+          230
+        ],
+        "note": "OpenStreetMap node/3042543294 (name=Frya, place=village), 188 m from the walked line. Chosen inside the 20-30 km band. Chosen for Enden Camping (OpenStreetMap node/3663314596), a named lodging within 1.5 km."
+      },
+      "end": {
+        "name": {
+          "en": "Klomstad"
+        },
+        "coordinates": [
+          9.7096326,
+          61.6677341,
+          310
+        ],
+        "note": "OpenStreetMap node/9633674428 (name=Klomstad, place=hamlet), 127 m from the walked line. Chosen inside the 20-30 km band. Chosen for Vertshuset Sinclair (OpenStreetMap node/2248480444), a named lodging within 1.5 km."
+      },
+      "distanceKm": 29.8
+    },
+    {
+      "index": 12,
+      "name": {
+        "en": "Klomstad to Rukin",
+        "nb": "Klomstad–Rukin"
+      },
+      "start": {
+        "name": {
+          "en": "Klomstad"
+        },
+        "coordinates": [
+          9.7096326,
+          61.6677341,
+          310
+        ],
+        "note": "OpenStreetMap node/9633674428 (name=Klomstad, place=hamlet), 127 m from the walked line. Chosen inside the 20-30 km band. Chosen for Vertshuset Sinclair (OpenStreetMap node/2248480444), a named lodging within 1.5 km."
+      },
+      "end": {
+        "name": {
+          "en": "Rukin"
+        },
+        "coordinates": [
+          9.561868,
+          61.8035597,
+          320
+        ],
+        "note": "OpenStreetMap node/9633049508 (name=Rukin, place=hamlet), 483 m from the walked line. Chosen inside the 20-30 km band. Chosen for Otta Turistsenter (OpenStreetMap node/3663316162), a named lodging within 1.5 km."
+      },
+      "distanceKm": 25.4
+    },
+    {
+      "index": 13,
+      "name": {
+        "en": "Rukin to Rindal",
+        "nb": "Rukin–Rindal"
+      },
+      "start": {
+        "name": {
+          "en": "Rukin"
+        },
+        "coordinates": [
+          9.561868,
+          61.8035597,
+          320
+        ],
+        "note": "OpenStreetMap node/9633049508 (name=Rukin, place=hamlet), 483 m from the walked line. Chosen inside the 20-30 km band. Chosen for Otta Turistsenter (OpenStreetMap node/3663316162), a named lodging within 1.5 km."
+      },
+      "end": {
+        "name": {
+          "en": "Rindal"
+        },
+        "coordinates": [
+          9.3228182,
+          61.9351626,
+          620
+        ],
+        "note": "OpenStreetMap node/9632876382 (name=Rindal, place=hamlet), 326 m from the walked line. Chosen inside the 20-30 km band. Chosen for Dovreskogen Camping (OpenStreetMap way/299738523), a named lodging within 1.5 km."
+      },
+      "distanceKm": 25.2
+    },
+    {
+      "index": 14,
+      "name": {
+        "en": "Rindal to Fokstugu fjellstue",
+        "nb": "Rindal–Fokstugu fjellstue"
+      },
+      "start": {
+        "name": {
+          "en": "Rindal"
+        },
+        "coordinates": [
+          9.3228182,
+          61.9351626,
+          620
+        ],
+        "note": "OpenStreetMap node/9632876382 (name=Rindal, place=hamlet), 326 m from the walked line. Chosen inside the 20-30 km band. Chosen for Dovreskogen Camping (OpenStreetMap way/299738523), a named lodging within 1.5 km."
+      },
+      "end": {
+        "name": {
+          "en": "Fokstugu fjellstue"
+        },
+        "coordinates": [
+          9.287377,
+          62.1142695,
+          970
+        ],
+        "note": "OpenStreetMap way/298217058 (building=church, name=Fokstugu fjellstue, tourism=chalet), 40 m from the walked line. Chosen inside the 20-30 km band. The lodging is itself the anchor: no settlement node lies within 1.5 km of it."
+      },
+      "distanceKm": 24.7
+    },
+    {
+      "index": 15,
+      "name": {
+        "en": "Fokstugu fjellstue to Hjerkinn fjellstue",
+        "nb": "Fokstugu fjellstue–Hjerkinn fjellstue"
+      },
+      "start": {
+        "name": {
+          "en": "Fokstugu fjellstue"
+        },
+        "coordinates": [
+          9.287377,
+          62.1142695,
+          970
+        ],
+        "note": "OpenStreetMap way/298217058 (building=church, name=Fokstugu fjellstue, tourism=chalet), 40 m from the walked line. Chosen inside the 20-30 km band. The lodging is itself the anchor: no settlement node lies within 1.5 km of it."
+      },
+      "end": {
+        "name": {
+          "en": "Hjerkinn fjellstue"
+        },
+        "coordinates": [
+          9.5771009,
+          62.2220862,
+          950
+        ],
+        "note": "OpenStreetMap node/1873483825 (name=Hjerkinn fjellstue, tourism=alpine_hut), 24 m from the walked line. Chosen inside the 20-30 km band. The lodging is itself the anchor: no settlement node lies within 1.5 km of it."
+      },
+      "distanceKm": 24.5
+    },
+    {
+      "index": 16,
+      "name": {
+        "en": "Hjerkinn fjellstue to Ryphusan",
+        "nb": "Hjerkinn fjellstue–Ryphusan"
+      },
+      "start": {
+        "name": {
+          "en": "Hjerkinn fjellstue"
+        },
+        "coordinates": [
+          9.5771009,
+          62.2220862,
+          950
+        ],
+        "note": "OpenStreetMap node/1873483825 (name=Hjerkinn fjellstue, tourism=alpine_hut), 24 m from the walked line. Chosen inside the 20-30 km band. The lodging is itself the anchor: no settlement node lies within 1.5 km of it."
+      },
+      "end": {
+        "name": {
+          "en": "Ryphusan"
+        },
+        "coordinates": [
+          9.7026187,
+          62.4209351,
+          1100
+        ],
+        "note": "OpenStreetMap node/4363452794 (name=Ryphusan, tourism=wilderness_hut), 27 m from the walked line. Chosen by the fallback arm, the band holding no candidate. The lodging is itself the anchor: no settlement node lies within 1.5 km of it."
+      },
+      "distanceKm": 34.2
+    },
+    {
+      "index": 17,
+      "name": {
+        "en": "Ryphusan to Aungrenda",
+        "nb": "Ryphusan–Aungrenda"
+      },
+      "start": {
+        "name": {
+          "en": "Ryphusan"
+        },
+        "coordinates": [
+          9.7026187,
+          62.4209351,
+          1100
+        ],
+        "note": "OpenStreetMap node/4363452794 (name=Ryphusan, tourism=wilderness_hut), 27 m from the walked line. Chosen by the fallback arm, the band holding no candidate. The lodging is itself the anchor: no settlement node lies within 1.5 km of it."
+      },
+      "end": {
+        "name": {
+          "en": "Aungrenda"
+        },
+        "coordinates": [
+          9.6743148,
+          62.6011914,
+          570
+        ],
+        "note": "OpenStreetMap node/9628210434 (name=Aungrenda, place=hamlet), 47 m from the walked line. Chosen inside the 20-30 km band. Chosen for Oppdal Gjestetun (OpenStreetMap node/3388322556), a named lodging within 1.5 km."
+      },
+      "distanceKm": 27
+    },
+    {
+      "index": 18,
+      "name": {
+        "en": "Aungrenda to Hæverstølen",
+        "nb": "Aungrenda–Hæverstølen"
+      },
+      "start": {
+        "name": {
+          "en": "Aungrenda"
+        },
+        "coordinates": [
+          9.6743148,
+          62.6011914,
+          570
+        ],
+        "note": "OpenStreetMap node/9628210434 (name=Aungrenda, place=hamlet), 47 m from the walked line. Chosen inside the 20-30 km band. Chosen for Oppdal Gjestetun (OpenStreetMap node/3388322556), a named lodging within 1.5 km."
+      },
+      "end": {
+        "name": {
+          "en": "Hæverstølen"
+        },
+        "coordinates": [
+          9.9541148,
+          62.7432385,
+          530
+        ],
+        "note": "OpenStreetMap way/945271281 (building=house, name=Hæverstølen, tourism=guest_house), 32 m from the walked line. Chosen inside the 20-30 km band. The lodging is itself the anchor: no settlement node lies within 1.5 km of it."
+      },
+      "distanceKm": 24.2
+    },
+    {
+      "index": 19,
+      "name": {
+        "en": "Hæverstølen to Voll",
+        "nb": "Hæverstølen–Voll"
+      },
+      "start": {
+        "name": {
+          "en": "Hæverstølen"
+        },
+        "coordinates": [
+          9.9541148,
+          62.7432385,
+          530
+        ],
+        "note": "OpenStreetMap way/945271281 (building=house, name=Hæverstølen, tourism=guest_house), 32 m from the walked line. Chosen inside the 20-30 km band. The lodging is itself the anchor: no settlement node lies within 1.5 km of it."
+      },
+      "end": {
+        "name": {
+          "en": "Voll"
+        },
+        "coordinates": [
+          9.8394461,
+          62.8770516,
+          230
+        ],
+        "note": "OpenStreetMap node/188803442 (name=Voll, place=village), 6 m from the walked line. Chosen inside the 20-30 km band. Chosen for Nørgar Voll (OpenStreetMap way/748647214), a named lodging within 1.5 km."
+      },
+      "distanceKm": 25
+    },
+    {
+      "index": 20,
+      "name": {
+        "en": "Voll to Løkken Verk",
+        "nb": "Voll–Løkken Verk"
+      },
+      "start": {
+        "name": {
+          "en": "Voll"
+        },
+        "coordinates": [
+          9.8394461,
+          62.8770516,
+          230
+        ],
+        "note": "OpenStreetMap node/188803442 (name=Voll, place=village), 6 m from the walked line. Chosen inside the 20-30 km band. Chosen for Nørgar Voll (OpenStreetMap way/748647214), a named lodging within 1.5 km."
+      },
+      "end": {
+        "name": {
+          "en": "Løkken Verk"
+        },
+        "coordinates": [
+          9.7053282,
+          63.1257479,
+          180
+        ],
+        "note": "OpenStreetMap node/1635193302 (name=Løkken Verk, place=village), 25 m from the walked line. Chosen by the fallback arm, the band holding no candidate. Chosen for Bergmannskroa (OpenStreetMap node/6817588285), a named lodging within 1.5 km."
+      },
+      "distanceKm": 34.6
+    },
+    {
+      "index": 21,
+      "name": {
+        "en": "Løkken Verk to Hongslo",
+        "nb": "Løkken Verk–Hongslo"
+      },
+      "start": {
+        "name": {
+          "en": "Løkken Verk"
+        },
+        "coordinates": [
+          9.7053282,
+          63.1257479,
+          180
+        ],
+        "note": "OpenStreetMap node/1635193302 (name=Løkken Verk, place=village), 25 m from the walked line. Chosen by the fallback arm, the band holding no candidate. Chosen for Bergmannskroa (OpenStreetMap node/6817588285), a named lodging within 1.5 km."
+      },
+      "end": {
+        "name": {
+          "en": "Hongslo"
+        },
+        "coordinates": [
+          9.7881193,
+          63.1802353,
+          170
+        ],
+        "note": "OpenStreetMap node/9914064277 (name=Hongslo, place=hamlet), 63 m from the walked line. Chosen by the fallback arm, the band holding no candidate. Chosen for Gumdal Farm (OpenStreetMap node/12881707301), a named lodging within 1.5 km."
+      },
+      "distanceKm": 8.9
+    },
+    {
+      "index": 22,
+      "name": {
+        "en": "Hongslo to Heggen",
+        "nb": "Hongslo–Heggen"
+      },
+      "start": {
+        "name": {
+          "en": "Hongslo"
+        },
+        "coordinates": [
+          9.7881193,
+          63.1802353,
+          170
+        ],
+        "note": "OpenStreetMap node/9914064277 (name=Hongslo, place=hamlet), 63 m from the walked line. Chosen by the fallback arm, the band holding no candidate. Chosen for Gumdal Farm (OpenStreetMap node/12881707301), a named lodging within 1.5 km."
+      },
+      "end": {
+        "name": {
+          "en": "Heggen"
+        },
+        "coordinates": [
+          10.2173179,
+          63.3275208,
+          0
+        ],
+        "note": "OpenStreetMap node/9916390099 (name=Heggen, place=hamlet), 152 m from the walked line. Chosen by the fallback arm, the band holding no candidate. Chosen for Øysand Camping (OpenStreetMap way/75923474), a named lodging within 1.5 km."
+      },
+      "distanceKm": 34.6
+    },
+    {
+      "index": 23,
+      "name": {
+        "en": "Heggen to Nidarosdomen",
+        "nb": "Heggen–Nidarosdomen"
+      },
+      "start": {
+        "name": {
+          "en": "Heggen"
+        },
+        "coordinates": [
+          10.2173179,
+          63.3275208,
+          0
+        ],
+        "note": "OpenStreetMap node/9916390099 (name=Heggen, place=hamlet), 152 m from the walked line. Chosen by the fallback arm, the band holding no candidate. Chosen for Øysand Camping (OpenStreetMap way/75923474), a named lodging within 1.5 km."
+      },
+      "end": {
+        "name": {
+          "en": "Nidarosdomen"
+        },
+        "coordinates": [
+          10.3969,
+          63.42692,
+          0
+        ],
+        "note": "OpenStreetMap way/417245741 (building=cathedral, name=Nidarosdomen, wikidata=Q215023), at the centroid of the cathedral's footprint. The walked line, the end of relation 5659103, passes 53 m from it."
+      },
+      "distanceKm": 23.5
+    }
+  ]
+}

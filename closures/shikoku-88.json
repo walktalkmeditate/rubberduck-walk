@@ -1,0 +1,12 @@
+{
+  "name": "Kōya-san Okunoin",
+  "nameJa": "高野山奥之院",
+  "sealJa": "高野山",
+  "coords": [135.589, 34.2167],
+  "transitStages": [
+    { "index": 1, "name": "Tokushima port", "nameJa": "徳島港", "coords": [134.555, 34.067] },
+    { "index": 2, "name": "Wakayama", "nameJa": "和歌山", "coords": [135.17, 34.23] },
+    { "index": 3, "name": "Hashimoto", "nameJa": "橋本", "coords": [135.604, 34.312] },
+    { "index": 4, "name": "Kōya-san Okunoin", "nameJa": "高野山奥之院", "coords": [135.589, 34.2167] }
+  ]
+}
