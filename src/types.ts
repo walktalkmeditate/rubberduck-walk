@@ -30,13 +30,49 @@ export interface Route {
   country: string;
   distanceKm: number;
   stages: RouteStage[];
+  /** Japanese localized route name, sourced from open-pilgrimages. */
+  nameJa?: string;
+  pilgrimage?: string;
+  pilgrimageName?: string;
+  pilgrimageNameJa?: string;
+  sections?: string[];
+  source?: string;
   /** Optional route-specific closure site used when mode=completing. */
-  closure?: {
-    name: string;
-    coords: Coords;
-    transitStages: RouteStage[];
-  };
+  closure?: Closure;
 }
+
+export interface Closure {
+  name: string;
+  nameJa?: string;
+  sealJa?: string;
+  coords: Coords;
+  transitStages: RouteStage[];
+}
+
+export interface Localized { en: string; ja?: string; [lang: string]: string | undefined }
+
+export interface OpStage {
+  index: number;
+  name: Localized;
+  start: { name: Localized; coordinates: number[] };
+  end: { name: Localized; coordinates: number[] };
+  distanceKm: number;
+}
+
+export interface CatalogSection {
+  id: string;
+  pilgrimageId: string;
+  name: Localized;
+  start: Coords;
+  openMonths?: number[];
+  distanceKm: number;
+  country?: string;
+  stages: OpStage[] | null;
+}
+
+export interface CatalogPilgrimage { id: string; name: Localized; kind: "alternatives" | "legs"; sections: string[] }
+
+export interface Catalog { release: string; pilgrimages: CatalogPilgrimage[]; sections: Record<string, CatalogSection> }
 
 export interface EntryFrontmatter {
   date: string;          // "YYYY-MM-DD"
