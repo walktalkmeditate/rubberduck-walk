@@ -171,3 +171,21 @@ test("buildFeed passes heard + heardId from Entry to FeedEntry", () => {
   assert.equal(feed.entries[0].heard, "the path forward seems to go back");
   assert.equal(feed.entries[0].heardId, "4ef73ea0");
 });
+
+test("buildFeed passes stageNameJa through for the duck and entries", () => {
+  const withJa: Route = { ...shikoku, stages: shikoku.stages.map((s, i) => ({ ...s, nameJa: i === 1 ? "極楽寺" : undefined })) };
+  const feed = buildFeed({ state, route: withJa, entries: [recentEntry], today: "2026-04-23" });
+  assert.equal(feed.duck.stageNameJa, "極楽寺");
+  assert.equal(feed.entries[0].stageNameJa, "極楽寺");
+});
+
+test("buildFeed lists pilgrimages oldest first", () => {
+  const p = (route: string, startedAt: string) => ({ route, name: route, startedAt, restedAt: startedAt, lastDate: startedAt, km: 1, archive: `u/${route}` });
+  const feed = buildFeed({ state, route: shikoku, entries: [], today: "2026-04-23", pilgrimages: [p("b", "2027-02-06"), p("a", "2026-04-22")] });
+  assert.deepEqual(feed.pilgrimages?.map((x) => x.route), ["a", "b"]);
+});
+
+test("buildFeed omits pilgrimages when there are none", () => {
+  const feed = buildFeed({ state, route: shikoku, entries: [], today: "2026-04-23" });
+  assert.equal(feed.pilgrimages, undefined);
+});

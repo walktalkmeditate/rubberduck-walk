@@ -13,6 +13,9 @@ PATHS=(
   "/${REPO}/og-image.png"
   "/${REPO}/now.json"
 )
+for f in archive/*.json; do
+  [ -e "$f" ] && PATHS+=("/${REPO}/${f}")
+done
 
 BODY=$(printf '"%s",' "${PATHS[@]}")
 BODY="{\"path\":[${BODY%,}]}"

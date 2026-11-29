@@ -1,4 +1,5 @@
-import type { Feed, FeedEntry, Route, State, Entry } from "./types.ts";
+import type { Feed, FeedEntry, PilgrimageSummary, Route, State, Entry } from "./types.ts";
+import { stageByName } from "./route-lookup.ts";
 
 const MAX_AGE_DAYS = 365;
 
@@ -7,6 +8,7 @@ interface BuildFeedOpts {
   route: Route;
   entries: Entry[];
   today: string;
+  pilgrimages?: PilgrimageSummary[];
 }
 
 function daysBetween(earlierIso: string, laterIso: string): number {
@@ -20,10 +22,8 @@ function stageKm(route: Route, stageIndex: number): number | undefined {
   return route.stages.find((s) => s.index === stageIndex)?.kmFromStart;
 }
 
-export function buildFeed({ state, route, entries, today }: BuildFeedOpts): Feed {
-  const fresh = entries
-    .filter((e) => e.ageDays <= MAX_AGE_DAYS)
-    .sort((a, b) => (a.date < b.date ? 1 : -1));
+export function toFeedEntries(entries: Entry[], route: Route): FeedEntry[] {
+  const fresh = [...entries].sort((a, b) => (a.date < b.date ? 1 : -1));
 
   // Pre-compute kmFromStart for every fresh entry on the current route, so we
   // can derive kmSinceLastEntry by diffing adjacent newer→older km values.
@@ -31,9 +31,9 @@ export function buildFeed({ state, route, entries, today }: BuildFeedOpts): Feed
   // present, falling back to a lookup from the current route.
   const entryKmFor = (e: Entry): number | undefined => {
     if (typeof e.kmFromStart === "number") return e.kmFromStart;
-    return e.route === route.id ? stageKm(route, e.stage) : undefined;
+    return e.route === route.id ? stageByName(route, e.stageName)?.kmFromStart : undefined;
   };
-  const feedEntries: FeedEntry[] = fresh.map((e, i) => {
+  return fresh.map((e, i) => {
     const entryKm = entryKmFor(e);
     let kmSince: number | undefined;
     if (entryKm !== undefined) {
@@ -65,8 +65,16 @@ export function buildFeed({ state, route, entries, today }: BuildFeedOpts): Feed
     if (kmSince !== undefined) fe.kmSinceLastEntry = kmSince;
     if (e.heard) fe.heard = e.heard;
     if (e.heardId) fe.heardId = e.heardId;
+    if (e.route === route.id) {
+      const ja = stageByName(route, e.stageName)?.nameJa;
+      if (ja) fe.stageNameJa = ja;
+    }
     return fe;
   });
+}
+
+export function buildFeed({ state, route, entries, today, pilgrimages }: BuildFeedOpts): Feed {
+  const feedEntries = toFeedEntries(entries.filter((e) => e.ageDays <= MAX_AGE_DAYS), route);
 
   const totalStages = route.stages.length;
   const onRoute = state.mode === "walking" || state.mode === "beginning";
@@ -81,7 +89,8 @@ export function buildFeed({ state, route, entries, today }: BuildFeedOpts): Feed
     ? daysBetween(state.modeEnteredAt, today)
     : undefined;
 
-  return {
+  const stageNameJa = stageByName(route, state.stageName)?.nameJa;
+  const feed: Feed = {
     generatedAt: new Date().toISOString(),
     duck: {
       route: state.route,
@@ -94,10 +103,15 @@ export function buildFeed({ state, route, entries, today }: BuildFeedOpts): Feed
       ...(duckKm !== undefined ? { kmFromStart: duckKm } : {}),
       ...(route.distanceKm !== undefined ? { totalKm: route.distanceKm } : {}),
       ...(daysOnRoute !== undefined ? { daysOnRoute } : {}),
+      ...(stageNameJa ? { stageNameJa } : {}),
     },
     entries: feedEntries,
     routePath: {
       [route.id]: route.stages.map((s) => s.coords),
     },
   };
+  if (pilgrimages && pilgrimages.length > 0) {
+    feed.pilgrimages = [...pilgrimages].sort((a, b) => a.startedAt.localeCompare(b.startedAt));
+  }
+  return feed;
 }

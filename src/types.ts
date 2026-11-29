@@ -100,6 +100,7 @@ export interface Entry extends EntryFrontmatter {
 }
 
 export interface FeedDuck {
+  stageNameJa?: string;
   route: string;
   routeName: string;
   stage: number;
@@ -116,6 +117,7 @@ export interface FeedDuck {
 }
 
 export interface FeedEntry {
+  stageNameJa?: string;
   date: string;
   route: string;
   stage: number;
@@ -138,9 +140,21 @@ export interface FeedEntry {
   heardId?: string;
 }
 
+export interface Archive {
+  route: string; pilgrimage: string; name: string; nameJa?: string; sealJa?: string;
+  startedAt: string; restedAt: string; lastDate: string; km: number;
+  path: Coords[]; entries: FeedEntry[];
+}
+
+export interface PilgrimageSummary {
+  route: string; name: string; nameJa?: string; sealJa?: string;
+  startedAt: string; restedAt: string; lastDate: string; km: number; archive: string;
+}
+
 export interface Feed {
   generatedAt: string;  // ISO 8601 UTC
   duck: FeedDuck;
   entries: FeedEntry[];
   routePath: Record<string, Coords[]>;  // route id → ordered coords
+  pilgrimages?: PilgrimageSummary[];
 }
