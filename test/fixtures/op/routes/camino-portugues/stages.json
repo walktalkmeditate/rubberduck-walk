@@ -1,0 +1,319 @@
+{
+  "routeId": "camino-portugues",
+  "stages": [
+    {
+      "index": 0,
+      "name": {
+        "en": "Porto to Vairão",
+        "pt": "Porto a Vairão"
+      },
+      "start": {
+        "name": {
+          "en": "Porto Cathedral (Sé do Porto)",
+          "pt": "Sé do Porto"
+        },
+        "coordinates": [
+          -8.611,
+          41.143,
+          80
+        ]
+      },
+      "end": {
+        "name": {
+          "en": "Vairão"
+        },
+        "coordinates": [
+          -8.669,
+          41.333,
+          50
+        ]
+      },
+      "distanceKm": 25
+    },
+    {
+      "index": 1,
+      "name": {
+        "en": "Vairão to Barcelos",
+        "pt": "Vairão a Barcelos"
+      },
+      "start": {
+        "name": {
+          "en": "Vairão"
+        },
+        "coordinates": [
+          -8.669,
+          41.333,
+          50
+        ]
+      },
+      "end": {
+        "name": {
+          "en": "Barcelos"
+        },
+        "coordinates": [
+          -8.62,
+          41.532,
+          40
+        ]
+      },
+      "distanceKm": 30
+    },
+    {
+      "index": 2,
+      "name": {
+        "en": "Barcelos to Ponte de Lima",
+        "pt": "Barcelos a Ponte de Lima"
+      },
+      "start": {
+        "name": {
+          "en": "Barcelos"
+        },
+        "coordinates": [
+          -8.62,
+          41.532,
+          40
+        ]
+      },
+      "end": {
+        "name": {
+          "en": "Ponte de Lima"
+        },
+        "coordinates": [
+          -8.567,
+          41.767,
+          25
+        ]
+      },
+      "distanceKm": 33
+    },
+    {
+      "index": 3,
+      "name": {
+        "en": "Ponte de Lima to Rubiães",
+        "pt": "Ponte de Lima a Rubiães"
+      },
+      "start": {
+        "name": {
+          "en": "Ponte de Lima"
+        },
+        "coordinates": [
+          -8.567,
+          41.767,
+          25
+        ]
+      },
+      "end": {
+        "name": {
+          "en": "Rubiães"
+        },
+        "coordinates": [
+          -8.625,
+          41.896,
+          160
+        ]
+      },
+      "distanceKm": 18
+    },
+    {
+      "index": 4,
+      "name": {
+        "en": "Rubiães to Tui",
+        "pt": "Rubiães a Tui",
+        "es": "Rubiães a Tui"
+      },
+      "start": {
+        "name": {
+          "en": "Rubiães"
+        },
+        "coordinates": [
+          -8.625,
+          41.896,
+          160
+        ]
+      },
+      "end": {
+        "name": {
+          "en": "Tui",
+          "es": "Tui",
+          "gl": "Tui"
+        },
+        "coordinates": [
+          -8.645,
+          42.046,
+          40
+        ]
+      },
+      "distanceKm": 20
+    },
+    {
+      "index": 5,
+      "name": {
+        "en": "Tui to O Porriño",
+        "es": "Tui a O Porriño",
+        "gl": "Tui a O Porriño"
+      },
+      "start": {
+        "name": {
+          "en": "Tui"
+        },
+        "coordinates": [
+          -8.645,
+          42.046,
+          40
+        ]
+      },
+      "end": {
+        "name": {
+          "en": "O Porriño",
+          "gl": "O Porriño"
+        },
+        "coordinates": [
+          -8.617,
+          42.167,
+          30
+        ]
+      },
+      "distanceKm": 18
+    },
+    {
+      "index": 6,
+      "name": {
+        "en": "O Porriño to Redondela",
+        "gl": "O Porriño a Redondela"
+      },
+      "start": {
+        "name": {
+          "en": "O Porriño"
+        },
+        "coordinates": [
+          -8.617,
+          42.167,
+          30
+        ]
+      },
+      "end": {
+        "name": {
+          "en": "Redondela"
+        },
+        "coordinates": [
+          -8.617,
+          42.283,
+          20
+        ]
+      },
+      "distanceKm": 16
+    },
+    {
+      "index": 7,
+      "name": {
+        "en": "Redondela to Pontevedra",
+        "gl": "Redondela a Pontevedra"
+      },
+      "start": {
+        "name": {
+          "en": "Redondela"
+        },
+        "coordinates": [
+          -8.617,
+          42.283,
+          20
+        ]
+      },
+      "end": {
+        "name": {
+          "en": "Pontevedra"
+        },
+        "coordinates": [
+          -8.644,
+          42.431,
+          20
+        ]
+      },
+      "distanceKm": 20
+    },
+    {
+      "index": 8,
+      "name": {
+        "en": "Pontevedra to Caldas de Reis",
+        "gl": "Pontevedra a Caldas de Reis"
+      },
+      "start": {
+        "name": {
+          "en": "Pontevedra"
+        },
+        "coordinates": [
+          -8.644,
+          42.431,
+          20
+        ]
+      },
+      "end": {
+        "name": {
+          "en": "Caldas de Reis"
+        },
+        "coordinates": [
+          -8.639,
+          42.603,
+          40
+        ]
+      },
+      "distanceKm": 19
+    },
+    {
+      "index": 9,
+      "name": {
+        "en": "Caldas de Reis to Padrón",
+        "gl": "Caldas de Reis a Padrón"
+      },
+      "start": {
+        "name": {
+          "en": "Caldas de Reis"
+        },
+        "coordinates": [
+          -8.639,
+          42.603,
+          40
+        ]
+      },
+      "end": {
+        "name": {
+          "en": "Padrón"
+        },
+        "coordinates": [
+          -8.66,
+          42.74,
+          25
+        ]
+      },
+      "distanceKm": 19
+    },
+    {
+      "index": 10,
+      "name": {
+        "en": "Padrón to Santiago de Compostela",
+        "gl": "Padrón a Santiago de Compostela"
+      },
+      "start": {
+        "name": {
+          "en": "Padrón"
+        },
+        "coordinates": [
+          -8.66,
+          42.74,
+          25
+        ]
+      },
+      "end": {
+        "name": {
+          "en": "Santiago de Compostela"
+        },
+        "coordinates": [
+          -8.544,
+          42.881,
+          260
+        ]
+      },
+      "distanceKm": 25
+    }
+  ]
+}

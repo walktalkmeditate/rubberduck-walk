@@ -1,0 +1,911 @@
+{
+  "routeId": "camino-frances",
+  "stages": [
+    {
+      "index": 0,
+      "name": {
+        "en": "Saint-Jean-Pied-de-Port to Roncesvalles",
+        "es": "Saint-Jean-Pied-de-Port a Roncesvalles"
+      },
+      "start": {
+        "name": {
+          "en": "Saint-Jean-Pied-de-Port"
+        },
+        "coordinates": [
+          -1.236,
+          43.163,
+          172
+        ]
+      },
+      "end": {
+        "name": {
+          "en": "Roncesvalles"
+        },
+        "coordinates": [
+          -1.319,
+          43.01,
+          945
+        ]
+      },
+      "distanceKm": 24.2
+    },
+    {
+      "index": 1,
+      "name": {
+        "en": "Roncesvalles to Zubiri"
+      },
+      "start": {
+        "name": {
+          "en": "Roncesvalles"
+        },
+        "coordinates": [
+          -1.319,
+          43.01,
+          945
+        ]
+      },
+      "end": {
+        "name": {
+          "en": "Zubiri"
+        },
+        "coordinates": [
+          -1.504,
+          42.931,
+          530
+        ],
+        "note": "Longitude and latitude corrected to OpenStreetMap place node/357129888 (place=village). The previous [-1.510, 42.929] sat 540 m off the walked line; this sits 160 m off it. Elevation is unchanged."
+      },
+      "distanceKm": 21.4
+    },
+    {
+      "index": 2,
+      "name": {
+        "en": "Zubiri to Pamplona"
+      },
+      "start": {
+        "name": {
+          "en": "Zubiri"
+        },
+        "coordinates": [
+          -1.504,
+          42.931,
+          530
+        ],
+        "note": "Longitude and latitude corrected to OpenStreetMap place node/357129888 (place=village). The previous [-1.510, 42.929] sat 540 m off the walked line; this sits 160 m off it. Elevation is unchanged."
+      },
+      "end": {
+        "name": {
+          "en": "Pamplona",
+          "eu": "Iruña"
+        },
+        "coordinates": [
+          -1.644,
+          42.818,
+          435
+        ]
+      },
+      "distanceKm": 20.4
+    },
+    {
+      "index": 3,
+      "name": {
+        "en": "Pamplona to Puente la Reina"
+      },
+      "start": {
+        "name": {
+          "en": "Pamplona"
+        },
+        "coordinates": [
+          -1.644,
+          42.818,
+          435
+        ]
+      },
+      "end": {
+        "name": {
+          "en": "Puente la Reina"
+        },
+        "coordinates": [
+          -1.813,
+          42.672,
+          350
+        ]
+      },
+      "distanceKm": 23.9
+    },
+    {
+      "index": 4,
+      "name": {
+        "en": "Puente la Reina to Estella"
+      },
+      "start": {
+        "name": {
+          "en": "Puente la Reina"
+        },
+        "coordinates": [
+          -1.813,
+          42.672,
+          350
+        ]
+      },
+      "end": {
+        "name": {
+          "en": "Estella",
+          "eu": "Lizarra"
+        },
+        "coordinates": [
+          -2.031,
+          42.671,
+          430
+        ]
+      },
+      "distanceKm": 21.6
+    },
+    {
+      "index": 5,
+      "name": {
+        "en": "Estella to Los Arcos"
+      },
+      "start": {
+        "name": {
+          "en": "Estella"
+        },
+        "coordinates": [
+          -2.031,
+          42.671,
+          430
+        ]
+      },
+      "end": {
+        "name": {
+          "en": "Los Arcos"
+        },
+        "coordinates": [
+          -2.192,
+          42.567,
+          450
+        ]
+      },
+      "distanceKm": 21.3
+    },
+    {
+      "index": 6,
+      "name": {
+        "en": "Los Arcos to Logroño"
+      },
+      "start": {
+        "name": {
+          "en": "Los Arcos"
+        },
+        "coordinates": [
+          -2.192,
+          42.567,
+          450
+        ]
+      },
+      "end": {
+        "name": {
+          "en": "Logroño"
+        },
+        "coordinates": [
+          -2.444,
+          42.469,
+          384
+        ]
+      },
+      "distanceKm": 27.6
+    },
+    {
+      "index": 7,
+      "name": {
+        "en": "Logroño to Nájera"
+      },
+      "start": {
+        "name": {
+          "en": "Logroño"
+        },
+        "coordinates": [
+          -2.444,
+          42.469,
+          384
+        ]
+      },
+      "end": {
+        "name": {
+          "en": "Nájera"
+        },
+        "coordinates": [
+          -2.735,
+          42.416,
+          485
+        ]
+      },
+      "distanceKm": 28.5
+    },
+    {
+      "index": 8,
+      "name": {
+        "en": "Nájera to Santo Domingo de la Calzada"
+      },
+      "start": {
+        "name": {
+          "en": "Nájera"
+        },
+        "coordinates": [
+          -2.735,
+          42.416,
+          485
+        ]
+      },
+      "end": {
+        "name": {
+          "en": "Santo Domingo de la Calzada"
+        },
+        "coordinates": [
+          -2.954,
+          42.441,
+          640
+        ],
+        "note": "Longitude and latitude corrected to OpenStreetMap place node/153692178 (place=town). The previous [-2.955, 42.430] sat 1,213 m off the walked line; this sits 6 m off it. Elevation is unchanged."
+      },
+      "distanceKm": 20.7
+    },
+    {
+      "index": 9,
+      "name": {
+        "en": "Santo Domingo de la Calzada to Belorado"
+      },
+      "start": {
+        "name": {
+          "en": "Santo Domingo de la Calzada"
+        },
+        "coordinates": [
+          -2.954,
+          42.441,
+          640
+        ],
+        "note": "Longitude and latitude corrected to OpenStreetMap place node/153692178 (place=town). The previous [-2.955, 42.430] sat 1,213 m off the walked line; this sits 6 m off it. Elevation is unchanged."
+      },
+      "end": {
+        "name": {
+          "en": "Belorado"
+        },
+        "coordinates": [
+          -3.19,
+          42.42,
+          770
+        ]
+      },
+      "distanceKm": 22
+    },
+    {
+      "index": 10,
+      "name": {
+        "en": "Belorado to San Juan de Ortega"
+      },
+      "start": {
+        "name": {
+          "en": "Belorado"
+        },
+        "coordinates": [
+          -3.19,
+          42.42,
+          770
+        ]
+      },
+      "end": {
+        "name": {
+          "en": "San Juan de Ortega"
+        },
+        "coordinates": [
+          -3.437,
+          42.373,
+          1000
+        ]
+      },
+      "distanceKm": 23.9
+    },
+    {
+      "index": 11,
+      "name": {
+        "en": "San Juan de Ortega to Burgos"
+      },
+      "start": {
+        "name": {
+          "en": "San Juan de Ortega"
+        },
+        "coordinates": [
+          -3.437,
+          42.373,
+          1000
+        ]
+      },
+      "end": {
+        "name": {
+          "en": "Burgos"
+        },
+        "coordinates": [
+          -3.7,
+          42.344,
+          860
+        ]
+      },
+      "distanceKm": 25.8
+    },
+    {
+      "index": 12,
+      "name": {
+        "en": "Burgos to Hornillos del Camino"
+      },
+      "start": {
+        "name": {
+          "en": "Burgos"
+        },
+        "coordinates": [
+          -3.7,
+          42.344,
+          860
+        ]
+      },
+      "end": {
+        "name": {
+          "en": "Hornillos del Camino"
+        },
+        "coordinates": [
+          -3.912,
+          42.337,
+          810
+        ]
+      },
+      "distanceKm": 20.3
+    },
+    {
+      "index": 13,
+      "name": {
+        "en": "Hornillos del Camino to Castrojeriz"
+      },
+      "start": {
+        "name": {
+          "en": "Hornillos del Camino"
+        },
+        "coordinates": [
+          -3.912,
+          42.337,
+          810
+        ]
+      },
+      "end": {
+        "name": {
+          "en": "Castrojeriz"
+        },
+        "coordinates": [
+          -4.14,
+          42.289,
+          800
+        ]
+      },
+      "distanceKm": 19.9
+    },
+    {
+      "index": 14,
+      "name": {
+        "en": "Castrojeriz to Frómista"
+      },
+      "start": {
+        "name": {
+          "en": "Castrojeriz"
+        },
+        "coordinates": [
+          -4.14,
+          42.289,
+          800
+        ]
+      },
+      "end": {
+        "name": {
+          "en": "Frómista"
+        },
+        "coordinates": [
+          -4.406,
+          42.268,
+          780
+        ]
+      },
+      "distanceKm": 24.7
+    },
+    {
+      "index": 15,
+      "name": {
+        "en": "Frómista to Carrión de los Condes"
+      },
+      "start": {
+        "name": {
+          "en": "Frómista"
+        },
+        "coordinates": [
+          -4.406,
+          42.268,
+          780
+        ]
+      },
+      "end": {
+        "name": {
+          "en": "Carrión de los Condes"
+        },
+        "coordinates": [
+          -4.602,
+          42.338,
+          830
+        ]
+      },
+      "distanceKm": 18.8
+    },
+    {
+      "index": 16,
+      "name": {
+        "en": "Carrión de los Condes to Terradillos de los Templarios"
+      },
+      "start": {
+        "name": {
+          "en": "Carrión de los Condes"
+        },
+        "coordinates": [
+          -4.602,
+          42.338,
+          830
+        ]
+      },
+      "end": {
+        "name": {
+          "en": "Terradillos de los Templarios"
+        },
+        "coordinates": [
+          -4.891,
+          42.363,
+          880
+        ],
+        "note": "Longitude and latitude corrected to OpenStreetMap place node/268521664 (place=hamlet). The previous [-4.866, 42.355] was on the walked line (26 m off it) but 3.0 km short of the hamlet along it; this sits 55 m off the line. That 3.0 km is what made stage 16 measure under its declared distance and stage 17 the same amount over. Elevation is unchanged."
+      },
+      "distanceKm": 26.3
+    },
+    {
+      "index": 17,
+      "name": {
+        "en": "Terradillos de los Templarios to Bercianos del Real Camino"
+      },
+      "start": {
+        "name": {
+          "en": "Terradillos de los Templarios"
+        },
+        "coordinates": [
+          -4.891,
+          42.363,
+          880
+        ],
+        "note": "Longitude and latitude corrected to OpenStreetMap place node/268521664 (place=hamlet). The previous [-4.866, 42.355] was on the walked line (26 m off it) but 3.0 km short of the hamlet along it; this sits 55 m off the line. That 3.0 km is what made stage 16 measure under its declared distance and stage 17 the same amount over. Elevation is unchanged."
+      },
+      "end": {
+        "name": {
+          "en": "Bercianos del Real Camino"
+        },
+        "coordinates": [
+          -5.145,
+          42.388,
+          850
+        ],
+        "note": "Longitude and latitude corrected to OpenStreetMap place node/274957313 (place=village). The previous [-5.153, 42.433] sat 3,976 m off the walked line — about 5 km north of the village — and forced this boundary onto the proportional fallback; this sits 22 m off it. Elevation is unchanged."
+      },
+      "distanceKm": 23.2
+    },
+    {
+      "index": 18,
+      "name": {
+        "en": "Bercianos del Real Camino to Mansilla de las Mulas"
+      },
+      "start": {
+        "name": {
+          "en": "Bercianos del Real Camino"
+        },
+        "coordinates": [
+          -5.145,
+          42.388,
+          850
+        ],
+        "note": "Longitude and latitude corrected to OpenStreetMap place node/274957313 (place=village). The previous [-5.153, 42.433] sat 3,976 m off the walked line — about 5 km north of the village — and forced this boundary onto the proportional fallback; this sits 22 m off it. Elevation is unchanged."
+      },
+      "end": {
+        "name": {
+          "en": "Mansilla de las Mulas"
+        },
+        "coordinates": [
+          -5.415,
+          42.498,
+          800
+        ]
+      },
+      "distanceKm": 26.3
+    },
+    {
+      "index": 19,
+      "name": {
+        "en": "Mansilla de las Mulas to León"
+      },
+      "start": {
+        "name": {
+          "en": "Mansilla de las Mulas"
+        },
+        "coordinates": [
+          -5.415,
+          42.498,
+          800
+        ]
+      },
+      "end": {
+        "name": {
+          "en": "León"
+        },
+        "coordinates": [
+          -5.568,
+          42.595,
+          837
+        ]
+      },
+      "distanceKm": 18.4
+    },
+    {
+      "index": 20,
+      "name": {
+        "en": "León to San Martín del Camino"
+      },
+      "start": {
+        "name": {
+          "en": "León"
+        },
+        "coordinates": [
+          -5.568,
+          42.595,
+          837
+        ]
+      },
+      "end": {
+        "name": {
+          "en": "San Martín del Camino"
+        },
+        "coordinates": [
+          -5.809,
+          42.495,
+          870
+        ],
+        "note": "Longitude and latitude corrected to OpenStreetMap place node/349247743 (place=hamlet); this route's own wp-san-martin waypoint already sat about 140 m from that node before this correction. The previous [-5.838, 42.457] sat 2,041 m off the walked line; this sits 18 m off it. Elevation is unchanged."
+      },
+      "distanceKm": 24.6
+    },
+    {
+      "index": 21,
+      "name": {
+        "en": "San Martín del Camino to Astorga"
+      },
+      "start": {
+        "name": {
+          "en": "San Martín del Camino"
+        },
+        "coordinates": [
+          -5.809,
+          42.495,
+          870
+        ],
+        "note": "Longitude and latitude corrected to OpenStreetMap place node/349247743 (place=hamlet); this route's own wp-san-martin waypoint already sat about 140 m from that node before this correction. The previous [-5.838, 42.457] sat 2,041 m off the walked line; this sits 18 m off it. Elevation is unchanged."
+      },
+      "end": {
+        "name": {
+          "en": "Astorga"
+        },
+        "coordinates": [
+          -6.056,
+          42.456,
+          870
+        ]
+      },
+      "distanceKm": 23.7
+    },
+    {
+      "index": 22,
+      "name": {
+        "en": "Astorga to Foncebadón"
+      },
+      "start": {
+        "name": {
+          "en": "Astorga"
+        },
+        "coordinates": [
+          -6.056,
+          42.456,
+          870
+        ]
+      },
+      "end": {
+        "name": {
+          "en": "Foncebadón"
+        },
+        "coordinates": [
+          -6.342,
+          42.491,
+          1437
+        ],
+        "note": "Longitude and latitude corrected to OpenStreetMap place node/349248487 (place=hamlet). The previous [-6.385, 42.482] sat 696 m off the walked line; this sits 6 m off it. Elevation is unchanged."
+      },
+      "distanceKm": 25.8
+    },
+    {
+      "index": 23,
+      "name": {
+        "en": "Foncebadón to Ponferrada"
+      },
+      "start": {
+        "name": {
+          "en": "Foncebadón"
+        },
+        "coordinates": [
+          -6.342,
+          42.491,
+          1437
+        ],
+        "note": "Longitude and latitude corrected to OpenStreetMap place node/349248487 (place=hamlet). The previous [-6.385, 42.482] sat 696 m off the walked line; this sits 6 m off it. Elevation is unchanged."
+      },
+      "end": {
+        "name": {
+          "en": "Ponferrada"
+        },
+        "coordinates": [
+          -6.598,
+          42.549,
+          510
+        ]
+      },
+      "distanceKm": 26.8
+    },
+    {
+      "index": 24,
+      "name": {
+        "en": "Ponferrada to Villafranca del Bierzo"
+      },
+      "start": {
+        "name": {
+          "en": "Ponferrada"
+        },
+        "coordinates": [
+          -6.598,
+          42.549,
+          510
+        ]
+      },
+      "end": {
+        "name": {
+          "en": "Villafranca del Bierzo"
+        },
+        "coordinates": [
+          -6.814,
+          42.61,
+          525
+        ]
+      },
+      "distanceKm": 23.2
+    },
+    {
+      "index": 25,
+      "name": {
+        "en": "Villafranca del Bierzo to O Cebreiro"
+      },
+      "start": {
+        "name": {
+          "en": "Villafranca del Bierzo"
+        },
+        "coordinates": [
+          -6.814,
+          42.61,
+          525
+        ]
+      },
+      "end": {
+        "name": {
+          "en": "O Cebreiro"
+        },
+        "coordinates": [
+          -7.04,
+          42.709,
+          1300
+        ]
+      },
+      "distanceKm": 27.8
+    },
+    {
+      "index": 26,
+      "name": {
+        "en": "O Cebreiro to Triacastela"
+      },
+      "start": {
+        "name": {
+          "en": "O Cebreiro"
+        },
+        "coordinates": [
+          -7.04,
+          42.709,
+          1300
+        ]
+      },
+      "end": {
+        "name": {
+          "en": "Triacastela"
+        },
+        "coordinates": [
+          -7.239,
+          42.756,
+          665
+        ]
+      },
+      "distanceKm": 20.6
+    },
+    {
+      "index": 27,
+      "name": {
+        "en": "Triacastela to Sarria"
+      },
+      "start": {
+        "name": {
+          "en": "Triacastela"
+        },
+        "coordinates": [
+          -7.239,
+          42.756,
+          665
+        ]
+      },
+      "end": {
+        "name": {
+          "en": "Sarria"
+        },
+        "coordinates": [
+          -7.414,
+          42.78,
+          453
+        ]
+      },
+      "distanceKm": 17.8
+    },
+    {
+      "index": 28,
+      "name": {
+        "en": "Sarria to Portomarín"
+      },
+      "start": {
+        "name": {
+          "en": "Sarria"
+        },
+        "coordinates": [
+          -7.414,
+          42.78,
+          453
+        ]
+      },
+      "end": {
+        "name": {
+          "en": "Portomarín"
+        },
+        "coordinates": [
+          -7.617,
+          42.81,
+          350
+        ]
+      },
+      "distanceKm": 22.2
+    },
+    {
+      "index": 29,
+      "name": {
+        "en": "Portomarín to Palas de Rei"
+      },
+      "start": {
+        "name": {
+          "en": "Portomarín"
+        },
+        "coordinates": [
+          -7.617,
+          42.81,
+          350
+        ]
+      },
+      "end": {
+        "name": {
+          "en": "Palas de Rei"
+        },
+        "coordinates": [
+          -7.87,
+          42.873,
+          565
+        ]
+      },
+      "distanceKm": 24.8
+    },
+    {
+      "index": 30,
+      "name": {
+        "en": "Palas de Rei to Arzúa"
+      },
+      "start": {
+        "name": {
+          "en": "Palas de Rei"
+        },
+        "coordinates": [
+          -7.87,
+          42.873,
+          565
+        ]
+      },
+      "end": {
+        "name": {
+          "en": "Arzúa"
+        },
+        "coordinates": [
+          -8.164,
+          42.926,
+          380
+        ]
+      },
+      "distanceKm": 28.5
+    },
+    {
+      "index": 31,
+      "name": {
+        "en": "Arzúa to O Pedrouzo"
+      },
+      "start": {
+        "name": {
+          "en": "Arzúa"
+        },
+        "coordinates": [
+          -8.164,
+          42.926,
+          380
+        ]
+      },
+      "end": {
+        "name": {
+          "en": "O Pedrouzo"
+        },
+        "coordinates": [
+          -8.358,
+          42.907,
+          290
+        ]
+      },
+      "distanceKm": 19.3
+    },
+    {
+      "index": 32,
+      "name": {
+        "en": "O Pedrouzo to Santiago de Compostela"
+      },
+      "start": {
+        "name": {
+          "en": "O Pedrouzo"
+        },
+        "coordinates": [
+          -8.358,
+          42.907,
+          290
+        ]
+      },
+      "end": {
+        "name": {
+          "en": "Santiago de Compostela"
+        },
+        "coordinates": [
+          -8.544,
+          42.881,
+          260
+        ]
+      },
+      "distanceKm": 19.4
+    }
+  ]
+}

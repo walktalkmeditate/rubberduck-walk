@@ -1,0 +1,36 @@
+{
+  "id": "kumano-kodo-iseji",
+  "name": {
+    "en": "Iseji (Eastern/Coastal Route)",
+    "ja": "伊勢路"
+  },
+  "pilgrimage": {
+    "id": "kumano-kodo",
+    "name": {
+      "en": "Kumano Kodō",
+      "ja": "熊野古道"
+    },
+    "kind": "alternatives",
+    "order": 3
+  },
+  "overview": {
+    "distanceKm": 170,
+    "startPoint": {
+      "name": {
+        "en": "Ise Grand Shrine (Ise Jingū)",
+        "ja": "伊勢神宮"
+      },
+      "coordinates": [
+        136.726,
+        34.455,
+        30
+      ]
+    },
+    "countries": [
+      "JP"
+    ]
+  },
+  "logistics": {
+    "seasonalAvailability": {}
+  }
+}

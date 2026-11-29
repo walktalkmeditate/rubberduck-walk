@@ -1,0 +1,48 @@
+{
+  "id": "kumano-kodo-kohechi",
+  "name": {
+    "en": "Kohechi (Mountain Route)",
+    "ja": "小辺路"
+  },
+  "pilgrimage": {
+    "id": "kumano-kodo",
+    "name": {
+      "en": "Kumano Kodō",
+      "ja": "熊野古道"
+    },
+    "kind": "alternatives",
+    "order": 2
+  },
+  "overview": {
+    "distanceKm": 63,
+    "startPoint": {
+      "name": {
+        "en": "Koyasan",
+        "ja": "高野山"
+      },
+      "coordinates": [
+        135.582004,
+        34.212105,
+        830
+      ]
+    },
+    "countries": [
+      "JP"
+    ]
+  },
+  "logistics": {
+    "seasonalAvailability": {
+      "openMonths": [
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11
+      ]
+    }
+  }
+}

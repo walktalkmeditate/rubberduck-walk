@@ -1,0 +1,50 @@
+{
+  "id": "camino-primitivo",
+  "name": {
+    "en": "Camino Primitivo (Original Way)",
+    "es": "Camino Primitivo",
+    "ast": "Camín Primitivu",
+    "gl": "Camiño Primitivo",
+    "ja": "プリミティーボの道"
+  },
+  "pilgrimage": {
+    "id": "camino-de-santiago",
+    "name": {
+      "en": "Camino de Santiago",
+      "es": "Camino de Santiago"
+    },
+    "kind": "alternatives",
+    "order": 3
+  },
+  "overview": {
+    "distanceKm": 263,
+    "startPoint": {
+      "name": {
+        "en": "Cathedral of San Salvador, Oviedo (Cámara Santa)",
+        "es": "Catedral de San Salvador, Oviedo",
+        "ast": "Catedral de San Salvador, Uviéu"
+      },
+      "coordinates": [
+        -5.845,
+        43.36,
+        232
+      ]
+    },
+    "countries": [
+      "ES"
+    ]
+  },
+  "logistics": {
+    "seasonalAvailability": {
+      "openMonths": [
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10
+      ]
+    }
+  }
+}

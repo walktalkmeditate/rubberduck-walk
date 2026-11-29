@@ -1,0 +1,951 @@
+{
+  "routeId": "camino-norte",
+  "stages": [
+    {
+      "index": 0,
+      "name": {
+        "en": "Irún to San Sebastián",
+        "es": "Irún a San Sebastián",
+        "eu": "Irundik Donostiara"
+      },
+      "start": {
+        "name": {
+          "en": "Irún",
+          "eu": "Irun"
+        },
+        "coordinates": [
+          -1.789,
+          43.338,
+          20
+        ]
+      },
+      "end": {
+        "name": {
+          "en": "San Sebastián",
+          "eu": "Donostia"
+        },
+        "coordinates": [
+          -1.986,
+          43.321,
+          6
+        ]
+      },
+      "distanceKm": 24.7
+    },
+    {
+      "index": 1,
+      "name": {
+        "en": "San Sebastián to Zarautz",
+        "eu": "Donostiatik Zarautzera"
+      },
+      "start": {
+        "name": {
+          "en": "San Sebastián",
+          "eu": "Donostia"
+        },
+        "coordinates": [
+          -1.986,
+          43.321,
+          6
+        ]
+      },
+      "end": {
+        "name": {
+          "en": "Zarautz"
+        },
+        "coordinates": [
+          -2.175,
+          43.286,
+          4
+        ]
+      },
+      "distanceKm": 22.1
+    },
+    {
+      "index": 2,
+      "name": {
+        "en": "Zarautz to Deba",
+        "eu": "Zarautzetik Debara"
+      },
+      "start": {
+        "name": {
+          "en": "Zarautz"
+        },
+        "coordinates": [
+          -2.175,
+          43.286,
+          4
+        ]
+      },
+      "end": {
+        "name": {
+          "en": "Deba"
+        },
+        "coordinates": [
+          -2.354,
+          43.296,
+          10
+        ]
+      },
+      "distanceKm": 21
+    },
+    {
+      "index": 3,
+      "name": {
+        "en": "Deba to Markina-Xemein",
+        "eu": "Debatik Markina-Xemeinera"
+      },
+      "start": {
+        "name": {
+          "en": "Deba"
+        },
+        "coordinates": [
+          -2.354,
+          43.296,
+          10
+        ]
+      },
+      "end": {
+        "name": {
+          "en": "Markina-Xemein"
+        },
+        "coordinates": [
+          -2.496,
+          43.269,
+          85
+        ]
+      },
+      "distanceKm": 24
+    },
+    {
+      "index": 4,
+      "name": {
+        "en": "Markina-Xemein to Gernika",
+        "eu": "Markina-Xemeindik Gernikara"
+      },
+      "start": {
+        "name": {
+          "en": "Markina-Xemein"
+        },
+        "coordinates": [
+          -2.496,
+          43.269,
+          85
+        ]
+      },
+      "end": {
+        "name": {
+          "en": "Gernika-Lumo",
+          "es": "Guernica"
+        },
+        "coordinates": [
+          -2.6779,
+          43.3144,
+          10
+        ]
+      },
+      "distanceKm": 25.4
+    },
+    {
+      "index": 5,
+      "name": {
+        "en": "Gernika to Lezama",
+        "eu": "Gernikatik Lezamara"
+      },
+      "start": {
+        "name": {
+          "en": "Gernika-Lumo"
+        },
+        "coordinates": [
+          -2.6779,
+          43.3144,
+          10
+        ]
+      },
+      "end": {
+        "name": {
+          "en": "Lezama"
+        },
+        "coordinates": [
+          -2.832,
+          43.276,
+          68
+        ]
+      },
+      "distanceKm": 19.8
+    },
+    {
+      "index": 6,
+      "name": {
+        "en": "Lezama to Bilbao",
+        "eu": "Lezamatik Bilbora"
+      },
+      "start": {
+        "name": {
+          "en": "Lezama"
+        },
+        "coordinates": [
+          -2.832,
+          43.276,
+          68
+        ]
+      },
+      "end": {
+        "name": {
+          "en": "Bilbao",
+          "eu": "Bilbo"
+        },
+        "coordinates": [
+          -2.924,
+          43.257,
+          19
+        ]
+      },
+      "distanceKm": 11
+    },
+    {
+      "index": 7,
+      "name": {
+        "en": "Bilbao to Portugalete",
+        "eu": "Bilbotik Portugaletera"
+      },
+      "start": {
+        "name": {
+          "en": "Bilbao",
+          "eu": "Bilbo"
+        },
+        "coordinates": [
+          -2.924,
+          43.257,
+          19
+        ]
+      },
+      "end": {
+        "name": {
+          "en": "Portugalete"
+        },
+        "coordinates": [
+          -3.019,
+          43.319,
+          26
+        ]
+      },
+      "distanceKm": 19.2
+    },
+    {
+      "index": 8,
+      "name": {
+        "en": "Portugalete to Castro Urdiales",
+        "eu": "Portugaletetik Castro Urdialesera"
+      },
+      "start": {
+        "name": {
+          "en": "Portugalete"
+        },
+        "coordinates": [
+          -3.019,
+          43.319,
+          26
+        ]
+      },
+      "end": {
+        "name": {
+          "en": "Castro Urdiales"
+        },
+        "coordinates": [
+          -3.215,
+          43.384,
+          19
+        ]
+      },
+      "distanceKm": 32.1
+    },
+    {
+      "index": 9,
+      "name": {
+        "en": "Castro Urdiales to Laredo"
+      },
+      "start": {
+        "name": {
+          "en": "Castro Urdiales"
+        },
+        "coordinates": [
+          -3.215,
+          43.384,
+          19
+        ]
+      },
+      "end": {
+        "name": {
+          "en": "Laredo"
+        },
+        "coordinates": [
+          -3.4173,
+          43.4106,
+          5
+        ]
+      },
+      "distanceKm": 30.5
+    },
+    {
+      "index": 10,
+      "name": {
+        "en": "Laredo to Güemes"
+      },
+      "start": {
+        "name": {
+          "en": "Laredo"
+        },
+        "coordinates": [
+          -3.4173,
+          43.4106,
+          5
+        ]
+      },
+      "end": {
+        "name": {
+          "en": "Güemes"
+        },
+        "coordinates": [
+          -3.6348,
+          43.4558,
+          60
+        ],
+        "offLineMeters": 577,
+        "note": "OpenStreetMap place node/288260848 (place=hamlet) sits 1 m from this coordinate — the anchor already is the node, not a stale placement. The OSM main relation bypasses Güemes to the south-west, so the walked line runs 577 m from the village; that is the trail's route, not a drift to correct."
+      },
+      "distanceKm": 28.7
+    },
+    {
+      "index": 11,
+      "name": {
+        "en": "Güemes to Santander"
+      },
+      "start": {
+        "name": {
+          "en": "Güemes"
+        },
+        "coordinates": [
+          -3.6348,
+          43.4558,
+          60
+        ],
+        "offLineMeters": 577,
+        "note": "OpenStreetMap place node/288260848 (place=hamlet) sits 1 m from this coordinate — the anchor already is the node, not a stale placement. The OSM main relation bypasses Güemes to the south-west, so the walked line runs 577 m from the village; that is the trail's route, not a drift to correct."
+      },
+      "end": {
+        "name": {
+          "en": "Santander"
+        },
+        "coordinates": [
+          -3.805,
+          43.463,
+          15
+        ]
+      },
+      "distanceKm": 18.6
+    },
+    {
+      "index": 12,
+      "name": {
+        "en": "Santander to Santillana del Mar"
+      },
+      "start": {
+        "name": {
+          "en": "Santander"
+        },
+        "coordinates": [
+          -3.805,
+          43.463,
+          15
+        ]
+      },
+      "end": {
+        "name": {
+          "en": "Santillana del Mar"
+        },
+        "coordinates": [
+          -4.105,
+          43.393,
+          82
+        ]
+      },
+      "distanceKm": 36.3
+    },
+    {
+      "index": 13,
+      "name": {
+        "en": "Santillana del Mar to Comillas"
+      },
+      "start": {
+        "name": {
+          "en": "Santillana del Mar"
+        },
+        "coordinates": [
+          -4.105,
+          43.393,
+          82
+        ]
+      },
+      "end": {
+        "name": {
+          "en": "Comillas"
+        },
+        "coordinates": [
+          -4.289,
+          43.387,
+          23
+        ]
+      },
+      "distanceKm": 22.2
+    },
+    {
+      "index": 14,
+      "name": {
+        "en": "Comillas to Colombres"
+      },
+      "start": {
+        "name": {
+          "en": "Comillas"
+        },
+        "coordinates": [
+          -4.289,
+          43.387,
+          23
+        ]
+      },
+      "end": {
+        "name": {
+          "en": "Colombres"
+        },
+        "coordinates": [
+          -4.541,
+          43.375,
+          60
+        ]
+      },
+      "distanceKm": 28
+    },
+    {
+      "index": 15,
+      "name": {
+        "en": "Colombres to Llanes"
+      },
+      "start": {
+        "name": {
+          "en": "Colombres"
+        },
+        "coordinates": [
+          -4.541,
+          43.375,
+          60
+        ]
+      },
+      "end": {
+        "name": {
+          "en": "Llanes"
+        },
+        "coordinates": [
+          -4.756,
+          43.421,
+          5
+        ]
+      },
+      "distanceKm": 22.9
+    },
+    {
+      "index": 16,
+      "name": {
+        "en": "Llanes to Ribadesella"
+      },
+      "start": {
+        "name": {
+          "en": "Llanes"
+        },
+        "coordinates": [
+          -4.756,
+          43.421,
+          5
+        ]
+      },
+      "end": {
+        "name": {
+          "en": "Ribadesella"
+        },
+        "coordinates": [
+          -5.058,
+          43.463,
+          6
+        ]
+      },
+      "distanceKm": 30
+    },
+    {
+      "index": 17,
+      "name": {
+        "en": "Ribadesella to Colunga"
+      },
+      "start": {
+        "name": {
+          "en": "Ribadesella"
+        },
+        "coordinates": [
+          -5.058,
+          43.463,
+          6
+        ]
+      },
+      "end": {
+        "name": {
+          "en": "Colunga"
+        },
+        "coordinates": [
+          -5.2707,
+          43.4851,
+          50
+        ]
+      },
+      "distanceKm": 20.1
+    },
+    {
+      "index": 18,
+      "name": {
+        "en": "Colunga to Villaviciosa"
+      },
+      "start": {
+        "name": {
+          "en": "Colunga"
+        },
+        "coordinates": [
+          -5.2707,
+          43.4851,
+          50
+        ]
+      },
+      "end": {
+        "name": {
+          "en": "Villaviciosa"
+        },
+        "coordinates": [
+          -5.433,
+          43.483,
+          7
+        ]
+      },
+      "distanceKm": 17.5
+    },
+    {
+      "index": 19,
+      "name": {
+        "en": "Villaviciosa to Gijón"
+      },
+      "start": {
+        "name": {
+          "en": "Villaviciosa"
+        },
+        "coordinates": [
+          -5.433,
+          43.483,
+          7
+        ]
+      },
+      "end": {
+        "name": {
+          "en": "Gijón",
+          "ast": "Xixón"
+        },
+        "coordinates": [
+          -5.663,
+          43.545,
+          3
+        ]
+      },
+      "distanceKm": 29.8
+    },
+    {
+      "index": 20,
+      "name": {
+        "en": "Gijón to Avilés"
+      },
+      "start": {
+        "name": {
+          "en": "Gijón",
+          "ast": "Xixón"
+        },
+        "coordinates": [
+          -5.663,
+          43.545,
+          3
+        ]
+      },
+      "end": {
+        "name": {
+          "en": "Avilés"
+        },
+        "coordinates": [
+          -5.9222,
+          43.5554,
+          10
+        ]
+      },
+      "distanceKm": 25.4
+    },
+    {
+      "index": 21,
+      "name": {
+        "en": "Avilés to Muros de Nalón"
+      },
+      "start": {
+        "name": {
+          "en": "Avilés"
+        },
+        "coordinates": [
+          -5.9222,
+          43.5554,
+          10
+        ]
+      },
+      "end": {
+        "name": {
+          "en": "Muros de Nalón"
+        },
+        "coordinates": [
+          -6.1046,
+          43.543,
+          90
+        ]
+      },
+      "distanceKm": 23.2
+    },
+    {
+      "index": 22,
+      "name": {
+        "en": "Muros de Nalón to Soto de Luiña"
+      },
+      "start": {
+        "name": {
+          "en": "Muros de Nalón"
+        },
+        "coordinates": [
+          -6.1046,
+          43.543,
+          90
+        ]
+      },
+      "end": {
+        "name": {
+          "en": "Soto de Luiña"
+        },
+        "coordinates": [
+          -6.231,
+          43.561,
+          16
+        ]
+      },
+      "distanceKm": 15.3
+    },
+    {
+      "index": 23,
+      "name": {
+        "en": "Soto de Luiña to Cadavedo"
+      },
+      "start": {
+        "name": {
+          "en": "Soto de Luiña"
+        },
+        "coordinates": [
+          -6.231,
+          43.561,
+          16
+        ]
+      },
+      "end": {
+        "name": {
+          "en": "Cadavedo"
+        },
+        "coordinates": [
+          -6.386,
+          43.548,
+          45
+        ],
+        "offLineMeters": 1247,
+        "note": "OpenStreetMap place node/108478808 (place=hamlet, name=\"Cadavéu\", name:es=\"Cadavedo\") sits 1,354 m off the walked line — 107 m further than this coordinate — so moving the anchor to the node would make it worse, not better. Cadavedo sits about 1.3 km north of where the OSM main relation runs through Valdés; that gap is the trail's route, not a drift to correct."
+      },
+      "distanceKm": 18.5
+    },
+    {
+      "index": 24,
+      "name": {
+        "en": "Cadavedo to Luarca"
+      },
+      "start": {
+        "name": {
+          "en": "Cadavedo"
+        },
+        "coordinates": [
+          -6.386,
+          43.548,
+          45
+        ],
+        "offLineMeters": 1247,
+        "note": "OpenStreetMap place node/108478808 (place=hamlet, name=\"Cadavéu\", name:es=\"Cadavedo\") sits 1,354 m off the walked line — 107 m further than this coordinate — so moving the anchor to the node would make it worse, not better. Cadavedo sits about 1.3 km north of where the OSM main relation runs through Valdés; that gap is the trail's route, not a drift to correct."
+      },
+      "end": {
+        "name": {
+          "en": "Luarca"
+        },
+        "coordinates": [
+          -6.536,
+          43.542,
+          10
+        ]
+      },
+      "distanceKm": 15.3
+    },
+    {
+      "index": 25,
+      "name": {
+        "en": "Luarca to La Caridad"
+      },
+      "start": {
+        "name": {
+          "en": "Luarca"
+        },
+        "coordinates": [
+          -6.536,
+          43.542,
+          10
+        ]
+      },
+      "end": {
+        "name": {
+          "en": "La Caridad",
+          "ast": "A Caridá"
+        },
+        "coordinates": [
+          -6.829,
+          43.551,
+          100
+        ]
+      },
+      "distanceKm": 30.5
+    },
+    {
+      "index": 26,
+      "name": {
+        "en": "La Caridad to Ribadeo"
+      },
+      "start": {
+        "name": {
+          "en": "La Caridad",
+          "ast": "A Caridá"
+        },
+        "coordinates": [
+          -6.829,
+          43.551,
+          100
+        ]
+      },
+      "end": {
+        "name": {
+          "en": "Ribadeo"
+        },
+        "coordinates": [
+          -7.04,
+          43.534,
+          40
+        ]
+      },
+      "distanceKm": 21.3
+    },
+    {
+      "index": 27,
+      "name": {
+        "en": "Ribadeo to Gondán"
+      },
+      "start": {
+        "name": {
+          "en": "Ribadeo"
+        },
+        "coordinates": [
+          -7.04,
+          43.534,
+          40
+        ]
+      },
+      "end": {
+        "name": {
+          "en": "Gondán"
+        },
+        "coordinates": [
+          -7.239,
+          43.487,
+          120
+        ]
+      },
+      "distanceKm": 20.9
+    },
+    {
+      "index": 28,
+      "name": {
+        "en": "Gondán to Mondoñedo"
+      },
+      "start": {
+        "name": {
+          "en": "Gondán"
+        },
+        "coordinates": [
+          -7.239,
+          43.487,
+          120
+        ]
+      },
+      "end": {
+        "name": {
+          "en": "Mondoñedo"
+        },
+        "coordinates": [
+          -7.363,
+          43.428,
+          141
+        ]
+      },
+      "distanceKm": 15.6
+    },
+    {
+      "index": 29,
+      "name": {
+        "en": "Mondoñedo to Abadín"
+      },
+      "start": {
+        "name": {
+          "en": "Mondoñedo"
+        },
+        "coordinates": [
+          -7.363,
+          43.428,
+          141
+        ]
+      },
+      "end": {
+        "name": {
+          "en": "Abadín"
+        },
+        "coordinates": [
+          -7.4753,
+          43.3637,
+          470
+        ]
+      },
+      "distanceKm": 16.6
+    },
+    {
+      "index": 30,
+      "name": {
+        "en": "Abadín to Vilalba"
+      },
+      "start": {
+        "name": {
+          "en": "Abadín"
+        },
+        "coordinates": [
+          -7.4753,
+          43.3637,
+          470
+        ]
+      },
+      "end": {
+        "name": {
+          "en": "Vilalba"
+        },
+        "coordinates": [
+          -7.679,
+          43.296,
+          480
+        ]
+      },
+      "distanceKm": 20.8
+    },
+    {
+      "index": 31,
+      "name": {
+        "en": "Vilalba to Baamonde"
+      },
+      "start": {
+        "name": {
+          "en": "Vilalba"
+        },
+        "coordinates": [
+          -7.679,
+          43.296,
+          480
+        ]
+      },
+      "end": {
+        "name": {
+          "en": "Baamonde"
+        },
+        "coordinates": [
+          -7.756,
+          43.175,
+          430
+        ]
+      },
+      "distanceKm": 18.5
+    },
+    {
+      "index": 32,
+      "name": {
+        "en": "Baamonde to Sobrado dos Monxes"
+      },
+      "start": {
+        "name": {
+          "en": "Baamonde"
+        },
+        "coordinates": [
+          -7.756,
+          43.175,
+          430
+        ]
+      },
+      "end": {
+        "name": {
+          "en": "Sobrado dos Monxes"
+        },
+        "coordinates": [
+          -8.023,
+          43.042,
+          510
+        ]
+      },
+      "distanceKm": 39.8
+    },
+    {
+      "index": 33,
+      "name": {
+        "en": "Sobrado dos Monxes to Arzúa (joins Camino Francés)"
+      },
+      "start": {
+        "name": {
+          "en": "Sobrado dos Monxes"
+        },
+        "coordinates": [
+          -8.023,
+          43.042,
+          510
+        ]
+      },
+      "end": {
+        "name": {
+          "en": "Arzúa"
+        },
+        "coordinates": [
+          -8.16,
+          42.93,
+          389
+        ]
+      },
+      "distanceKm": 22
+    }
+  ]
+}

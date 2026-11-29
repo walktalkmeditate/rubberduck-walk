@@ -1,0 +1,36 @@
+{
+  "id": "kumano-kodo-ohechi",
+  "name": {
+    "en": "Ōhechi (Southern Coastal Route)",
+    "ja": "大辺路"
+  },
+  "pilgrimage": {
+    "id": "kumano-kodo",
+    "name": {
+      "en": "Kumano Kodō",
+      "ja": "熊野古道"
+    },
+    "kind": "alternatives",
+    "order": 4
+  },
+  "overview": {
+    "distanceKm": 90,
+    "startPoint": {
+      "name": {
+        "en": "Tanabe",
+        "ja": "田辺"
+      },
+      "coordinates": [
+        135.3834,
+        33.732,
+        10
+      ]
+    },
+    "countries": [
+      "JP"
+    ]
+  },
+  "logistics": {
+    "seasonalAvailability": {}
+  }
+}

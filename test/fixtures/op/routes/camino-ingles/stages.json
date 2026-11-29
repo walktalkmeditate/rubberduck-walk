@@ -1,0 +1,174 @@
+{
+  "routeId": "camino-ingles",
+  "stages": [
+    {
+      "index": 0,
+      "name": {
+        "en": "Ferrol to Neda",
+        "gl": "Ferrol a Neda"
+      },
+      "start": {
+        "name": {
+          "en": "Curuxeiras pier, Ferrol",
+          "gl": "Peirao de Curuxeiras, Ferrol"
+        },
+        "coordinates": [
+          -8.2436,
+          43.4777,
+          2
+        ]
+      },
+      "end": {
+        "name": {
+          "en": "Neda"
+        },
+        "coordinates": [
+          -8.159,
+          43.5,
+          5
+        ]
+      },
+      "distanceKm": 12.4
+    },
+    {
+      "index": 1,
+      "name": {
+        "en": "Neda to Pontedeume",
+        "gl": "Neda a Pontedeume"
+      },
+      "start": {
+        "name": {
+          "en": "Neda"
+        },
+        "coordinates": [
+          -8.159,
+          43.5,
+          5
+        ]
+      },
+      "end": {
+        "name": {
+          "en": "Pontedeume"
+        },
+        "coordinates": [
+          -8.1705,
+          43.4065,
+          2
+        ]
+      },
+      "distanceKm": 15.3
+    },
+    {
+      "index": 2,
+      "name": {
+        "en": "Pontedeume to Betanzos",
+        "gl": "Pontedeume a Betanzos"
+      },
+      "start": {
+        "name": {
+          "en": "Pontedeume"
+        },
+        "coordinates": [
+          -8.1705,
+          43.4065,
+          2
+        ]
+      },
+      "end": {
+        "name": {
+          "en": "Betanzos"
+        },
+        "coordinates": [
+          -8.211,
+          43.279,
+          36
+        ]
+      },
+      "distanceKm": 19.7
+    },
+    {
+      "index": 3,
+      "name": {
+        "en": "Betanzos to Hospital de Bruma",
+        "gl": "Betanzos a Hospital de Bruma"
+      },
+      "start": {
+        "name": {
+          "en": "Betanzos"
+        },
+        "coordinates": [
+          -8.211,
+          43.279,
+          36
+        ]
+      },
+      "end": {
+        "name": {
+          "en": "Hospital de Bruma"
+        },
+        "coordinates": [
+          -8.363,
+          43.15,
+          394
+        ]
+      },
+      "distanceKm": 24
+    },
+    {
+      "index": 4,
+      "name": {
+        "en": "Hospital de Bruma to Sigüeiro",
+        "gl": "Hospital de Bruma a Sigüeiro"
+      },
+      "start": {
+        "name": {
+          "en": "Hospital de Bruma"
+        },
+        "coordinates": [
+          -8.363,
+          43.15,
+          394
+        ]
+      },
+      "end": {
+        "name": {
+          "en": "Sigüeiro"
+        },
+        "coordinates": [
+          -8.442,
+          42.969,
+          228
+        ]
+      },
+      "distanceKm": 24.5
+    },
+    {
+      "index": 5,
+      "name": {
+        "en": "Sigüeiro to Santiago de Compostela",
+        "gl": "Sigüeiro a Santiago de Compostela"
+      },
+      "start": {
+        "name": {
+          "en": "Sigüeiro"
+        },
+        "coordinates": [
+          -8.442,
+          42.969,
+          228
+        ]
+      },
+      "end": {
+        "name": {
+          "en": "Santiago de Compostela"
+        },
+        "coordinates": [
+          -8.544,
+          42.881,
+          260
+        ]
+      },
+      "distanceKm": 15.7
+    }
+  ]
+}

@@ -1,0 +1,51 @@
+{
+  "id": "camino-norte",
+  "name": {
+    "en": "Camino del Norte (Northern Way)",
+    "es": "Camino del Norte",
+    "eu": "Kostaldeko Donejakue bidea",
+    "gl": "Camiño do Norte",
+    "fr": "Chemin du Nord",
+    "ja": "北の道"
+  },
+  "pilgrimage": {
+    "id": "camino-de-santiago",
+    "name": {
+      "en": "Camino de Santiago",
+      "es": "Camino de Santiago"
+    },
+    "kind": "alternatives",
+    "order": 2
+  },
+  "overview": {
+    "distanceKm": 788,
+    "startPoint": {
+      "name": {
+        "en": "Irún, Spain (French border)",
+        "es": "Irún",
+        "eu": "Irun"
+      },
+      "coordinates": [
+        -1.789,
+        43.338,
+        20
+      ]
+    },
+    "countries": [
+      "ES"
+    ]
+  },
+  "logistics": {
+    "seasonalAvailability": {
+      "openMonths": [
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10
+      ]
+    }
+  }
+}
