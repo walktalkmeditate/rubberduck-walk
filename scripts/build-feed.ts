@@ -2,7 +2,8 @@
 import { mkdir, readdir, readFile, writeFile } from "node:fs/promises";
 import path from "node:path";
 import { buildFeed } from "../src/feed.ts";
-import { buildArchive, summarizeArchive } from "../src/archive.ts";
+import { summarizeArchive } from "../src/archive.ts";
+import { writeRestArchive } from "../src/archive-io.ts";
 import { loadAllEntries, pruneOldEntries } from "../src/entries.ts";
 import type { Archive, State, Route } from "../src/types.ts";
 
@@ -26,10 +27,7 @@ async function main() {
   const archiveDir = path.join(REPO_ROOT, "archive");
   await mkdir(archiveDir, { recursive: true });
   if (state.mode === "resting") {
-    const archivePath = path.join(archiveDir, `${route.id}.json`);
-    const existing = await readFile(archivePath, "utf8").then((t) => JSON.parse(t) as Archive, () => null);
-    const archive = buildArchive({ state, route, entries, existing });
-    await writeFile(archivePath, JSON.stringify(archive, null, 2) + "\n");
+    await writeRestArchive(REPO_ROOT, state, route, entries);
   }
   const archives = await Promise.all(
     (await readdir(archiveDir)).filter((f) => f.endsWith(".json"))

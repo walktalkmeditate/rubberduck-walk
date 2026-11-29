@@ -51,3 +51,10 @@ test("summary points at the jsDelivr archive URL", () => {
   assert.equal(s.sealJa, "高野山");
   assert.equal("entries" in s, false);
 });
+
+test("a fresh entry keeps the stored kmSinceLastEntry when its predecessor was pruned", () => {
+  const first = buildArchive({ state, route: shikoku, entries, existing: null });
+  const stored = { ...first, entries: first.entries.map((e) => (e.date === "2026-07-29" ? { ...e, kmSinceLastEntry: 12 } : e)) };
+  const later = buildArchive({ state, route: shikoku, entries: entries.slice(1), existing: stored });
+  assert.equal(later.entries.find((e) => e.date === "2026-07-29")?.kmSinceLastEntry, 12);
+});

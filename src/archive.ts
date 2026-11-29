@@ -9,7 +9,11 @@ export function buildArchive({ state, route, entries, existing }: { state: State
   const fresh = toFeedEntries(entries.filter((e) => e.route === route.id), route);
   const byKey = new Map<string, FeedEntry>();
   for (const e of existing?.entries ?? []) byKey.set(key(e), e);
-  for (const e of fresh) byKey.set(key(e), e);
+  for (const e of fresh) {
+    const stored = byKey.get(key(e));
+    const keepKm = e.kmSinceLastEntry === undefined && stored?.kmSinceLastEntry !== undefined;
+    byKey.set(key(e), keepKm ? { ...e, kmSinceLastEntry: stored!.kmSinceLastEntry } : e);
+  }
   const merged = [...byKey.values()].sort((a, b) => (a.date < b.date ? 1 : a.date > b.date ? -1 : 0));
   if (merged.length === 0) throw new Error(`No entries to archive for ${route.id}`);
 

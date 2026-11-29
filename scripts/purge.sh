@@ -5,6 +5,7 @@
 # SHA — the per-file GET form only clears the edge cache for the current
 # resolution, which leaves `@main` stuck on whatever commit it last saw.
 set -euo pipefail
+cd "$(dirname "$0")/.."
 
 REPO="gh/walktalkmeditate/rubberduck-walk@main"
 PATHS=(
