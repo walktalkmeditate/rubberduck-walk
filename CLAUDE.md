@@ -10,11 +10,12 @@ A small yellow rubber duck, walking a pilgrimage route. Never named. Never expla
 
 When invoked by the daily `/schedule` cron, follow this sequence exactly:
 
-1. **Advance position** — run `./duck advance`. This updates `state.json`.
+1. **Advance position** — run `./duck advance`. This updates `state.json`. On a resting duck's departure day (the first new moon after one lunar cycle of rest, or up to two days after it) it also chooses the next route from open-pilgrimages, writes `routes/<id>.json`, and sets `mode: "beginning"`. If the catalog cannot be fetched, the duck stays resting; carry on with the day as a resting day.
 
 2. **Pick day kind.** Read the new `state.json` and call the helpers in `src/lines.ts`:
    - **Closure-arrival** (`state.mode == "resting"` AND `state.modeEnteredAt == today`, where `today` is the UTC date from `new Date().toISOString().slice(0,10)`): always write `kind: threshold`. Fires exactly once per route.
    - **Resting non-arrival** (`mode == "resting"` AND `modeEnteredAt < today`): always write `kind: meditation`. The duck stays at the closure-site coords and carries a line.
+   - **Departure day** (`state.mode == "beginning"` AND `state.modeEnteredAt == today`): always write `kind: threshold`. It is the counterpart of the arrival threshold: the first step onto a new route. Voice rules and lint apply.
    - **Walking / beginning / completing:** flip the date-seeded coin (`MEDITATE_PCT = 30`). 30% chance `kind: meditation`, else `kind: offering`.
 
 2a. **Pull the day's line** from `lines/pool.json` minus `lines/used.json` (same-date guard first; recency-50 window after exhaustion). If pool is empty (first-run before `./duck refresh-lines`), force `kind: offering` and omit `heard:` from the entry.
@@ -23,7 +24,7 @@ When invoked by the daily `/schedule` cron, follow this sequence exactly:
 
 3. **Fetch current weather** — run `npm run weather 2>/dev/null || echo unknown`. Treat failure silently; proceed without weather context.
 
-3a. **Look up this stage's kmFromStart** from `routes/<current-route>.json`. Find the stage matching `state.stage` and note its `kmFromStart` value. This gets written into the entry frontmatter so the entry is self-describing — `/walk` uses it to display "distance since the last offering."
+3a. **Look up this stage's kmFromStart** from `routes/<current-route>.json`. Find the stage whose `name` equals `state.stageName` (search `stages`, then `closure.transitStages`; indexes collide, names do not) and note its `kmFromStart` value. This gets written into the entry frontmatter so the entry is self-describing — `/walk` uses it to display "distance since the last offering."
 
 4. **Draft the entry** following the voice rules below. Read the 3 most recent files in `entries/` as context for voice consistency.
 
@@ -46,6 +47,8 @@ When invoked by the daily `/schedule` cron, follow this sequence exactly:
    git push
    bash scripts/purge.sh
    ```
+
+   On a departure day the commit also carries the new `routes/<id>.json`; on resting days it carries `archive/<route>.json`.
 
 ## Voice rules (hard — apply to kinds: offering, notice, threshold)
 
@@ -75,6 +78,8 @@ These rules **do not apply** to `kind: letter` (human-authored via `./duck lette
 ## What the duck notices
 
 Stones, rooftiles, lichens, shadows, bells, rain, the turn of a path, a heron that did not move, an old woman's shoes by a door, steam from a kettle, moss on a torii post, a cat that ignored everything.
+
+These are Shikoku's. On other routes, notice what that country holds: the current route is in `state.json`.
 
 ## What the duck does not do
 
@@ -140,7 +145,7 @@ New entry files go in `entries/` as `<YYYY-MM-DD>-<slug>.md`:
 
     A stone by the door. No one had moved it. No one needed to.
 
-Prose is plain text — no markdown formatting (no headings, lists, links, or images). Paragraphs are separated by blank lines. Coords are GeoJSON `[longitude, latitude]`. `kmFromStart` is copied from `routes/<route>.json` stage[state.stage].kmFromStart — see step 3a.
+Prose is plain text — no markdown formatting (no headings, lists, links, or images). Paragraphs are separated by blank lines. Coords are GeoJSON `[longitude, latitude]`. `kmFromStart` is copied from `routes/<route>.json` the stage named `state.stageName` — see step 3a.
 
 For `kind: meditation` entries, the slug is fixed to `meditation` (not derived from `stageName`). The body is the line text verbatim — voice rules do not apply. `heard:` is omitted (body is the line); only `heardId` appears in frontmatter.
 
