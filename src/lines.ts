@@ -71,6 +71,9 @@ export function pickDayKind(state: State, today: string): DayKindResult {
   if (state.mode === "resting" && state.modeEnteredAt < today) {
     return { dayKind: "meditate", entryKind: "meditation" };
   }
+  if (state.mode === "beginning" && state.modeEnteredAt === today) {
+    return { dayKind: "walk-with-line", entryKind: "threshold" };
+  }
   // Walking / beginning / completing: coin at MEDITATE_PCT.
   if (dateCoin(today) < MEDITATE_PCT) {
     return { dayKind: "meditate", entryKind: "meditation" };

@@ -6,6 +6,7 @@ import path from "node:path";
 import yaml from "js-yaml";
 import type { State, Route, EntryKind } from "./src/types.ts";
 import { beginRoute } from "./src/advance.ts";
+import { stageByName } from "./src/route-lookup.ts";
 import { fetchWeather } from "./src/weather.ts";
 import {
   pickDayKind,
@@ -54,7 +55,7 @@ async function writeEntry(opts: {
   let kmFromStart: number | undefined;
   try {
     const route = await readRoute(state.route);
-    const s = route.stages.find((x) => x.index === state.stage);
+    const s = stageByName(route, state.stageName);
     if (s && typeof s.kmFromStart === "number") kmFromStart = s.kmFromStart;
   } catch {
     // ignore
@@ -186,7 +187,7 @@ async function cmdLetter() {
   let kmFromStart: number | undefined;
   try {
     const route = await readRoute(state.route);
-    const s = route.stages.find((x) => x.index === state.stage);
+    const s = stageByName(route, state.stageName);
     if (s && typeof s.kmFromStart === "number") kmFromStart = s.kmFromStart;
   } catch {
     // ignore

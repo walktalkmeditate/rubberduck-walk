@@ -275,3 +275,37 @@ test("advance walks the full pilgrimage lifecycle end-to-end", () => {
   assert.equal(state.stageName, "B1");
   assert.equal(state.modeEnteredAt, day(7));
 });
+
+test("a route without a closure rests at its last stage", () => {
+  const open: Route = { ...shikoku, closure: undefined };
+  const state: State = {
+    route: "shikoku-88", stage: 3, stageName: "Konsenji", coords: [134.570, 34.135],
+    mode: "walking", modeEnteredAt: "2026-04-20", lastAdvancedAt: "2026-04-22",
+  };
+  const next = advance(state, open, "2026-04-23");
+  assert.equal(next.mode, "resting");
+  assert.equal(next.stage, 3);
+  assert.equal(next.stageName, "Konsenji");
+  assert.equal(next.modeEnteredAt, "2026-04-23");
+  assert.equal(next.lastAdvancedAt, "2026-04-23");
+});
+
+test("the Kumano closure ends resting under Nachi", () => {
+  const kumano: Route = {
+    id: "kumano-kodo-nakahechi", name: "Nakahechi", country: "JP", distanceKm: 36,
+    stages: [{ index: 1, name: "Takijiri-oji", coords: [135.504, 33.776] }, { index: 2, name: "Kumano Hongu Taisha", coords: [135.7737, 33.8404] }],
+    closure: {
+      name: "Kumano Nachi Taisha", coords: [135.89017, 33.66858],
+      transitStages: [
+        { index: 1, name: "Kumano Hayatama Taisha", coords: [135.98489, 33.73138] },
+        { index: 2, name: "Kumano Nachi Taisha", coords: [135.89017, 33.66858] },
+      ],
+    },
+  };
+  const atHongu: State = { route: kumano.id, stage: 2, stageName: "Kumano Hongu Taisha", coords: [135.7737, 33.8404], mode: "walking", modeEnteredAt: "2026-12-10", lastAdvancedAt: "2026-12-14" };
+  const d1 = advance(atHongu, kumano, "2026-12-15");
+  assert.equal(d1.stageName, "Kumano Hayatama Taisha");
+  const d2 = advance(d1, kumano, "2026-12-16");
+  assert.equal(d2.mode, "resting");
+  assert.equal(d2.stageName, "Kumano Nachi Taisha");
+});

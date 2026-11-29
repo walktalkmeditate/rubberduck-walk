@@ -313,3 +313,11 @@ test("meditationGlyph: different dates → likely different glyphs", () => {
   assert.ok(GLYPH_PALETTE.includes(a));
   assert.ok(GLYPH_PALETTE.includes(b));
 });
+
+test("pickDayKind: departure day writes a threshold", () => {
+  const state: State = {
+    route: "kumano-kodo-nakahechi", stage: 1, stageName: "Takijiri-oji", coords: [135.504, 33.776],
+    mode: "beginning", modeEnteredAt: "2026-12-09", lastAdvancedAt: "2026-12-09",
+  };
+  assert.deepEqual(pickDayKind(state, "2026-12-09"), { dayKind: "walk-with-line", entryKind: "threshold" });
+});

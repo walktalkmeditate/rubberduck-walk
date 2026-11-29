@@ -31,7 +31,7 @@ export function advance(state: State, route: Route, today: string): State {
 
     // final stage reached — flip to completing
     if (!route.closure) {
-      throw new Error(`Route ${route.id} has no closure defined`);
+      return { ...state, mode: "resting", modeEnteredAt: today, lastAdvancedAt: today };
     }
     const firstTransit = route.closure.transitStages[0];
     return {
