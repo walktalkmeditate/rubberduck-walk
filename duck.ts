@@ -5,6 +5,7 @@ import { createInterface } from "node:readline/promises";
 import path from "node:path";
 import yaml from "js-yaml";
 import type { State, Route, EntryKind } from "./src/types.ts";
+import { setOut } from "./src/set-out.ts";
 import { stageByName } from "./src/route-lookup.ts";
 import { fetchWeather } from "./src/weather.ts";
 import {
@@ -225,7 +226,6 @@ async function cmdNext(routeId: string | undefined) {
     console.error(`duck is ${state.mode}; it can only set out from rest`);
     process.exit(1);
   }
-  const { setOut } = await import("./scripts/advance.ts");
   const today = new Date().toISOString().slice(0, 10);
   if (!(await setOut(state, today, routeId))) process.exit(1);
 }

@@ -17,7 +17,13 @@ export type DepartResult =
 
 function forcedChoice(catalog: Catalog, id: string): Choice | string {
   const legs = catalog.pilgrimages.find((p) => p.id === id && p.kind === "legs");
-  if (legs) return { pilgrimageId: legs.id, sectionIds: legs.sections };
+  if (legs) {
+    const bare = legs.sections.find((s) => !catalog.sections[s]?.stages?.length);
+    if (bare) return `${id} leg ${bare} has no stages yet`;
+    return { pilgrimageId: legs.id, sectionIds: legs.sections };
+  }
+  const alternatives = catalog.pilgrimages.find((p) => p.id === id);
+  if (alternatives) return `${id} is a pilgrimage with alternatives; pick one of: ${alternatives.sections.join(", ")}`;
   const section = catalog.sections[id];
   if (!section) return `${id} is not in open-pilgrimages ${catalog.release}`;
   if (!section.stages?.length) return `${id} has no stages yet`;
@@ -44,6 +50,10 @@ export async function depart(input: DepartInput): Promise<DepartResult> {
   }
 
   const id = routeIdFor(choice, new Set([...routes.map((r) => r.id), ...archivedRouteIds]), today);
-  const route = importRoute(catalog, choice, { id, closure: await closureFor(choice.pilgrimageId) });
-  return { kind: "departed", state: beginRoute(state, route, today), route };
+  try {
+    const route = importRoute(catalog, choice, { id, closure: await closureFor(choice.pilgrimageId) });
+    return { kind: "departed", state: beginRoute(state, route, today), route };
+  } catch (err) {
+    return { kind: "stayed", reason: `could not import ${choice.sectionIds.join(",")}: ${(err as Error).message}` };
+  }
 }

@@ -39,3 +39,36 @@ test("forcing a stub explains why it cannot", async () => {
   const r = await depart({ state, today: "2026-12-09", fetchJson: fixtureFetch, routes: [shikoku], archivedRouteIds: [], closureFor, forced: "kumano-kodo-iseji" });
   assert.deepEqual(r, { kind: "stayed", reason: "kumano-kodo-iseji has no stages yet" });
 });
+
+const tweaked = (edit: (url: string, body: any) => any): typeof fixtureFetch =>
+  async (url) => edit(url, await fixtureFetch(url));
+const base = { state, today: "2026-12-09", routes: [shikoku], archivedRouteIds: [] as string[], closureFor };
+
+test("malformed upstream stage data leaves the duck resting instead of throwing", async () => {
+  const fetchJson = tweaked((url, body) => {
+    if (url.endsWith("kumano-kodo-nakahechi/stages.json")) delete body.stages[0].end;
+    return body;
+  });
+  const r = await depart({ ...base, fetchJson });
+  assert.equal(r.kind, "stayed");
+  assert.match(r.kind === "stayed" ? r.reason : "", /^could not import kumano-kodo-nakahechi/);
+});
+
+test("a malformed closure file leaves the duck resting", async () => {
+  const bad = async () => { throw new Error("bad closure json"); };
+  const r = await depart({ ...base, fetchJson: fixtureFetch, closureFor: bad });
+  assert.equal(r.kind, "stayed");
+  assert.match(r.kind === "stayed" ? r.reason : "", /^could not import .*bad closure json/);
+});
+
+test("forcing a legs pilgrimage with a leg lacking stages says which leg", async () => {
+  const fetchJson = tweaked((url, body) => (url.endsWith("shikoku-88-iyo/stages.json") ? null : body));
+  const r = await depart({ ...base, fetchJson, forced: "shikoku-88" });
+  assert.deepEqual(r, { kind: "stayed", reason: "shikoku-88 leg shikoku-88-iyo has no stages yet" });
+});
+
+test("forcing an alternatives pilgrimage lists its sections", async () => {
+  const r = await depart({ ...base, fetchJson: fixtureFetch, forced: "kumano-kodo" });
+  assert.equal(r.kind, "stayed");
+  assert.match(r.kind === "stayed" ? r.reason : "", /^kumano-kodo is a pilgrimage with alternatives; pick one of: kumano-kodo-/);
+});

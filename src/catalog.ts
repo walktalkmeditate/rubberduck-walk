@@ -6,7 +6,7 @@ export const OP_RAW = "https://raw.githubusercontent.com/walktalkmeditate/open-p
 export const OP_LATEST_RELEASE = "https://api.github.com/repos/walktalkmeditate/open-pilgrimages/releases/latest";
 
 export const httpFetchJson: FetchJson = async (url) => {
-  const res = await fetch(url, { headers: { "user-agent": "rubberduck-walk" } });
+  const res = await fetch(url, { headers: { "user-agent": "rubberduck-walk" }, signal: AbortSignal.timeout(20_000) });
   if (res.status === 404) return null;
   if (!res.ok) throw new Error(`GET ${url} → ${res.status}`);
   return res.json();
