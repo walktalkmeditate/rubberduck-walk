@@ -5,7 +5,6 @@ import { createInterface } from "node:readline/promises";
 import path from "node:path";
 import yaml from "js-yaml";
 import type { State, Route, EntryKind } from "./src/types.ts";
-import { beginRoute } from "./src/advance.ts";
 import { stageByName } from "./src/route-lookup.ts";
 import { fetchWeather } from "./src/weather.ts";
 import {
@@ -218,27 +217,17 @@ async function cmdLetter() {
 
 async function cmdNext(routeId: string | undefined) {
   if (!routeId) {
-    const queue: string[] = JSON.parse(
-      await readFile(path.join(REPO_ROOT, "routes", "queue.json"), "utf8")
-    );
-    const state = await readState();
-    const suggest = queue.find((r) => r !== state.route) ?? "(none)";
-    console.log(`./duck next <route-id>  (suggested: ${suggest})`);
+    console.error("usage: ./duck next <section-id|legs-pilgrimage-id>  (any id from open-pilgrimages index.json)");
     process.exit(2);
   }
   const state = await readState();
-  const route = await readRoute(routeId);
-  const today = new Date().toISOString().slice(0, 10);
-  const next = beginRoute(state, route, today);
-  await writeFile(path.join(REPO_ROOT, "state.json"), JSON.stringify(next, null, 2) + "\n");
-
-  const queuePath = path.join(REPO_ROOT, "routes", "queue.json");
-  const queue: string[] = JSON.parse(await readFile(queuePath, "utf8"));
-  const filtered = queue.filter((r) => r !== routeId);
-  if (filtered.length !== queue.length) {
-    await writeFile(queuePath, JSON.stringify(filtered, null, 2) + "\n");
+  if (state.mode !== "resting") {
+    console.error(`duck is ${state.mode}; it can only set out from rest`);
+    process.exit(1);
   }
-  console.log(`duck: beginning ${route.name} at ${next.stageName}`);
+  const { setOut } = await import("./scripts/advance.ts");
+  const today = new Date().toISOString().slice(0, 10);
+  if (!(await setOut(state, today, routeId))) process.exit(1);
 }
 
 async function cmdPreview() {
@@ -270,7 +259,7 @@ async function main() {
       process.exit(1);
     default:
       console.error(
-        "usage: ./duck {status|advance|build-feed|offer|letter|next <route-id>|preview|refresh-lines|lines status|pick-kind|pick-line|glyph|meditate <heardId> <text>|record-usage <id> <kind>}",
+        "usage: ./duck {status|advance|build-feed|offer|letter|next <open-pilgrimages-id>|preview|refresh-lines|lines status|pick-kind|pick-line|glyph|meditate <heardId> <text>|record-usage <id> <kind>}",
       );
       process.exit(1);
   }
