@@ -28,10 +28,15 @@ export function toFeedEntries(entries: Entry[], route: Route): FeedEntry[] {
   // Pre-compute kmFromStart for every fresh entry on the current route, so we
   // can derive kmSinceLastEntry by diffing adjacent newer→older km values.
   // Prefer the entry's own frontmatter km (captured at write time) when
-  // present, falling back to a lookup from the current route.
+  // present, falling back to a lookup from the current route. Closure transit
+  // entries were written while stage indexes collided with walk stages, so
+  // their frontmatter km is a walk stage's km; trust the transit stage instead.
   const entryKmFor = (e: Entry): number | undefined => {
+    const stage = e.route === route.id ? stageByName(route, e.stageName) : undefined;
+    const isTransit = stage !== undefined && !route.stages.includes(stage);
+    if (isTransit) return stage.kmFromStart;
     if (typeof e.kmFromStart === "number") return e.kmFromStart;
-    return e.route === route.id ? stageByName(route, e.stageName)?.kmFromStart : undefined;
+    return stage?.kmFromStart;
   };
   return fresh.map((e, i) => {
     const entryKm = entryKmFor(e);

@@ -1,6 +1,6 @@
 import { test } from "node:test";
 import assert from "node:assert/strict";
-import { buildFeed } from "../src/feed.ts";
+import { buildFeed, toFeedEntries } from "../src/feed.ts";
 import type { State, Route, Entry } from "../src/types.ts";
 
 const shikoku: Route = {
@@ -188,4 +188,58 @@ test("buildFeed lists pilgrimages oldest first", () => {
 test("buildFeed omits pilgrimages when there are none", () => {
   const feed = buildFeed({ state, route: shikoku, entries: [], today: "2026-04-23" });
   assert.equal(feed.pilgrimages, undefined);
+});
+
+const withClosure: Route = {
+  ...shikoku,
+  stages: [
+    { index: 1, name: "Ryōzenji", coords: [134.537, 34.128], kmFromStart: 0 },
+    { index: 2, name: "Gokurakuji", coords: [134.556, 34.130], kmFromStart: 1.4 },
+  ],
+  closure: {
+    name: "Kōya-san",
+    coords: [135.589, 34.2167],
+    transitStages: [{ index: 2, name: "Kōya-san Okunoin", coords: [135.589, 34.2167] }],
+  },
+};
+
+const restingAtOkunoin: Entry = {
+  ...recentEntry,
+  date: "2026-07-30",
+  stage: 2,
+  stageName: "Kōya-san Okunoin",
+  coords: [135.589, 34.2167],
+  kmFromStart: 9,
+  filePath: "/fake/okunoin.md",
+};
+
+const walkedToGokurakuji: Entry = { ...recentEntry, date: "2026-04-23", kmFromStart: 1.4 };
+const walkedToRyozenji: Entry = {
+  ...recentEntry,
+  date: "2026-04-22",
+  stage: 1,
+  stageName: "Ryōzenji",
+  coords: [134.537, 34.128],
+  kmFromStart: 0,
+  filePath: "/fake/ryozenji.md",
+};
+
+test("toFeedEntries ignores a transit-stage entry's stale frontmatter km", () => {
+  const [okunoin] = toFeedEntries([restingAtOkunoin, walkedToGokurakuji, walkedToRyozenji], withClosure);
+  assert.equal(okunoin.kmFromStart, undefined);
+});
+
+test("toFeedEntries gives a transit-stage entry no km since the last entry", () => {
+  const [okunoin] = toFeedEntries([restingAtOkunoin, walkedToGokurakuji, walkedToRyozenji], withClosure);
+  assert.equal(okunoin.kmSinceLastEntry, undefined);
+});
+
+test("toFeedEntries leaves the walk entry after a transit entry unaffected", () => {
+  const [, gokurakuji] = toFeedEntries([restingAtOkunoin, walkedToGokurakuji, walkedToRyozenji], withClosure);
+  assert.deepEqual([gokurakuji.kmFromStart, gokurakuji.kmSinceLastEntry], [1.4, 1.4]);
+});
+
+test("toFeedEntries keeps a walk-stage entry's own frontmatter km", () => {
+  const [gokurakuji] = toFeedEntries([{ ...walkedToGokurakuji, kmFromStart: 1.5 }], withClosure);
+  assert.equal(gokurakuji.kmFromStart, 1.5);
 });
