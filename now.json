@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-29T13:15:27Z",
+  "updatedAt": "2026-11-30T13:04:22Z",
   "context": {
     "route": "shikoku-88",
     "stage": 4,
@@ -8,20 +8,20 @@
   },
   "bullets": [
     {
-      "kind": "doing",
-      "text": "scraping frost off the bike seat with a loyalty card. nine stamps. one more and the frost is free."
+      "kind": "noticing",
+      "text": "a crow on the wire is working through a persimmon nobody picked. it is taking its time on purpose."
     },
     {
       "kind": "walk",
-      "text": "🪷 okunoin, one degree, clear. the duck carries a line demanding strength or aeons of pain. the duck sits down next to it."
+      "text": "🌙 okunoin gone grey, nine degrees. the line today: every abundance creates a new scarcity. plenty of cedar. not much sky."
     },
     {
-      "kind": "noticing",
-      "text": "the neighbour's cat has claimed the one square of sun on the street. negotiations have not opened."
+      "kind": "doing",
+      "text": "darning a glove with thread that is obviously the wrong blue. committing to it."
     },
     {
-      "kind": "feeling",
-      "text": "ambitious until roughly the second sock."
+      "kind": "silly",
+      "text": "bought a second umbrella to find the first one. this has worked before."
     }
   ]
 }
