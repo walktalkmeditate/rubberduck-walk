@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-30T13:04:22Z",
+  "updatedAt": "2026-12-01T13:03:39Z",
   "context": {
     "route": "shikoku-88",
     "stage": 4,
@@ -8,20 +8,20 @@
   },
   "bullets": [
     {
-      "kind": "noticing",
-      "text": "a crow on the wire is working through a persimmon nobody picked. it is taking its time on purpose."
+      "kind": "doing",
+      "text": "returning a ladder i borrowed in june. the neighbor had forgotten. so had the ladder."
     },
     {
       "kind": "walk",
-      "text": "🌙 okunoin gone grey, nine degrees. the line today: every abundance creates a new scarcity. plenty of cedar. not much sky."
+      "text": "🪨 duck still at okunoin, first of december. the line today: we don't own anything. the moss on the lanterns agrees, and keeps growing anyway."
     },
     {
-      "kind": "doing",
-      "text": "darning a glove with thread that is obviously the wrong blue. committing to it."
+      "kind": "feeling",
+      "text": "cold hands, warm tea, no complaints worth writing down."
     },
     {
-      "kind": "silly",
-      "text": "bought a second umbrella to find the first one. this has worked before."
+      "kind": "wisdom",
+      "text": "the key ring is heavier than the house."
     }
   ]
 }
