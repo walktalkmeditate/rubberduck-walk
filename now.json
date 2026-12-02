@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-01T13:03:39Z",
+  "updatedAt": "2026-12-02T13:16:29Z",
   "context": {
     "route": "shikoku-88",
     "stage": 4,
@@ -8,20 +8,20 @@
   },
   "bullets": [
     {
-      "kind": "doing",
-      "text": "returning a ladder i borrowed in june. the neighbor had forgotten. so had the ladder."
+      "kind": "noticing",
+      "text": "frost on the car mirror, only on the side facing the field."
     },
     {
       "kind": "walk",
-      "text": "🪨 duck still at okunoin, first of december. the line today: we don't own anything. the moss on the lanterns agrees, and keeps growing anyway."
+      "text": "🐚 duck still sitting at okunoin. clear sky, nine degrees. the line today: without evil there cannot be free will. a crow took the last persimmon."
     },
     {
-      "kind": "feeling",
-      "text": "cold hands, warm tea, no complaints worth writing down."
+      "kind": "doing",
+      "text": "sorting a drawer of cables down to the three that actually fit something."
     },
     {
-      "kind": "wisdom",
-      "text": "the key ring is heavier than the house."
+      "kind": "silly",
+      "text": "the radiator knocks twice every morning like it's asking to come in."
     }
   ]
 }
