@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-02T13:16:29Z",
+  "updatedAt": "2026-12-03T13:05:02Z",
   "context": {
     "route": "shikoku-88",
     "stage": 4,
@@ -8,20 +8,20 @@
   },
   "bullets": [
     {
-      "kind": "noticing",
-      "text": "frost on the car mirror, only on the side facing the field."
+      "kind": "feeling",
+      "text": "december arrived without knocking. fine by me."
     },
     {
       "kind": "walk",
-      "text": "🐚 duck still sitting at okunoin. clear sky, nine degrees. the line today: without evil there cannot be free will. a crow took the last persimmon."
+      "text": "⚇ duck still resting at okunoin. overcast, ten degrees. the line today: don't solve problems; pursue opportunities. the lanterns didn't take sides."
     },
     {
       "kind": "doing",
-      "text": "sorting a drawer of cables down to the three that actually fit something."
+      "text": "finishing the soup from tuesday before it becomes a science project."
     },
     {
       "kind": "silly",
-      "text": "the radiator knocks twice every morning like it's asking to come in."
+      "text": "the cat has claimed the one sunny floorboard and is charging rent."
     }
   ]
 }
