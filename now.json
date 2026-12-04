@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-03T13:05:02Z",
+  "updatedAt": "2026-12-04T13:03:35Z",
   "context": {
     "route": "shikoku-88",
     "stage": 4,
@@ -8,20 +8,20 @@
   },
   "bullets": [
     {
-      "kind": "feeling",
-      "text": "december arrived without knocking. fine by me."
+      "kind": "walk",
+      "text": "≡ duck still at okunoin. clear sky, five degrees. the line today: all behavior makes sense with enough information. the cedars kept their reasons."
     },
     {
-      "kind": "walk",
-      "text": "⚇ duck still resting at okunoin. overcast, ten degrees. the line today: don't solve problems; pursue opportunities. the lanterns didn't take sides."
+      "kind": "noticing",
+      "text": "frost on the car mirror shaped like a coastline nobody has mapped."
     },
     {
       "kind": "doing",
-      "text": "finishing the soup from tuesday before it becomes a science project."
+      "text": "rewinding a tangled extension cord one loop at a time, slower than planned."
     },
     {
-      "kind": "silly",
-      "text": "the cat has claimed the one sunny floorboard and is charging rent."
+      "kind": "feeling",
+      "text": "cold hands, warm tea, no complaints filed."
     }
   ]
 }
