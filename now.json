@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-04T13:03:35Z",
+  "updatedAt": "2026-12-05T13:05:45Z",
   "context": {
     "route": "shikoku-88",
     "stage": 4,
@@ -8,20 +8,20 @@
   },
   "bullets": [
     {
-      "kind": "walk",
-      "text": "≡ duck still at okunoin. clear sky, five degrees. the line today: all behavior makes sense with enough information. the cedars kept their reasons."
+      "kind": "noticing",
+      "text": "a single leaf stuck to the window all morning. it left at lunch without saying anything."
     },
     {
-      "kind": "noticing",
-      "text": "frost on the car mirror shaped like a coastline nobody has mapped."
+      "kind": "walk",
+      "text": "🌫️ duck still at okunoin. overcast, twelve degrees. the line today: let go in order to grow. fog doing exactly that between the cedars."
     },
     {
       "kind": "doing",
-      "text": "rewinding a tangled extension cord one loop at a time, slower than planned."
+      "text": "emptying a drawer of cables that belong to devices i no longer own."
     },
     {
       "kind": "feeling",
-      "text": "cold hands, warm tea, no complaints filed."
+      "text": "lighter by one drawer. heavier by one bag for the recycling."
     }
   ]
 }
