@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-05T13:05:45Z",
+  "updatedAt": "2026-12-06T13:15:34Z",
   "context": {
     "route": "shikoku-88",
     "stage": 4,
@@ -8,20 +8,20 @@
   },
   "bullets": [
     {
-      "kind": "noticing",
-      "text": "a single leaf stuck to the window all morning. it left at lunch without saying anything."
+      "kind": "doing",
+      "text": "untangling two sets of earbuds that knotted themselves together in one pocket overnight."
     },
     {
       "kind": "walk",
-      "text": "🌫️ duck still at okunoin. overcast, twelve degrees. the line today: let go in order to grow. fog doing exactly that between the cedars."
+      "text": "☰ duck still at okunoin. light rain, fourteen degrees. the line today: meeting of two minds. two raindrops on a lantern roof, then one."
     },
     {
-      "kind": "doing",
-      "text": "emptying a drawer of cables that belong to devices i no longer own."
+      "kind": "noticing",
+      "text": "the neighbor's umbrella and mine are the same blue. we nodded about it."
     },
     {
       "kind": "feeling",
-      "text": "lighter by one drawer. heavier by one bag for the recycling."
+      "text": "damp socks, dry opinions."
     }
   ]
 }
