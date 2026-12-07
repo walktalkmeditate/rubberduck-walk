@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-06T13:15:34Z",
+  "updatedAt": "2026-12-07T13:03:52Z",
   "context": {
     "route": "shikoku-88",
     "stage": 4,
@@ -8,20 +8,20 @@
   },
   "bullets": [
     {
-      "kind": "doing",
-      "text": "untangling two sets of earbuds that knotted themselves together in one pocket overnight."
+      "kind": "noticing",
+      "text": "the bakery switched to paper bags. same bread. it tastes more expensive now."
     },
     {
       "kind": "walk",
-      "text": "☰ duck still at okunoin. light rain, fourteen degrees. the line today: meeting of two minds. two raindrops on a lantern roof, then one."
+      "text": "🗻 duck still at okunoin, grey sky, fifteen degrees. the line today: the nature of a thing over the form of a thing. a cedar doesn't check its outline."
     },
     {
-      "kind": "noticing",
-      "text": "the neighbor's umbrella and mine are the same blue. we nodded about it."
+      "kind": "doing",
+      "text": "regluing the handle on a mug that has outlived three better mugs."
     },
     {
       "kind": "feeling",
-      "text": "damp socks, dry opinions."
+      "text": "two days from the new moon. packing nothing, still somehow late."
     }
   ]
 }
