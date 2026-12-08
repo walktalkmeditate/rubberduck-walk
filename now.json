@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-07T13:03:52Z",
+  "updatedAt": "2026-12-08T13:03:52Z",
   "context": {
     "route": "shikoku-88",
     "stage": 4,
@@ -8,20 +8,20 @@
   },
   "bullets": [
     {
-      "kind": "noticing",
-      "text": "the bakery switched to paper bags. same bread. it tastes more expensive now."
+      "kind": "feeling",
+      "text": "new moon tomorrow. the duck hasn't packed. neither have i, and i'm not even going."
     },
     {
       "kind": "walk",
-      "text": "🗻 duck still at okunoin, grey sky, fifteen degrees. the line today: the nature of a thing over the form of a thing. a cedar doesn't check its outline."
+      "text": "🌿 duck at okunoin under a lid of cloud, thirteen degrees. today it carries a line about wonderful work for wonderful pay. moss pays nothing. moss does fine."
     },
     {
       "kind": "doing",
-      "text": "regluing the handle on a mug that has outlived three better mugs."
+      "text": "sorting a drawer of cables that each belong to a device i no longer own."
     },
     {
-      "kind": "feeling",
-      "text": "two days from the new moon. packing nothing, still somehow late."
+      "kind": "silly",
+      "text": "the mug handle held. i keep drinking from it like i'm testing a bridge."
     }
   ]
 }
