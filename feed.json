@@ -1,22 +1,43 @@
 {
-  "generatedAt": "2026-12-08T13:03:42.299Z",
+  "generatedAt": "2026-12-09T13:03:38.140Z",
   "duck": {
-    "route": "shikoku-88",
-    "routeName": "Shikoku Henro",
-    "stage": 4,
-    "stageName": "Kōya-san Okunoin",
+    "route": "kumano-kodo-nakahechi",
+    "routeName": "Nakahechi (Central Route)",
+    "stage": 1,
+    "stageName": "Takijiri-oji",
     "coords": [
-      135.589,
-      34.2167
+      135.504,
+      33.776
     ],
-    "mode": "resting",
-    "progress": 1,
-    "kmFromStart": 1200,
-    "totalKm": 1200,
-    "daysOnRoute": 132,
-    "stageNameJa": "高野山奥之院"
+    "mode": "beginning",
+    "progress": 0.2,
+    "kmFromStart": 0,
+    "totalKm": 36,
+    "daysOnRoute": 0,
+    "stageNameJa": "滝尻王子"
   },
   "entries": [
+    {
+      "date": "2026-12-09",
+      "route": "kumano-kodo-nakahechi",
+      "stage": 1,
+      "stageName": "Takijiri-oji",
+      "coords": [
+        135.504,
+        33.776
+      ],
+      "kind": "threshold",
+      "glyph": "⛩️",
+      "paragraphs": [
+        "Rivers meet below the shrine. Neither asks where to go. The duck climbs the stone steps."
+      ],
+      "ageDays": 0,
+      "weather": "overcast, 13°C",
+      "kmFromStart": 0,
+      "heard": "where am I going to where I end up is there a difference?",
+      "heardId": "7fad5a04",
+      "stageNameJa": "滝尻王子"
+    },
     {
       "date": "2026-12-08",
       "route": "shikoku-88",
@@ -31,10 +52,9 @@
       "paragraphs": [
         "i do wonderful work in a wonderful way; i give wonderful service for wonderful pay"
       ],
-      "ageDays": 0,
+      "ageDays": 1,
       "weather": "overcast, 13°C",
-      "heardId": "a8939400",
-      "stageNameJa": "高野山奥之院"
+      "heardId": "a8939400"
     },
     {
       "date": "2026-12-07",
@@ -50,10 +70,9 @@
       "paragraphs": [
         "the nature of a thing's more important than a form of a thing"
       ],
-      "ageDays": 1,
+      "ageDays": 2,
       "weather": "overcast, 15°C",
-      "heardId": "d50102f5",
-      "stageNameJa": "高野山奥之院"
+      "heardId": "d50102f5"
     },
     {
       "date": "2026-12-06",
@@ -69,10 +88,9 @@
       "paragraphs": [
         "meeting of two minds creates an opening for becoming one"
       ],
-      "ageDays": 2,
+      "ageDays": 3,
       "weather": "light rain, 14°C",
-      "heardId": "a9097906",
-      "stageNameJa": "高野山奥之院"
+      "heardId": "a9097906"
     },
     {
       "date": "2026-12-05",
@@ -88,10 +106,9 @@
       "paragraphs": [
         "let go in order to grow"
       ],
-      "ageDays": 3,
+      "ageDays": 4,
       "weather": "overcast, 12°C",
-      "heardId": "13647e28",
-      "stageNameJa": "高野山奥之院"
+      "heardId": "13647e28"
     },
     {
       "date": "2026-12-04",
@@ -107,10 +124,9 @@
       "paragraphs": [
         "all behavior makes sense with enough information"
       ],
-      "ageDays": 4,
+      "ageDays": 5,
       "weather": "clear, 5°C",
-      "heardId": "7f7f8551",
-      "stageNameJa": "高野山奥之院"
+      "heardId": "7f7f8551"
     },
     {
       "date": "2026-12-03",
@@ -126,10 +142,9 @@
       "paragraphs": [
         "don't solve problems; pursue opportunities"
       ],
-      "ageDays": 5,
+      "ageDays": 6,
       "weather": "overcast, 10°C",
-      "heardId": "3952baa6",
-      "stageNameJa": "高野山奥之院"
+      "heardId": "3952baa6"
     },
     {
       "date": "2026-12-02",
@@ -145,10 +160,9 @@
       "paragraphs": [
         "without evil there cannot be free will"
       ],
-      "ageDays": 6,
+      "ageDays": 7,
       "weather": "clear, 9°C",
-      "heardId": "73b5f4e1",
-      "stageNameJa": "高野山奥之院"
+      "heardId": "73b5f4e1"
     },
     {
       "date": "2026-12-01",
@@ -164,9 +178,8 @@
       "paragraphs": [
         "we don't own anything"
       ],
-      "ageDays": 7,
-      "heardId": "678ec099",
-      "stageNameJa": "高野山奥之院"
+      "ageDays": 8,
+      "heardId": "678ec099"
     },
     {
       "date": "2026-11-30",
@@ -182,10 +195,9 @@
       "paragraphs": [
         "every abundance creates a new scarcity"
       ],
-      "ageDays": 8,
+      "ageDays": 9,
       "weather": "overcast, 9°C",
-      "heardId": "1084ef0e",
-      "stageNameJa": "高野山奥之院"
+      "heardId": "1084ef0e"
     },
     {
       "date": "2026-11-29",
@@ -201,10 +213,11 @@
       "paragraphs": [
         "exert your strength in this life to attain or else incur long aeons of further pain"
       ],
-      "ageDays": 9,
+      "ageDays": 10,
       "weather": "clear, 1°C",
-      "heardId": "e38eeb6c",
-      "stageNameJa": "高野山奥之院"
+      "kmFromStart": 9,
+      "kmSinceLastEntry": 0,
+      "heardId": "e38eeb6c"
     },
     {
       "date": "2026-11-28",
@@ -220,10 +233,11 @@
       "paragraphs": [
         "you teach best what you most need to learn"
       ],
-      "ageDays": 10,
+      "ageDays": 11,
       "weather": "overcast, 6°C",
-      "heardId": "9733cfa8",
-      "stageNameJa": "高野山奥之院"
+      "kmFromStart": 9,
+      "kmSinceLastEntry": 0,
+      "heardId": "9733cfa8"
     },
     {
       "date": "2026-11-27",
@@ -239,10 +253,11 @@
       "paragraphs": [
         "reflect weekly on the upward and downward energy flow of every action"
       ],
-      "ageDays": 11,
+      "ageDays": 12,
       "weather": "rain, 11°C",
-      "heardId": "89d3ff33",
-      "stageNameJa": "高野山奥之院"
+      "kmFromStart": 9,
+      "kmSinceLastEntry": 0,
+      "heardId": "89d3ff33"
     },
     {
       "date": "2026-11-26",
@@ -258,10 +273,11 @@
       "paragraphs": [
         "existence is a thought of God and we are able to generate thoughts with our minds"
       ],
-      "ageDays": 12,
+      "ageDays": 13,
       "weather": "overcast, 7°C",
-      "heardId": "bfc04861",
-      "stageNameJa": "高野山奥之院"
+      "kmFromStart": 9,
+      "kmSinceLastEntry": 0,
+      "heardId": "bfc04861"
     },
     {
       "date": "2026-11-25",
@@ -277,10 +293,11 @@
       "paragraphs": [
         "most things are useless"
       ],
-      "ageDays": 13,
+      "ageDays": 14,
       "weather": "clear, -2°C",
-      "heardId": "9276c79b",
-      "stageNameJa": "高野山奥之院"
+      "kmFromStart": 9,
+      "kmSinceLastEntry": 0,
+      "heardId": "9276c79b"
     },
     {
       "date": "2026-11-24",
@@ -296,10 +313,11 @@
       "paragraphs": [
         "take care of one's temple to prevent evil of entering within"
       ],
-      "ageDays": 14,
+      "ageDays": 15,
       "weather": "overcast, 2°C",
-      "heardId": "4b3eb9a5",
-      "stageNameJa": "高野山奥之院"
+      "kmFromStart": 9,
+      "kmSinceLastEntry": 0,
+      "heardId": "4b3eb9a5"
     },
     {
       "date": "2026-11-23",
@@ -315,10 +333,11 @@
       "paragraphs": [
         "God is to the world as the mind is to the body"
       ],
-      "ageDays": 15,
+      "ageDays": 16,
       "weather": "overcast, 6°C",
-      "heardId": "5b44687f",
-      "stageNameJa": "高野山奥之院"
+      "kmFromStart": 9,
+      "kmSinceLastEntry": 0,
+      "heardId": "5b44687f"
     },
     {
       "date": "2026-11-20",
@@ -334,10 +353,11 @@
       "paragraphs": [
         "black was an elegant and auspicious color in the chinese mind"
       ],
-      "ageDays": 18,
+      "ageDays": 19,
       "weather": "overcast, 2°C",
-      "heardId": "b84d2cdf",
-      "stageNameJa": "高野山奥之院"
+      "kmFromStart": 9,
+      "kmSinceLastEntry": 0,
+      "heardId": "b84d2cdf"
     },
     {
       "date": "2026-11-19",
@@ -353,10 +373,11 @@
       "paragraphs": [
         "time doesn't really exist but the tick tock is real"
       ],
-      "ageDays": 19,
+      "ageDays": 20,
       "weather": "overcast, 3°C",
-      "heardId": "823dd461",
-      "stageNameJa": "高野山奥之院"
+      "kmFromStart": 9,
+      "kmSinceLastEntry": 0,
+      "heardId": "823dd461"
     },
     {
       "date": "2026-11-18",
@@ -372,10 +393,11 @@
       "paragraphs": [
         "pass by whatever you do not love"
       ],
-      "ageDays": 20,
+      "ageDays": 21,
       "weather": "light rain, 9°C",
-      "heardId": "9c9f4d8b",
-      "stageNameJa": "高野山奥之院"
+      "kmFromStart": 9,
+      "kmSinceLastEntry": 0,
+      "heardId": "9c9f4d8b"
     },
     {
       "date": "2026-11-17",
@@ -391,10 +413,11 @@
       "paragraphs": [
         "no road is long with good companies"
       ],
-      "ageDays": 21,
+      "ageDays": 22,
       "weather": "light rain, 9°C",
-      "heardId": "e438da2a",
-      "stageNameJa": "高野山奥之院"
+      "kmFromStart": 9,
+      "kmSinceLastEntry": 0,
+      "heardId": "e438da2a"
     },
     {
       "date": "2026-11-16",
@@ -410,10 +433,11 @@
       "paragraphs": [
         "attention is worship"
       ],
-      "ageDays": 22,
+      "ageDays": 23,
       "weather": "overcast, 6°C",
-      "heardId": "808ead58",
-      "stageNameJa": "高野山奥之院"
+      "kmFromStart": 9,
+      "kmSinceLastEntry": 0,
+      "heardId": "808ead58"
     },
     {
       "date": "2026-11-15",
@@ -429,10 +453,11 @@
       "paragraphs": [
         "where your attention goes, your energy flows"
       ],
-      "ageDays": 23,
+      "ageDays": 24,
       "weather": "overcast, 9°C",
-      "heardId": "e7ef287f",
-      "stageNameJa": "高野山奥之院"
+      "kmFromStart": 9,
+      "kmSinceLastEntry": 0,
+      "heardId": "e7ef287f"
     },
     {
       "date": "2026-11-13",
@@ -448,10 +473,11 @@
       "paragraphs": [
         "enjoy where ever the vibration of your heart takes you"
       ],
-      "ageDays": 25,
+      "ageDays": 26,
       "weather": "overcast, 10°C",
-      "heardId": "7891ce72",
-      "stageNameJa": "高野山奥之院"
+      "kmFromStart": 9,
+      "kmSinceLastEntry": 0,
+      "heardId": "7891ce72"
     },
     {
       "date": "2026-11-12",
@@ -467,10 +493,11 @@
       "paragraphs": [
         "there is great attraction to shortcuts"
       ],
-      "ageDays": 26,
+      "ageDays": 27,
       "weather": "clear, 10°C",
-      "heardId": "6e063062",
-      "stageNameJa": "高野山奥之院"
+      "kmFromStart": 9,
+      "kmSinceLastEntry": 0,
+      "heardId": "6e063062"
     },
     {
       "date": "2026-11-11",
@@ -486,10 +513,11 @@
       "paragraphs": [
         "human, harmony, heaven"
       ],
-      "ageDays": 27,
+      "ageDays": 28,
       "weather": "clear, 6°C",
-      "heardId": "025a3a07",
-      "stageNameJa": "高野山奥之院"
+      "kmFromStart": 9,
+      "kmSinceLastEntry": 0,
+      "heardId": "025a3a07"
     },
     {
       "date": "2026-11-10",
@@ -505,10 +533,11 @@
       "paragraphs": [
         "creating without possessing, acting without expecting, guiding without interfering"
       ],
-      "ageDays": 28,
+      "ageDays": 29,
       "weather": "clear, 3°C",
-      "heardId": "c78aff55",
-      "stageNameJa": "高野山奥之院"
+      "kmFromStart": 9,
+      "kmSinceLastEntry": 0,
+      "heardId": "c78aff55"
     },
     {
       "date": "2026-11-09",
@@ -524,10 +553,11 @@
       "paragraphs": [
         "it is important to differentiate between detachment and nonattachment"
       ],
-      "ageDays": 29,
+      "ageDays": 30,
       "weather": "overcast, 8°C",
-      "heardId": "c0a43b3b",
-      "stageNameJa": "高野山奥之院"
+      "kmFromStart": 9,
+      "kmSinceLastEntry": 0,
+      "heardId": "c0a43b3b"
     },
     {
       "date": "2026-11-08",
@@ -543,10 +573,11 @@
       "paragraphs": [
         "when dream manifests certain way, listen and act"
       ],
-      "ageDays": 30,
+      "ageDays": 31,
       "weather": "clear, 6°C",
-      "heardId": "8751023e",
-      "stageNameJa": "高野山奥之院"
+      "kmFromStart": 9,
+      "kmSinceLastEntry": 0,
+      "heardId": "8751023e"
     },
     {
       "date": "2026-11-07",
@@ -562,10 +593,11 @@
       "paragraphs": [
         "a problem is the difference between things as perceived and desired"
       ],
-      "ageDays": 31,
+      "ageDays": 32,
       "weather": "clear, 5°C",
-      "heardId": "bd52a143",
-      "stageNameJa": "高野山奥之院"
+      "kmFromStart": 9,
+      "kmSinceLastEntry": 0,
+      "heardId": "bd52a143"
     },
     {
       "date": "2026-11-06",
@@ -581,10 +613,11 @@
       "paragraphs": [
         "a smile breads a smile"
       ],
-      "ageDays": 32,
+      "ageDays": 33,
       "weather": "overcast, 9°C",
-      "heardId": "20ed645e",
-      "stageNameJa": "高野山奥之院"
+      "kmFromStart": 9,
+      "kmSinceLastEntry": 0,
+      "heardId": "20ed645e"
     },
     {
       "date": "2026-11-05",
@@ -600,10 +633,11 @@
       "paragraphs": [
         "one looks within and in time finds the measure and meaning of the universe"
       ],
-      "ageDays": 33,
+      "ageDays": 34,
       "weather": "overcast, 15°C",
-      "heardId": "7e64ea85",
-      "stageNameJa": "高野山奥之院"
+      "kmFromStart": 9,
+      "kmSinceLastEntry": 0,
+      "heardId": "7e64ea85"
     },
     {
       "date": "2026-11-04",
@@ -619,10 +653,11 @@
       "paragraphs": [
         "recontextualize to remember the whole"
       ],
-      "ageDays": 34,
+      "ageDays": 35,
       "weather": "overcast, 11°C",
-      "heardId": "4346d1f7",
-      "stageNameJa": "高野山奥之院"
+      "kmFromStart": 9,
+      "kmSinceLastEntry": 0,
+      "heardId": "4346d1f7"
     },
     {
       "date": "2026-11-03",
@@ -638,10 +673,11 @@
       "paragraphs": [
         "you should never fool anybody, and you are the easiest person to fool"
       ],
-      "ageDays": 35,
+      "ageDays": 36,
       "weather": "clear, 9°C",
-      "heardId": "a8f760c3",
-      "stageNameJa": "高野山奥之院"
+      "kmFromStart": 9,
+      "kmSinceLastEntry": 0,
+      "heardId": "a8f760c3"
     },
     {
       "date": "2026-11-02",
@@ -657,10 +693,11 @@
       "paragraphs": [
         "do not mistake the technique for the goal"
       ],
-      "ageDays": 36,
+      "ageDays": 37,
       "weather": "overcast, 10°C",
-      "heardId": "79478677",
-      "stageNameJa": "高野山奥之院"
+      "kmFromStart": 9,
+      "kmSinceLastEntry": 0,
+      "heardId": "79478677"
     },
     {
       "date": "2026-10-31",
@@ -676,10 +713,11 @@
       "paragraphs": [
         "courage is measured by one’s willingness to surrender"
       ],
-      "ageDays": 38,
+      "ageDays": 39,
       "weather": "clear, 9°C",
-      "heardId": "dedac9a9",
-      "stageNameJa": "高野山奥之院"
+      "kmFromStart": 9,
+      "kmSinceLastEntry": 0,
+      "heardId": "dedac9a9"
     },
     {
       "date": "2026-10-30",
@@ -695,10 +733,11 @@
       "paragraphs": [
         "adding 'i' into the natural flow of life which runs everything \"ruins\" your life"
       ],
-      "ageDays": 39,
+      "ageDays": 40,
       "weather": "rain, 14°C",
-      "heardId": "69da3eba",
-      "stageNameJa": "高野山奥之院"
+      "kmFromStart": 9,
+      "kmSinceLastEntry": 0,
+      "heardId": "69da3eba"
     },
     {
       "date": "2026-10-29",
@@ -714,10 +753,11 @@
       "paragraphs": [
         "happiness depends on others; bliss depends just on you"
       ],
-      "ageDays": 40,
+      "ageDays": 41,
       "weather": "overcast, 12°C",
-      "heardId": "9bd2460d",
-      "stageNameJa": "高野山奥之院"
+      "kmFromStart": 9,
+      "kmSinceLastEntry": 0,
+      "heardId": "9bd2460d"
     },
     {
       "date": "2026-10-28",
@@ -733,10 +773,11 @@
       "paragraphs": [
         "be even-minded and cheerful under all circumstances"
       ],
-      "ageDays": 41,
+      "ageDays": 42,
       "weather": "clear, 6°C",
-      "heardId": "bed76e51",
-      "stageNameJa": "高野山奥之院"
+      "kmFromStart": 9,
+      "kmSinceLastEntry": 0,
+      "heardId": "bed76e51"
     },
     {
       "date": "2026-10-27",
@@ -752,10 +793,11 @@
       "paragraphs": [
         "i walk the edge between sacred and absurd because that's where the transmission is cleanest"
       ],
-      "ageDays": 42,
+      "ageDays": 43,
       "weather": "overcast, 13°C",
-      "heardId": "65c82e6a",
-      "stageNameJa": "高野山奥之院"
+      "kmFromStart": 9,
+      "kmSinceLastEntry": 0,
+      "heardId": "65c82e6a"
     },
     {
       "date": "2026-10-26",
@@ -771,10 +813,11 @@
       "paragraphs": [
         "observe what is trying to happen here and then try to create harmony from there"
       ],
-      "ageDays": 43,
+      "ageDays": 44,
       "weather": "light rain, 16°C",
-      "heardId": "fcc013ad",
-      "stageNameJa": "高野山奥之院"
+      "kmFromStart": 9,
+      "kmSinceLastEntry": 0,
+      "heardId": "fcc013ad"
     },
     {
       "date": "2026-10-25",
@@ -790,10 +833,11 @@
       "paragraphs": [
         "mind deeply of the world and lightly of yourself"
       ],
-      "ageDays": 44,
+      "ageDays": 45,
       "weather": "overcast, 15°C",
-      "heardId": "d71b4c44",
-      "stageNameJa": "高野山奥之院"
+      "kmFromStart": 9,
+      "kmSinceLastEntry": 0,
+      "heardId": "d71b4c44"
     },
     {
       "date": "2026-10-24",
@@ -809,10 +853,11 @@
       "paragraphs": [
         "live and let live is not enough; live and help live is not too much"
       ],
-      "ageDays": 45,
+      "ageDays": 46,
       "weather": "overcast, 19°C",
-      "heardId": "ce988f4e",
-      "stageNameJa": "高野山奥之院"
+      "kmFromStart": 9,
+      "kmSinceLastEntry": 0,
+      "heardId": "ce988f4e"
     },
     {
       "date": "2026-10-23",
@@ -828,10 +873,11 @@
       "paragraphs": [
         "to follow, without halt, one aim"
       ],
-      "ageDays": 46,
+      "ageDays": 47,
       "weather": "overcast, 17°C",
-      "heardId": "1e35cfa0",
-      "stageNameJa": "高野山奥之院"
+      "kmFromStart": 9,
+      "kmSinceLastEntry": 0,
+      "heardId": "1e35cfa0"
     },
     {
       "date": "2026-10-22",
@@ -847,10 +893,11 @@
       "paragraphs": [
         "healing starts from within and the result can be seen from the outside"
       ],
-      "ageDays": 47,
+      "ageDays": 48,
       "weather": "overcast, 10°C",
-      "heardId": "c5919739",
-      "stageNameJa": "高野山奥之院"
+      "kmFromStart": 9,
+      "kmSinceLastEntry": 0,
+      "heardId": "c5919739"
     },
     {
       "date": "2026-10-21",
@@ -866,10 +913,11 @@
       "paragraphs": [
         "slowing down in a fast paced environment is good for the soul"
       ],
-      "ageDays": 48,
+      "ageDays": 49,
       "weather": "light rain, 15°C",
-      "heardId": "c43ed78c",
-      "stageNameJa": "高野山奥之院"
+      "kmFromStart": 9,
+      "kmSinceLastEntry": 0,
+      "heardId": "c43ed78c"
     },
     {
       "date": "2026-10-20",
@@ -885,10 +933,11 @@
       "paragraphs": [
         "you are unique and yet one with existence"
       ],
-      "ageDays": 49,
+      "ageDays": 50,
       "weather": "overcast, 19°C",
-      "heardId": "f405c026",
-      "stageNameJa": "高野山奥之院"
+      "kmFromStart": 9,
+      "kmSinceLastEntry": 0,
+      "heardId": "f405c026"
     },
     {
       "date": "2026-10-19",
@@ -904,10 +953,11 @@
       "paragraphs": [
         "in our everyday life, our thinking is 99% self-centered"
       ],
-      "ageDays": 50,
+      "ageDays": 51,
       "weather": "light rain, 18°C",
-      "heardId": "556d9b07",
-      "stageNameJa": "高野山奥之院"
+      "kmFromStart": 9,
+      "kmSinceLastEntry": 0,
+      "heardId": "556d9b07"
     },
     {
       "date": "2026-10-17",
@@ -923,10 +973,11 @@
       "paragraphs": [
         "things that matter most must never be at the mercy of things that matter least"
       ],
-      "ageDays": 52,
+      "ageDays": 53,
       "weather": "clear, 12°C",
-      "heardId": "d32d4fb5",
-      "stageNameJa": "高野山奥之院"
+      "kmFromStart": 9,
+      "kmSinceLastEntry": 0,
+      "heardId": "d32d4fb5"
     },
     {
       "date": "2026-10-16",
@@ -942,10 +993,11 @@
       "paragraphs": [
         "always be receptive to life"
       ],
-      "ageDays": 53,
+      "ageDays": 54,
       "weather": "overcast, 14°C",
-      "heardId": "c4703785",
-      "stageNameJa": "高野山奥之院"
+      "kmFromStart": 9,
+      "kmSinceLastEntry": 0,
+      "heardId": "c4703785"
     },
     {
       "date": "2026-10-15",
@@ -961,10 +1013,11 @@
       "paragraphs": [
         "impersonalize the personal"
       ],
-      "ageDays": 54,
+      "ageDays": 55,
       "weather": "clear, 11°C",
-      "heardId": "ce84d223",
-      "stageNameJa": "高野山奥之院"
+      "kmFromStart": 9,
+      "kmSinceLastEntry": 0,
+      "heardId": "ce84d223"
     },
     {
       "date": "2026-10-14",
@@ -980,10 +1033,11 @@
       "paragraphs": [
         "good karma is toward moksha while bad karma is away from moksha"
       ],
-      "ageDays": 55,
+      "ageDays": 56,
       "weather": "overcast, 12°C",
-      "heardId": "eedaee4f",
-      "stageNameJa": "高野山奥之院"
+      "kmFromStart": 9,
+      "kmSinceLastEntry": 0,
+      "heardId": "eedaee4f"
     },
     {
       "date": "2026-10-13",
@@ -999,10 +1053,11 @@
       "paragraphs": [
         "the best way to find yourself is lose yourself in the service of others"
       ],
-      "ageDays": 56,
+      "ageDays": 57,
       "weather": "overcast, 17°C",
-      "heardId": "6f30cdc4",
-      "stageNameJa": "高野山奥之院"
+      "kmFromStart": 9,
+      "kmSinceLastEntry": 0,
+      "heardId": "6f30cdc4"
     },
     {
       "date": "2026-10-12",
@@ -1018,10 +1073,11 @@
       "paragraphs": [
         "soul reminder is God remembrance"
       ],
-      "ageDays": 57,
+      "ageDays": 58,
       "weather": "overcast, 15°C",
-      "heardId": "bb269541",
-      "stageNameJa": "高野山奥之院"
+      "kmFromStart": 9,
+      "kmSinceLastEntry": 0,
+      "heardId": "bb269541"
     },
     {
       "date": "2026-10-11",
@@ -1037,10 +1093,11 @@
       "paragraphs": [
         "that is how it seems to be"
       ],
-      "ageDays": 58,
+      "ageDays": 59,
       "weather": "clear, 14°C",
-      "heardId": "b81725bb",
-      "stageNameJa": "高野山奥之院"
+      "kmFromStart": 9,
+      "kmSinceLastEntry": 0,
+      "heardId": "b81725bb"
     },
     {
       "date": "2026-10-10",
@@ -1056,10 +1113,11 @@
       "paragraphs": [
         "cubes and circles run the universe"
       ],
-      "ageDays": 59,
+      "ageDays": 60,
       "weather": "clear, 14°C",
-      "heardId": "fb06dd81",
-      "stageNameJa": "高野山奥之院"
+      "kmFromStart": 9,
+      "kmSinceLastEntry": 0,
+      "heardId": "fb06dd81"
     },
     {
       "date": "2026-10-09",
@@ -1075,10 +1133,11 @@
       "paragraphs": [
         "learning happens when placed in the right situation for a particular lesson"
       ],
-      "ageDays": 60,
+      "ageDays": 61,
       "weather": "clear, 15°C",
-      "heardId": "3f5be530",
-      "stageNameJa": "高野山奥之院"
+      "kmFromStart": 9,
+      "kmSinceLastEntry": 0,
+      "heardId": "3f5be530"
     },
     {
       "date": "2026-10-08",
@@ -1094,10 +1153,11 @@
       "paragraphs": [
         "sometimes hard, sometimes easy - only difference is the minds perception"
       ],
-      "ageDays": 61,
+      "ageDays": 62,
       "weather": "clear, 15°C",
-      "heardId": "690b4957",
-      "stageNameJa": "高野山奥之院"
+      "kmFromStart": 9,
+      "kmSinceLastEntry": 0,
+      "heardId": "690b4957"
     },
     {
       "date": "2026-10-07",
@@ -1113,10 +1173,11 @@
       "paragraphs": [
         "past karma is surfaced in the present through life"
       ],
-      "ageDays": 62,
+      "ageDays": 63,
       "weather": "clear, 11°C",
-      "heardId": "c1925d11",
-      "stageNameJa": "高野山奥之院"
+      "kmFromStart": 9,
+      "kmSinceLastEntry": 0,
+      "heardId": "c1925d11"
     },
     {
       "date": "2026-10-06",
@@ -1132,10 +1193,11 @@
       "paragraphs": [
         "appeal to interest and not to reason"
       ],
-      "ageDays": 63,
+      "ageDays": 64,
       "weather": "clear, 13°C",
-      "heardId": "a2da3cac",
-      "stageNameJa": "高野山奥之院"
+      "kmFromStart": 9,
+      "kmSinceLastEntry": 0,
+      "heardId": "a2da3cac"
     },
     {
       "date": "2026-10-05",
@@ -1151,10 +1213,11 @@
       "paragraphs": [
         "we shall never understand each other until we reduce the language to seven words"
       ],
-      "ageDays": 64,
+      "ageDays": 65,
       "weather": "light rain, 15°C",
-      "heardId": "f0551114",
-      "stageNameJa": "高野山奥之院"
+      "kmFromStart": 9,
+      "kmSinceLastEntry": 0,
+      "heardId": "f0551114"
     },
     {
       "date": "2026-10-02",
@@ -1170,10 +1233,11 @@
       "paragraphs": [
         "three layers deep in all things"
       ],
-      "ageDays": 67,
+      "ageDays": 68,
       "weather": "overcast, 13°C",
-      "heardId": "0db50bb2",
-      "stageNameJa": "高野山奥之院"
+      "kmFromStart": 9,
+      "kmSinceLastEntry": 0,
+      "heardId": "0db50bb2"
     },
     {
       "date": "2026-10-01",
@@ -1189,10 +1253,11 @@
       "paragraphs": [
         "God and Guru create the right situation for a disciple's spiritual growth"
       ],
-      "ageDays": 68,
+      "ageDays": 69,
       "weather": "clear, 16°C",
-      "heardId": "5d975528",
-      "stageNameJa": "高野山奥之院"
+      "kmFromStart": 9,
+      "kmSinceLastEntry": 0,
+      "heardId": "5d975528"
     },
     {
       "date": "2026-09-30",
@@ -1208,10 +1273,11 @@
       "paragraphs": [
         "a doctor only knows so much compared to Divine healing"
       ],
-      "ageDays": 69,
+      "ageDays": 70,
       "weather": "overcast, 16°C",
-      "heardId": "260f8317",
-      "stageNameJa": "高野山奥之院"
+      "kmFromStart": 9,
+      "kmSinceLastEntry": 0,
+      "heardId": "260f8317"
     },
     {
       "date": "2026-09-29",
@@ -1227,10 +1293,11 @@
       "paragraphs": [
         "teachings about the way of virtue is deep"
       ],
-      "ageDays": 70,
+      "ageDays": 71,
       "weather": "rain, 14°C",
-      "heardId": "512303ba",
-      "stageNameJa": "高野山奥之院"
+      "kmFromStart": 9,
+      "kmSinceLastEntry": 0,
+      "heardId": "512303ba"
     },
     {
       "date": "2026-09-28",
@@ -1246,10 +1313,11 @@
       "paragraphs": [
         "be like a chime without the wind"
       ],
-      "ageDays": 71,
+      "ageDays": 72,
       "weather": "light rain, 18°C",
-      "heardId": "a92237d3",
-      "stageNameJa": "高野山奥之院"
+      "kmFromStart": 9,
+      "kmSinceLastEntry": 0,
+      "heardId": "a92237d3"
     },
     {
       "date": "2026-09-27",
@@ -1265,10 +1333,11 @@
       "paragraphs": [
         "repeated actions create remembrance becomes habits"
       ],
-      "ageDays": 72,
+      "ageDays": 73,
       "weather": "overcast, 18°C",
-      "heardId": "51c17145",
-      "stageNameJa": "高野山奥之院"
+      "kmFromStart": 9,
+      "kmSinceLastEntry": 0,
+      "heardId": "51c17145"
     },
     {
       "date": "2026-09-26",
@@ -1284,10 +1353,11 @@
       "paragraphs": [
         "sleeping and resting is different in realms"
       ],
-      "ageDays": 73,
+      "ageDays": 74,
       "weather": "light rain, 18°C",
-      "heardId": "e375e26c",
-      "stageNameJa": "高野山奥之院"
+      "kmFromStart": 9,
+      "kmSinceLastEntry": 0,
+      "heardId": "e375e26c"
     },
     {
       "date": "2026-09-25",
@@ -1303,10 +1373,11 @@
       "paragraphs": [
         "sensations are just outputs from sensors - none of them are real"
       ],
-      "ageDays": 74,
+      "ageDays": 75,
       "weather": "overcast, 18°C",
-      "heardId": "6ef84d30",
-      "stageNameJa": "高野山奥之院"
+      "kmFromStart": 9,
+      "kmSinceLastEntry": 0,
+      "heardId": "6ef84d30"
     },
     {
       "date": "2026-09-24",
@@ -1322,10 +1393,11 @@
       "paragraphs": [
         "secret to freedom and happiness is to cease to cherish your opinions"
       ],
-      "ageDays": 75,
+      "ageDays": 76,
       "weather": "clear, 16°C",
-      "heardId": "84133563",
-      "stageNameJa": "高野山奥之院"
+      "kmFromStart": 9,
+      "kmSinceLastEntry": 0,
+      "heardId": "84133563"
     },
     {
       "date": "2026-09-23",
@@ -1341,10 +1413,11 @@
       "paragraphs": [
         "Divine Mother may Thy love being peace and harmony to all"
       ],
-      "ageDays": 76,
+      "ageDays": 77,
       "weather": "light rain, 18°C",
-      "heardId": "e2b1c7c0",
-      "stageNameJa": "高野山奥之院"
+      "kmFromStart": 9,
+      "kmSinceLastEntry": 0,
+      "heardId": "e2b1c7c0"
     },
     {
       "date": "2026-09-22",
@@ -1360,10 +1433,11 @@
       "paragraphs": [
         "one's dharma is moksha"
       ],
-      "ageDays": 77,
+      "ageDays": 78,
       "weather": "overcast, 16°C",
-      "heardId": "b04e2719",
-      "stageNameJa": "高野山奥之院"
+      "kmFromStart": 9,
+      "kmSinceLastEntry": 0,
+      "heardId": "b04e2719"
     },
     {
       "date": "2026-09-21",
@@ -1379,10 +1453,11 @@
       "paragraphs": [
         "man is an interior castle with seven dwelling places in whom God lives"
       ],
-      "ageDays": 78,
+      "ageDays": 79,
       "weather": "overcast, 17°C",
-      "heardId": "944c852e",
-      "stageNameJa": "高野山奥之院"
+      "kmFromStart": 9,
+      "kmSinceLastEntry": 0,
+      "heardId": "944c852e"
     },
     {
       "date": "2026-09-20",
@@ -1398,10 +1473,11 @@
       "paragraphs": [
         "those who play the game do not see as clearly as those who watch"
       ],
-      "ageDays": 79,
+      "ageDays": 80,
       "weather": "overcast, 18°C",
-      "heardId": "6425ab60",
-      "stageNameJa": "高野山奥之院"
+      "kmFromStart": 9,
+      "kmSinceLastEntry": 0,
+      "heardId": "6425ab60"
     },
     {
       "date": "2026-09-19",
@@ -1417,10 +1493,11 @@
       "paragraphs": [
         "the feeling of being understood emanates tears from the heart"
       ],
-      "ageDays": 80,
+      "ageDays": 81,
       "weather": "light rain, 19°C",
-      "heardId": "c344fbf4",
-      "stageNameJa": "高野山奥之院"
+      "kmFromStart": 9,
+      "kmSinceLastEntry": 0,
+      "heardId": "c344fbf4"
     },
     {
       "date": "2026-09-18",
@@ -1436,10 +1513,11 @@
       "paragraphs": [
         "surrendering of positionalities is surrendering of ego in an illusory world"
       ],
-      "ageDays": 81,
+      "ageDays": 82,
       "weather": "overcast, 19°C",
-      "heardId": "361b6226",
-      "stageNameJa": "高野山奥之院"
+      "kmFromStart": 9,
+      "kmSinceLastEntry": 0,
+      "heardId": "361b6226"
     },
     {
       "date": "2026-09-17",
@@ -1455,10 +1533,11 @@
       "paragraphs": [
         "once a man is set on his purpose, no one can take it away from him"
       ],
-      "ageDays": 82,
+      "ageDays": 83,
       "weather": "overcast, 18°C",
-      "heardId": "dfb4ded4",
-      "stageNameJa": "高野山奥之院"
+      "kmFromStart": 9,
+      "kmSinceLastEntry": 0,
+      "heardId": "dfb4ded4"
     },
     {
       "date": "2026-09-16",
@@ -1474,10 +1553,11 @@
       "paragraphs": [
         "mind for others, no mind for yourself"
       ],
-      "ageDays": 83,
+      "ageDays": 84,
       "weather": "overcast, 17°C",
-      "heardId": "ea44e98e",
-      "stageNameJa": "高野山奥之院"
+      "kmFromStart": 9,
+      "kmSinceLastEntry": 0,
+      "heardId": "ea44e98e"
     },
     {
       "date": "2026-09-15",
@@ -1493,10 +1573,11 @@
       "paragraphs": [
         "making the right cut somewhere between the support and collapse"
       ],
-      "ageDays": 84,
+      "ageDays": 85,
       "weather": "overcast, 18°C",
-      "heardId": "d6fbac91",
-      "stageNameJa": "高野山奥之院"
+      "kmFromStart": 9,
+      "kmSinceLastEntry": 0,
+      "heardId": "d6fbac91"
     },
     {
       "date": "2026-09-14",
@@ -1512,10 +1593,11 @@
       "paragraphs": [
         "the objective of education is to teach self-reliance"
       ],
-      "ageDays": 85,
+      "ageDays": 86,
       "weather": "overcast, 20°C",
-      "heardId": "02b77c6c",
-      "stageNameJa": "高野山奥之院"
+      "kmFromStart": 9,
+      "kmSinceLastEntry": 0,
+      "heardId": "02b77c6c"
     },
     {
       "date": "2026-09-13",
@@ -1531,10 +1613,11 @@
       "paragraphs": [
         "aggregation of marginal gains"
       ],
-      "ageDays": 86,
+      "ageDays": 87,
       "weather": "clear, 21°C",
-      "heardId": "7e45624b",
-      "stageNameJa": "高野山奥之院"
+      "kmFromStart": 9,
+      "kmSinceLastEntry": 0,
+      "heardId": "7e45624b"
     },
     {
       "date": "2026-09-12",
@@ -1550,10 +1633,11 @@
       "paragraphs": [
         "an eye for an eye leaves the whole world blind"
       ],
-      "ageDays": 87,
+      "ageDays": 88,
       "weather": "overcast, 20°C",
-      "heardId": "e979179e",
-      "stageNameJa": "高野山奥之院"
+      "kmFromStart": 9,
+      "kmSinceLastEntry": 0,
+      "heardId": "e979179e"
     },
     {
       "date": "2026-09-11",
@@ -1569,10 +1653,11 @@
       "paragraphs": [
         "only an idiot and a sage break man-made laws; they are nearest to the heart of God"
       ],
-      "ageDays": 88,
+      "ageDays": 89,
       "weather": "overcast, 19°C",
-      "heardId": "34c6b4d8",
-      "stageNameJa": "高野山奥之院"
+      "kmFromStart": 9,
+      "kmSinceLastEntry": 0,
+      "heardId": "34c6b4d8"
     },
     {
       "date": "2026-09-10",
@@ -1588,10 +1673,11 @@
       "paragraphs": [
         "if the news is fake, imagine history"
       ],
-      "ageDays": 89,
+      "ageDays": 90,
       "weather": "light rain, 18°C",
-      "heardId": "7436d3b3",
-      "stageNameJa": "高野山奥之院"
+      "kmFromStart": 9,
+      "kmSinceLastEntry": 0,
+      "heardId": "7436d3b3"
     },
     {
       "date": "2026-09-09",
@@ -1607,10 +1693,11 @@
       "paragraphs": [
         "reflection for even the most boring moments"
       ],
-      "ageDays": 90,
+      "ageDays": 91,
       "weather": "overcast, 17°C",
-      "heardId": "85017bf8",
-      "stageNameJa": "高野山奥之院"
+      "kmFromStart": 9,
+      "kmSinceLastEntry": 0,
+      "heardId": "85017bf8"
     },
     {
       "date": "2026-09-08",
@@ -1626,10 +1713,11 @@
       "paragraphs": [
         "better late than never and action better than reaction"
       ],
-      "ageDays": 91,
+      "ageDays": 92,
       "weather": "overcast, 23°C",
-      "heardId": "dbe21952",
-      "stageNameJa": "高野山奥之院"
+      "kmFromStart": 9,
+      "kmSinceLastEntry": 0,
+      "heardId": "dbe21952"
     },
     {
       "date": "2026-09-07",
@@ -1645,10 +1733,11 @@
       "paragraphs": [
         "wool, titanium, carbon fiber"
       ],
-      "ageDays": 92,
+      "ageDays": 93,
       "weather": "light rain, 20°C",
-      "heardId": "4604a57b",
-      "stageNameJa": "高野山奥之院"
+      "kmFromStart": 9,
+      "kmSinceLastEntry": 0,
+      "heardId": "4604a57b"
     },
     {
       "date": "2026-09-06",
@@ -1664,10 +1753,11 @@
       "paragraphs": [
         "send with third-eye, receive with heart"
       ],
-      "ageDays": 93,
+      "ageDays": 94,
       "weather": "light rain, 19°C",
-      "heardId": "6441e458",
-      "stageNameJa": "高野山奥之院"
+      "kmFromStart": 9,
+      "kmSinceLastEntry": 0,
+      "heardId": "6441e458"
     },
     {
       "date": "2026-09-05",
@@ -1683,10 +1773,11 @@
       "paragraphs": [
         "a sick man in bed only has one wish"
       ],
-      "ageDays": 94,
+      "ageDays": 95,
       "weather": "overcast, 20°C",
-      "heardId": "c527a22b",
-      "stageNameJa": "高野山奥之院"
+      "kmFromStart": 9,
+      "kmSinceLastEntry": 0,
+      "heardId": "c527a22b"
     },
     {
       "date": "2026-09-04",
@@ -1702,10 +1793,11 @@
       "paragraphs": [
         "language has limited way of communication while opening up channels for misunderstandings"
       ],
-      "ageDays": 95,
+      "ageDays": 96,
       "weather": "light rain, 16°C",
-      "heardId": "0abc7a91",
-      "stageNameJa": "高野山奥之院"
+      "kmFromStart": 9,
+      "kmSinceLastEntry": 0,
+      "heardId": "0abc7a91"
     },
     {
       "date": "2026-09-03",
@@ -1721,10 +1813,11 @@
       "paragraphs": [
         "saving souls is the name of the game"
       ],
-      "ageDays": 96,
+      "ageDays": 97,
       "weather": "overcast, 19°C",
-      "heardId": "976d7cbf",
-      "stageNameJa": "高野山奥之院"
+      "kmFromStart": 9,
+      "kmSinceLastEntry": 0,
+      "heardId": "976d7cbf"
     },
     {
       "date": "2026-09-02",
@@ -1740,10 +1833,11 @@
       "paragraphs": [
         "there is nothing greater than the power of the mind"
       ],
-      "ageDays": 97,
+      "ageDays": 98,
       "weather": "overcast, 22°C",
-      "heardId": "60804b60",
-      "stageNameJa": "高野山奥之院"
+      "kmFromStart": 9,
+      "kmSinceLastEntry": 0,
+      "heardId": "60804b60"
     },
     {
       "date": "2026-09-01",
@@ -1759,10 +1853,11 @@
       "paragraphs": [
         "do what works, not only at the moment, but long-lastingly"
       ],
-      "ageDays": 98,
+      "ageDays": 99,
       "weather": "clear, 21°C",
-      "heardId": "d065668b",
-      "stageNameJa": "高野山奥之院"
+      "kmFromStart": 9,
+      "kmSinceLastEntry": 0,
+      "heardId": "d065668b"
     },
     {
       "date": "2026-08-31",
@@ -1778,10 +1873,11 @@
       "paragraphs": [
         "agitated chitta becomes restless wasted energy"
       ],
-      "ageDays": 99,
+      "ageDays": 100,
       "weather": "clear, 21°C",
-      "heardId": "4821eb14",
-      "stageNameJa": "高野山奥之院"
+      "kmFromStart": 9,
+      "kmSinceLastEntry": 0,
+      "heardId": "4821eb14"
     },
     {
       "date": "2026-08-30",
@@ -1797,10 +1893,11 @@
       "paragraphs": [
         "all is process; all is change"
       ],
-      "ageDays": 100,
+      "ageDays": 101,
       "weather": "overcast, 22°C",
-      "heardId": "be704db4",
-      "stageNameJa": "高野山奥之院"
+      "kmFromStart": 9,
+      "kmSinceLastEntry": 0,
+      "heardId": "be704db4"
     },
     {
       "date": "2026-08-28",
@@ -1816,10 +1913,11 @@
       "paragraphs": [
         "there can be no peace of mind without strength of mind"
       ],
-      "ageDays": 102,
+      "ageDays": 103,
       "weather": "overcast, 21°C",
-      "heardId": "3626ce67",
-      "stageNameJa": "高野山奥之院"
+      "kmFromStart": 9,
+      "kmSinceLastEntry": 0,
+      "heardId": "3626ce67"
     },
     {
       "date": "2026-08-27",
@@ -1835,10 +1933,11 @@
       "paragraphs": [
         "be comfortable within your purse; extravagance will buy you discomfort"
       ],
-      "ageDays": 103,
+      "ageDays": 104,
       "weather": "overcast, 23°C",
-      "heardId": "0f2c1876",
-      "stageNameJa": "高野山奥之院"
+      "kmFromStart": 9,
+      "kmSinceLastEntry": 0,
+      "heardId": "0f2c1876"
     },
     {
       "date": "2026-08-26",
@@ -1854,10 +1953,11 @@
       "paragraphs": [
         "familiarity plus impersonality breeds love"
       ],
-      "ageDays": 104,
+      "ageDays": 105,
       "weather": "clear, 23°C",
-      "heardId": "ef3d3276",
-      "stageNameJa": "高野山奥之院"
+      "kmFromStart": 9,
+      "kmSinceLastEntry": 0,
+      "heardId": "ef3d3276"
     },
     {
       "date": "2026-08-25",
@@ -1873,10 +1973,11 @@
       "paragraphs": [
         "remembrance is a form of meeting; forgetfulness is a form of freedom"
       ],
-      "ageDays": 105,
+      "ageDays": 106,
       "weather": "clear, 22°C",
-      "heardId": "e32aea54",
-      "stageNameJa": "高野山奥之院"
+      "kmFromStart": 9,
+      "kmSinceLastEntry": 0,
+      "heardId": "e32aea54"
     },
     {
       "date": "2026-08-24",
@@ -1892,10 +1993,11 @@
       "paragraphs": [
         "remove toxic people from your life and do it fast"
       ],
-      "ageDays": 106,
+      "ageDays": 107,
       "weather": "overcast, 22°C",
-      "heardId": "58c1290d",
-      "stageNameJa": "高野山奥之院"
+      "kmFromStart": 9,
+      "kmSinceLastEntry": 0,
+      "heardId": "58c1290d"
     },
     {
       "date": "2026-08-23",
@@ -1911,10 +2013,11 @@
       "paragraphs": [
         "as the heart feels, the mind thinks"
       ],
-      "ageDays": 107,
+      "ageDays": 108,
       "weather": "overcast, 22°C",
-      "heardId": "9442823b",
-      "stageNameJa": "高野山奥之院"
+      "kmFromStart": 9,
+      "kmSinceLastEntry": 0,
+      "heardId": "9442823b"
     },
     {
       "date": "2026-08-22",
@@ -1930,10 +2033,11 @@
       "paragraphs": [
         "deportment, countenance, and speech are essential to cultivate for one's character"
       ],
-      "ageDays": 108,
+      "ageDays": 109,
       "weather": "clear, 22°C",
-      "heardId": "d3ab6aa6",
-      "stageNameJa": "高野山奥之院"
+      "kmFromStart": 9,
+      "kmSinceLastEntry": 0,
+      "heardId": "d3ab6aa6"
     },
     {
       "date": "2026-08-21",
@@ -1949,10 +2053,11 @@
       "paragraphs": [
         "birds born in cages think flying is a disease"
       ],
-      "ageDays": 109,
+      "ageDays": 110,
       "weather": "clear, 21°C",
-      "heardId": "df568ee4",
-      "stageNameJa": "高野山奥之院"
+      "kmFromStart": 9,
+      "kmSinceLastEntry": 0,
+      "heardId": "df568ee4"
     },
     {
       "date": "2026-08-20",
@@ -1968,10 +2073,11 @@
       "paragraphs": [
         "center everywhere; circumference nowhere"
       ],
-      "ageDays": 110,
+      "ageDays": 111,
       "weather": "overcast, 21°C",
-      "heardId": "aafcb834",
-      "stageNameJa": "高野山奥之院"
+      "kmFromStart": 9,
+      "kmSinceLastEntry": 0,
+      "heardId": "aafcb834"
     },
     {
       "date": "2026-08-19",
@@ -1987,10 +2093,11 @@
       "paragraphs": [
         "a peace beyond all understanding can be reached when still and calm"
       ],
-      "ageDays": 111,
+      "ageDays": 112,
       "weather": "clear, 21°C",
-      "heardId": "36406489",
-      "stageNameJa": "高野山奥之院"
+      "kmFromStart": 9,
+      "kmSinceLastEntry": 0,
+      "heardId": "36406489"
     },
     {
       "date": "2026-08-18",
@@ -2006,10 +2113,11 @@
       "paragraphs": [
         "go positive; go first; and be constant in doing it"
       ],
-      "ageDays": 112,
+      "ageDays": 113,
       "weather": "overcast, 21°C",
-      "heardId": "270d5834",
-      "stageNameJa": "高野山奥之院"
+      "kmFromStart": 9,
+      "kmSinceLastEntry": 0,
+      "heardId": "270d5834"
     },
     {
       "date": "2026-08-17",
@@ -2025,9 +2133,10 @@
       "paragraphs": [
         "it is not necessary to hope in order to persevere"
       ],
-      "ageDays": 113,
-      "heardId": "d282555a",
-      "stageNameJa": "高野山奥之院"
+      "ageDays": 114,
+      "kmFromStart": 9,
+      "kmSinceLastEntry": 0,
+      "heardId": "d282555a"
     },
     {
       "date": "2026-08-15",
@@ -2043,10 +2152,11 @@
       "paragraphs": [
         "joy is the solution, not the reward"
       ],
-      "ageDays": 115,
+      "ageDays": 116,
       "weather": "overcast, 21°C",
-      "heardId": "18c8a6f5",
-      "stageNameJa": "高野山奥之院"
+      "kmFromStart": 9,
+      "kmSinceLastEntry": 0,
+      "heardId": "18c8a6f5"
     },
     {
       "date": "2026-08-14",
@@ -2062,10 +2172,11 @@
       "paragraphs": [
         "if you know your why you will find any how"
       ],
-      "ageDays": 116,
+      "ageDays": 117,
       "weather": "light rain, 19°C",
-      "heardId": "549bd0b7",
-      "stageNameJa": "高野山奥之院"
+      "kmFromStart": 9,
+      "kmSinceLastEntry": 0,
+      "heardId": "549bd0b7"
     },
     {
       "date": "2026-08-13",
@@ -2081,10 +2192,11 @@
       "paragraphs": [
         "rich in kind; rich in mind"
       ],
-      "ageDays": 117,
+      "ageDays": 118,
       "weather": "overcast, 20°C",
-      "heardId": "3fd2135a",
-      "stageNameJa": "高野山奥之院"
+      "kmFromStart": 9,
+      "kmSinceLastEntry": 0,
+      "heardId": "3fd2135a"
     },
     {
       "date": "2026-08-12",
@@ -2100,10 +2212,11 @@
       "paragraphs": [
         "constant consistency begets trust and trust can be broken by inconsistency"
       ],
-      "ageDays": 118,
+      "ageDays": 119,
       "weather": "overcast, 18°C",
-      "heardId": "db2a0686",
-      "stageNameJa": "高野山奥之院"
+      "kmFromStart": 9,
+      "kmSinceLastEntry": 0,
+      "heardId": "db2a0686"
     },
     {
       "date": "2026-08-11",
@@ -2119,10 +2232,11 @@
       "paragraphs": [
         "evolve in consciousness"
       ],
-      "ageDays": 119,
+      "ageDays": 120,
       "weather": "overcast, 18°C",
-      "heardId": "fcb23eb9",
-      "stageNameJa": "高野山奥之院"
+      "kmFromStart": 9,
+      "kmSinceLastEntry": 0,
+      "heardId": "fcb23eb9"
     },
     {
       "date": "2026-08-10",
@@ -2138,10 +2252,11 @@
       "paragraphs": [
         "sorrow looks back, worry looks around, faith looks up"
       ],
-      "ageDays": 120,
+      "ageDays": 121,
       "weather": "clear, 19°C",
-      "heardId": "777bb97e",
-      "stageNameJa": "高野山奥之院"
+      "kmFromStart": 9,
+      "kmSinceLastEntry": 0,
+      "heardId": "777bb97e"
     },
     {
       "date": "2026-08-09",
@@ -2157,10 +2272,11 @@
       "paragraphs": [
         "personal finance is more personal than it is finance"
       ],
-      "ageDays": 121,
+      "ageDays": 122,
       "weather": "overcast, 21°C",
-      "heardId": "60ff8836",
-      "stageNameJa": "高野山奥之院"
+      "kmFromStart": 9,
+      "kmSinceLastEntry": 0,
+      "heardId": "60ff8836"
     },
     {
       "date": "2026-08-06",
@@ -2176,10 +2292,11 @@
       "paragraphs": [
         "live simply so that others may simply live"
       ],
-      "ageDays": 124,
+      "ageDays": 125,
       "weather": "overcast, 23°C",
-      "heardId": "d3339782",
-      "stageNameJa": "高野山奥之院"
+      "kmFromStart": 9,
+      "kmSinceLastEntry": 0,
+      "heardId": "d3339782"
     },
     {
       "date": "2026-08-05",
@@ -2195,10 +2312,11 @@
       "paragraphs": [
         "shakti has will of its own"
       ],
-      "ageDays": 125,
+      "ageDays": 126,
       "weather": "overcast, 23°C",
-      "heardId": "57b966e3",
-      "stageNameJa": "高野山奥之院"
+      "kmFromStart": 9,
+      "kmSinceLastEntry": 0,
+      "heardId": "57b966e3"
     },
     {
       "date": "2026-08-04",
@@ -2214,10 +2332,11 @@
       "paragraphs": [
         "learn to be comfortable within your purse"
       ],
-      "ageDays": 126,
+      "ageDays": 127,
       "weather": "clear, 21°C",
-      "heardId": "1b8c1367",
-      "stageNameJa": "高野山奥之院"
+      "kmFromStart": 9,
+      "kmSinceLastEntry": 0,
+      "heardId": "1b8c1367"
     },
     {
       "date": "2026-08-02",
@@ -2233,10 +2352,11 @@
       "paragraphs": [
         "the unexamined life is not worth living"
       ],
-      "ageDays": 128,
+      "ageDays": 129,
       "weather": "clear, 24°C",
-      "heardId": "fbe55313",
-      "stageNameJa": "高野山奥之院"
+      "kmFromStart": 9,
+      "kmSinceLastEntry": 0,
+      "heardId": "fbe55313"
     },
     {
       "date": "2026-08-01",
@@ -2252,10 +2372,11 @@
       "paragraphs": [
         "the mind is intrinsically incapable of discerning essence from appearance"
       ],
-      "ageDays": 129,
+      "ageDays": 130,
       "weather": "overcast, 24°C",
-      "heardId": "ba854063",
-      "stageNameJa": "高野山奥之院"
+      "kmFromStart": 9,
+      "kmSinceLastEntry": 0,
+      "heardId": "ba854063"
     },
     {
       "date": "2026-07-31",
@@ -2271,10 +2392,11 @@
       "paragraphs": [
         "when ecstasy comes, everything goes"
       ],
-      "ageDays": 130,
+      "ageDays": 131,
       "weather": "clear, 22°C",
-      "heardId": "76d9718b",
-      "stageNameJa": "高野山奥之院"
+      "kmFromStart": 9,
+      "kmSinceLastEntry": 0,
+      "heardId": "76d9718b"
     },
     {
       "date": "2026-07-30",
@@ -2290,10 +2412,11 @@
       "paragraphs": [
         "be totally empty to welcome the divine as a guest"
       ],
-      "ageDays": 131,
+      "ageDays": 132,
       "weather": "clear, 23°C",
-      "heardId": "873542ab",
-      "stageNameJa": "高野山奥之院"
+      "kmFromStart": 9,
+      "kmSinceLastEntry": 0,
+      "heardId": "873542ab"
     },
     {
       "date": "2026-07-29",
@@ -2309,11 +2432,12 @@
       "paragraphs": [
         "Cedars stand in rows. A lamp burns in daylight. No one comes to relight it."
       ],
-      "ageDays": 132,
+      "ageDays": 133,
       "weather": "overcast, 22°C",
+      "kmFromStart": 9,
+      "kmSinceLastEntry": 5,
       "heard": "ego thinks, consciousness knows, Self is",
-      "heardId": "c95133b2",
-      "stageNameJa": "高野山奥之院"
+      "heardId": "c95133b2"
     },
     {
       "date": "2026-07-28",
@@ -2329,11 +2453,12 @@
       "paragraphs": [
         "Rain finds the river. The river is already wet. Cedars lean toward the mountain."
       ],
-      "ageDays": 133,
+      "ageDays": 134,
       "weather": "light rain, 28°C",
+      "kmFromStart": 4,
+      "kmSinceLastEntry": 2.6,
       "heard": "potentiality into actuality",
-      "heardId": "fbe8c961",
-      "stageNameJa": "橋本"
+      "heardId": "fbe8c961"
     },
     {
       "date": "2026-07-27",
@@ -2349,10 +2474,11 @@
       "paragraphs": [
         "gratefulness is being willing to surrender to life's flow"
       ],
-      "ageDays": 134,
+      "ageDays": 135,
       "weather": "overcast, 28°C",
-      "heardId": "aa9c238d",
-      "stageNameJa": "和歌山"
+      "kmFromStart": 1.4,
+      "kmSinceLastEntry": 1.4,
+      "heardId": "aa9c238d"
     },
     {
       "date": "2026-07-26",
@@ -2368,10 +2494,11 @@
       "paragraphs": [
         "today's debts are tomorrow's profits"
       ],
-      "ageDays": 135,
+      "ageDays": 136,
       "weather": "overcast, 30°C",
-      "heardId": "01b4d1a0",
-      "stageNameJa": "徳島港"
+      "kmFromStart": 0,
+      "kmSinceLastEntry": 0,
+      "heardId": "01b4d1a0"
     },
     {
       "date": "2026-07-25",
@@ -2387,12 +2514,11 @@
       "paragraphs": [
         "you are loved and cherished, dearly, forever"
       ],
-      "ageDays": 136,
+      "ageDays": 137,
       "weather": "overcast, 26°C",
       "kmFromStart": 1080.5,
       "kmSinceLastEntry": 12.299999999999955,
-      "heardId": "6a76ca5b",
-      "stageNameJa": "大窪寺"
+      "heardId": "6a76ca5b"
     },
     {
       "date": "2026-07-24",
@@ -2408,13 +2534,12 @@
       "paragraphs": [
         "The gate stands open. A camphor leaf falls. The cloud does not move."
       ],
-      "ageDays": 137,
+      "ageDays": 138,
       "weather": "overcast, 29°C",
       "kmFromStart": 1068.2,
       "kmSinceLastEntry": 7,
       "heard": "today's profits are tomorrow's debts",
-      "heardId": "c9de7c1c",
-      "stageNameJa": "長尾寺"
+      "heardId": "c9de7c1c"
     },
     {
       "date": "2026-07-23",
@@ -2430,12 +2555,11 @@
       "paragraphs": [
         "patience is surrender is harmony"
       ],
-      "ageDays": 138,
+      "ageDays": 139,
       "weather": "clear, 30°C",
       "kmFromStart": 1061.2,
       "kmSinceLastEntry": 6.5,
-      "heardId": "e100e1df",
-      "stageNameJa": "志度寺"
+      "heardId": "e100e1df"
     },
     {
       "date": "2026-07-22",
@@ -2451,13 +2575,12 @@
       "paragraphs": [
         "A chestnut opens on the stone. The sword peaks keep still. No hand near it."
       ],
-      "ageDays": 139,
+      "ageDays": 140,
       "weather": "clear, 28°C",
       "kmFromStart": 1054.7,
       "kmSinceLastEntry": 5.400000000000091,
       "heard": "don't do anything that someone else could do",
-      "heardId": "13159127",
-      "stageNameJa": "八栗寺"
+      "heardId": "13159127"
     },
     {
       "date": "2026-07-21",
@@ -2473,12 +2596,11 @@
       "paragraphs": [
         "relax and release to shift polarity"
       ],
-      "ageDays": 140,
+      "ageDays": 141,
       "weather": "overcast, 27°C",
       "kmFromStart": 1049.3,
       "kmSinceLastEntry": 14.099999999999909,
-      "heardId": "e14cfa7c",
-      "stageNameJa": "屋島寺"
+      "heardId": "e14cfa7c"
     },
     {
       "date": "2026-07-20",
@@ -2494,12 +2616,11 @@
       "paragraphs": [
         "maintenance of the body is important"
       ],
-      "ageDays": 141,
+      "ageDays": 142,
       "weather": "clear, 29°C",
       "kmFromStart": 1035.2,
       "kmSinceLastEntry": 11.5,
-      "heardId": "bd914ab0",
-      "stageNameJa": "一宮寺"
+      "heardId": "bd914ab0"
     },
     {
       "date": "2026-07-19",
@@ -2515,13 +2636,12 @@
       "paragraphs": [
         "Mist in the cedars. The bronze beast at the gate keeps its mouth open. Nothing goes in."
       ],
-      "ageDays": 142,
+      "ageDays": 143,
       "weather": "overcast, 25°C",
       "kmFromStart": 1023.7,
       "kmSinceLastEntry": 5,
       "heard": "ideas come spontaneously not logically",
-      "heardId": "2c0b55c0",
-      "stageNameJa": "根香寺"
+      "heardId": "2c0b55c0"
     },
     {
       "date": "2026-07-18",
@@ -2537,12 +2657,11 @@
       "paragraphs": [
         "still mind, stills minds"
       ],
-      "ageDays": 143,
+      "ageDays": 144,
       "weather": "overcast, 27°C",
       "kmFromStart": 1018.7,
       "kmSinceLastEntry": 6.5,
-      "heardId": "4195ec2d",
-      "stageNameJa": "白峯寺"
+      "heardId": "4195ec2d"
     },
     {
       "date": "2026-07-17",
@@ -2558,12 +2677,11 @@
       "paragraphs": [
         "calmly active and actively calm"
       ],
-      "ageDays": 144,
+      "ageDays": 145,
       "weather": "overcast, 27°C",
       "kmFromStart": 1012.2,
       "kmSinceLastEntry": 6.900000000000091,
-      "heardId": "fb8b9941",
-      "stageNameJa": "讃岐国分寺"
+      "heardId": "fb8b9941"
     },
     {
       "date": "2026-07-16",
@@ -2579,12 +2697,11 @@
       "paragraphs": [
         "energy begets more energy"
       ],
-      "ageDays": 145,
+      "ageDays": 146,
       "weather": "overcast, 28°C",
       "kmFromStart": 1005.3,
       "kmSinceLastEntry": 5.899999999999977,
-      "heardId": "412b5d0d",
-      "stageNameJa": "天皇寺"
+      "heardId": "412b5d0d"
     },
     {
       "date": "2026-07-15",
@@ -2600,13 +2717,12 @@
       "paragraphs": [
         "Overcast. A snail on the gatepost, going around, not up."
       ],
-      "ageDays": 146,
+      "ageDays": 147,
       "weather": "overcast, 28°C",
       "kmFromStart": 999.4,
       "kmSinceLastEntry": 7.199999999999932,
       "heard": "everything sacred moves in a circle",
-      "heardId": "4a9999d2",
-      "stageNameJa": "郷照寺"
+      "heardId": "4a9999d2"
     },
     {
       "date": "2026-07-14",
@@ -2622,12 +2738,11 @@
       "paragraphs": [
         "all a guru can do is to set the right environment to create the right situations"
       ],
-      "ageDays": 147,
+      "ageDays": 148,
       "weather": "overcast, 27°C",
       "kmFromStart": 992.2,
       "kmSinceLastEntry": 3.900000000000091,
-      "heardId": "f9dd8bfc",
-      "stageNameJa": "道隆寺"
+      "heardId": "f9dd8bfc"
     },
     {
       "date": "2026-07-13",
@@ -2643,12 +2758,11 @@
       "paragraphs": [
         "when you see a good move, look for a better one"
       ],
-      "ageDays": 148,
+      "ageDays": 149,
       "weather": "overcast, 29°C",
       "kmFromStart": 988.3,
       "kmSinceLastEntry": 3.8999999999999773,
-      "heardId": "bf241869",
-      "stageNameJa": "金倉寺"
+      "heardId": "bf241869"
     },
     {
       "date": "2026-07-12",
@@ -2664,13 +2778,12 @@
       "paragraphs": [
         "Under the temple, no light. A wall to follow. The duck goes down."
       ],
-      "ageDays": 149,
+      "ageDays": 150,
       "weather": "overcast, 26°C",
       "kmFromStart": 984.4,
       "kmSinceLastEntry": 3.7999999999999545,
       "heard": "desire plus energy toward fulfillment is will power",
-      "heardId": "122084c3",
-      "stageNameJa": "善通寺"
+      "heardId": "122084c3"
     },
     {
       "date": "2026-07-11",
@@ -2686,13 +2799,12 @@
       "paragraphs": [
         "A hill in the shape of a helmet. Moss takes it back."
       ],
-      "ageDays": 150,
+      "ageDays": 151,
       "weather": "overcast, 27°C",
       "kmFromStart": 980.6,
       "kmSinceLastEntry": 3.800000000000068,
       "heard": "the greatest superpower is the ability to change yourself",
-      "heardId": "ffd381ae",
-      "stageNameJa": "甲山寺"
+      "heardId": "ffd381ae"
     },
     {
       "date": "2026-07-10",
@@ -2708,13 +2820,12 @@
       "paragraphs": [
         "The cliff leans out to look at the plain. The duck does the same."
       ],
-      "ageDays": 151,
+      "ageDays": 152,
       "weather": "overcast, 26°C",
       "kmFromStart": 976.8,
       "kmSinceLastEntry": 0.5,
       "heard": "how you do anything is how you do everything",
-      "heardId": "5facd45f",
-      "stageNameJa": "出釈迦寺"
+      "heardId": "5facd45f"
     },
     {
       "date": "2026-07-09",
@@ -2730,13 +2841,12 @@
       "paragraphs": [
         "An old camphor leans over the wall. Its shade arrives before the gate does."
       ],
-      "ageDays": 152,
+      "ageDays": 153,
       "weather": "overcast, 25°C",
       "kmFromStart": 976.3,
       "kmSinceLastEntry": 4.099999999999909,
       "heard": "inspiration channels unlimited energy",
-      "heardId": "807bc351",
-      "stageNameJa": "曼荼羅寺"
+      "heardId": "807bc351"
     },
     {
       "date": "2026-07-08",
@@ -2752,13 +2862,12 @@
       "paragraphs": [
         "Stairs climb the cliff. At the top, more stairs."
       ],
-      "ageDays": 153,
+      "ageDays": 154,
       "weather": "overcast, 23°C",
       "kmFromStart": 972.2,
       "kmSinceLastEntry": 11.300000000000068,
       "heard": "it seemed like a good idea at the time",
-      "heardId": "f2d0ac0b",
-      "stageNameJa": "弥谷寺"
+      "heardId": "f2d0ac0b"
     },
     {
       "date": "2026-07-07",
@@ -2774,12 +2883,11 @@
       "paragraphs": [
         "change your underlying magnetism and you can change your life"
       ],
-      "ageDays": 154,
+      "ageDays": 155,
       "weather": "overcast, 26°C",
       "kmFromStart": 960.9,
       "kmSinceLastEntry": 4.5,
-      "heardId": "9e717a17",
-      "stageNameJa": "本山寺"
+      "heardId": "9e717a17"
     },
     {
       "date": "2026-07-06",
@@ -2795,12 +2903,11 @@
       "paragraphs": [
         "stay true to an idea to let it guide you on where it wants to go"
       ],
-      "ageDays": 155,
+      "ageDays": 156,
       "weather": "overcast, 25°C",
       "kmFromStart": 956.4,
       "kmSinceLastEntry": 0,
-      "heardId": "087cf4ec",
-      "stageNameJa": "観音寺"
+      "heardId": "087cf4ec"
     },
     {
       "date": "2026-07-05",
@@ -2816,13 +2923,12 @@
       "paragraphs": [
         "An empty bowl on the altar. Nothing in it. That is what it holds."
       ],
-      "ageDays": 156,
+      "ageDays": 157,
       "weather": "overcast, 25°C",
       "kmFromStart": 956.4,
       "kmSinceLastEntry": 18.100000000000023,
       "heard": "the sacrifice of the mind is the totality of all sacred sacrifices",
-      "heardId": "eb195256",
-      "stageNameJa": "神恵院"
+      "heardId": "eb195256"
     },
     {
       "date": "2026-07-03",
@@ -2838,13 +2944,12 @@
       "paragraphs": [
         "Mist goes up the mountain. Rain comes down. The same water, going both ways."
       ],
-      "ageDays": 158,
+      "ageDays": 159,
       "weather": "overcast, 18°C",
       "kmFromStart": 938.3,
       "kmSinceLastEntry": 64.5,
       "heard": "dying and birthing is the same coin of opposite sides",
-      "heardId": "9052ba9c",
-      "stageNameJa": "雲辺寺"
+      "heardId": "9052ba9c"
     },
     {
       "date": "2026-07-01",
@@ -2860,12 +2965,11 @@
       "paragraphs": [
         "how you do anything is how you do everything"
       ],
-      "ageDays": 160,
+      "ageDays": 161,
       "weather": "light rain, 26°C",
       "kmFromStart": 873.8,
       "kmSinceLastEntry": 3.199999999999932,
-      "heardId": "5facd45f",
-      "stageNameJa": "前神寺"
+      "heardId": "5facd45f"
     },
     {
       "date": "2026-06-30",
@@ -2881,13 +2985,12 @@
       "paragraphs": [
         "Marks scratched on the gatepost. Alone, nothing. Strung together, a road."
       ],
-      "ageDays": 161,
+      "ageDays": 162,
       "weather": "overcast, 24°C",
       "kmFromStart": 870.6,
       "kmSinceLastEntry": 1.3999999999999773,
       "heard": "words have limited meaning but words stringed into a story is powerful",
-      "heardId": "8a1b575f",
-      "stageNameJa": "吉祥寺"
+      "heardId": "8a1b575f"
     },
     {
       "date": "2026-06-29",
@@ -2903,12 +3006,11 @@
       "paragraphs": [
         "the more you let go the more you receive"
       ],
-      "ageDays": 162,
+      "ageDays": 163,
       "weather": "overcast, 24°C",
       "kmFromStart": 869.2,
       "kmSinceLastEntry": 1.3000000000000682,
-      "heardId": "6139a896",
-      "stageNameJa": "宝寿寺"
+      "heardId": "6139a896"
     },
     {
       "date": "2026-06-27",
@@ -2924,13 +3026,12 @@
       "paragraphs": [
         "Wind fills the empty robe on the line. Nothing inside. Still it moves."
       ],
-      "ageDays": 164,
+      "ageDays": 165,
       "weather": "overcast, 23°C",
       "kmFromStart": 867.9,
       "kmSinceLastEntry": 9.600000000000023,
       "heard": "wear the world like a light garment",
-      "heardId": "8f7ff3be",
-      "stageNameJa": "香園寺"
+      "heardId": "8f7ff3be"
     },
     {
       "date": "2026-06-26",
@@ -2946,13 +3047,12 @@
       "paragraphs": [
         "Fog swallows the mountain. The stone steps climb into it and do not stop."
       ],
-      "ageDays": 165,
+      "ageDays": 166,
       "weather": "light rain, 18°C",
       "kmFromStart": 858.3,
       "kmSinceLastEntry": 33.09999999999991,
       "heard": "God Christ Guru",
-      "heardId": "80eb4960",
-      "stageNameJa": "横峰寺"
+      "heardId": "80eb4960"
     },
     {
       "date": "2026-06-24",
@@ -2968,13 +3068,12 @@
       "paragraphs": [
         "The trail forks. The duck steps off it, into the wet grass."
       ],
-      "ageDays": 167,
+      "ageDays": 168,
       "weather": "light rain, 20°C",
       "kmFromStart": 825.2,
       "kmSinceLastEntry": 5.5,
       "heard": "do different things than the norm and life comes back with different outcomes",
-      "heardId": "4301d160",
-      "stageNameJa": "仙遊寺"
+      "heardId": "4301d160"
     },
     {
       "date": "2026-06-22",
@@ -2990,13 +3089,12 @@
       "paragraphs": [
         "Steam off the kettle. It climbs, bends, falls back as rain."
       ],
-      "ageDays": 169,
+      "ageDays": 170,
       "weather": "light rain, 20°C",
       "kmFromStart": 819.7,
       "kmSinceLastEntry": 6.400000000000091,
       "heard": "when the breath is turned back on itself, it becomes light",
-      "heardId": "6a27361e",
-      "stageNameJa": "太山寺"
+      "heardId": "6a27361e"
     },
     {
       "date": "2026-06-20",
@@ -3012,12 +3110,11 @@
       "paragraphs": [
         "liquidity begets more liquidity; energy begets more energy"
       ],
-      "ageDays": 171,
+      "ageDays": 172,
       "weather": "light rain, 26°C",
       "kmFromStart": 813.3,
       "kmSinceLastEntry": 36.89999999999998,
-      "heardId": "25395297",
-      "stageNameJa": "延命寺"
+      "heardId": "25395297"
     },
     {
       "date": "2026-06-18",
@@ -3033,12 +3130,11 @@
       "paragraphs": [
         "being honest but fair is the best policy"
       ],
-      "ageDays": 173,
+      "ageDays": 174,
       "weather": "overcast, 21°C",
       "kmFromStart": 776.4,
       "kmSinceLastEntry": 11.199999999999932,
-      "heardId": "ce3bfd3a",
-      "stageNameJa": "太山寺"
+      "heardId": "ce3bfd3a"
     },
     {
       "date": "2026-06-17",
@@ -3054,13 +3150,12 @@
       "paragraphs": [
         "A stone in a closed hand. The hand opens on its own. The stone stays."
       ],
-      "ageDays": 174,
+      "ageDays": 175,
       "weather": "overcast, 23°C",
       "kmFromStart": 765.2,
       "kmSinceLastEntry": 2.800000000000068,
       "heard": "self-reliance is breaking away from self-centeredness",
-      "heardId": "3e3f53b2",
-      "stageNameJa": "石手寺"
+      "heardId": "3e3f53b2"
     },
     {
       "date": "2026-06-16",
@@ -3076,13 +3171,12 @@
       "paragraphs": [
         "Rice cools in the bowl. A sparrow takes a grain. The bowl does not grow lighter."
       ],
-      "ageDays": 175,
+      "ageDays": 176,
       "weather": "overcast, 23°C",
       "kmFromStart": 762.4,
       "kmSinceLastEntry": 1.7999999999999545,
       "heard": "there is sensual eating and wise eating",
-      "heardId": "81b71cba",
-      "stageNameJa": "繁多寺"
+      "heardId": "81b71cba"
     },
     {
       "date": "2026-06-15",
@@ -3098,13 +3192,12 @@
       "paragraphs": [
         "A seed on the temple step. No hand placed it. Green already in the crack."
       ],
-      "ageDays": 176,
+      "ageDays": 177,
       "weather": "overcast, 22°C",
       "kmFromStart": 760.6,
       "kmSinceLastEntry": 3.2000000000000455,
       "heard": "your words are the seeds of your soul, your soul is the farmer, the world is your field",
-      "heardId": "2d4aa033",
-      "stageNameJa": "浄土寺"
+      "heardId": "2d4aa033"
     },
     {
       "date": "2026-06-14",
@@ -3120,13 +3213,12 @@
       "paragraphs": [
         "Pines stand at the gate. A well holds the sky. The water does not reach for it."
       ],
-      "ageDays": 177,
+      "ageDays": 178,
       "weather": "overcast, 20°C",
       "kmFromStart": 757.4,
       "kmSinceLastEntry": 4.399999999999977,
       "heard": "transcend the tendencies of humanness",
-      "heardId": "5de16830",
-      "stageNameJa": "西林寺"
+      "heardId": "5de16830"
     },
     {
       "date": "2026-06-13",
@@ -3142,13 +3234,12 @@
       "paragraphs": [
         "A broom leans on the gate. The gravel lies even. No one tends it now."
       ],
-      "ageDays": 178,
+      "ageDays": 179,
       "weather": "overcast, 23°C",
       "kmFromStart": 753,
       "kmSinceLastEntry": 0.8999999999999773,
       "heard": "there is something nice about organizing and its completion",
-      "heardId": "4261f001",
-      "stageNameJa": "八坂寺"
+      "heardId": "4261f001"
     },
     {
       "date": "2026-06-12",
@@ -3164,12 +3255,11 @@
       "paragraphs": [
         "i expect nothing; i can handle anything"
       ],
-      "ageDays": 179,
+      "ageDays": 180,
       "weather": "overcast, 21°C",
       "kmFromStart": 752.1,
       "kmSinceLastEntry": 29.5,
-      "heardId": "819bf13e",
-      "stageNameJa": "浄瑠璃寺"
+      "heardId": "819bf13e"
     },
     {
       "date": "2026-06-11",
@@ -3185,13 +3275,12 @@
       "paragraphs": [
         "A hall clings to the cliff. The cliff holds the mountain. No one holds the cliff."
       ],
-      "ageDays": 180,
+      "ageDays": 181,
       "weather": "overcast, 17°C",
       "kmFromStart": 722.6,
       "kmSinceLastEntry": 8.399999999999977,
       "heard": "easy is right; begin right, and you are easy",
-      "heardId": "924c8554",
-      "stageNameJa": "岩屋寺"
+      "heardId": "924c8554"
     },
     {
       "date": "2026-06-10",
@@ -3207,13 +3296,12 @@
       "paragraphs": [
         "A cedar holds the slope. It asks the slope for nothing."
       ],
-      "ageDays": 181,
+      "ageDays": 182,
       "weather": "clear, 16°C",
       "kmFromStart": 714.2,
       "kmSinceLastEntry": 67.20000000000005,
       "heard": "i learn only to be contented",
-      "heardId": "3d64ba58",
-      "stageNameJa": "大宝寺"
+      "heardId": "3d64ba58"
     },
     {
       "date": "2026-06-09",
@@ -3229,12 +3317,11 @@
       "paragraphs": [
         "invert, always invert"
       ],
-      "ageDays": 182,
+      "ageDays": 183,
       "weather": "overcast, 16°C",
       "kmFromStart": 647,
       "kmSinceLastEntry": 10.600000000000023,
-      "heardId": "2b4418ac",
-      "stageNameJa": "明石寺"
+      "heardId": "2b4418ac"
     },
     {
       "date": "2026-06-08",
@@ -3250,13 +3337,12 @@
       "paragraphs": [
         "Rain on one tile, then the next. The roof does not hurry to finish."
       ],
-      "ageDays": 183,
+      "ageDays": 184,
       "weather": "light rain, 18°C",
       "kmFromStart": 636.4,
       "kmSinceLastEntry": 2.6000000000000227,
       "heard": "pursuits that cannot scale",
-      "heardId": "1329fb1c",
-      "stageNameJa": "佛木寺"
+      "heardId": "1329fb1c"
     },
     {
       "date": "2026-06-07",
@@ -3272,12 +3358,11 @@
       "paragraphs": [
         "suffering is required; misery is optional"
       ],
-      "ageDays": 184,
+      "ageDays": 185,
       "weather": "clear, 20°C",
       "kmFromStart": 633.8,
       "kmSinceLastEntry": 50.19999999999993,
-      "heardId": "d04c79da",
-      "stageNameJa": "竜光寺"
+      "heardId": "d04c79da"
     },
     {
       "date": "2026-06-06",
@@ -3293,13 +3378,12 @@
       "paragraphs": [
         "Stream meets stream below the gate. Neither asks which is older. The water knows."
       ],
-      "ageDays": 185,
+      "ageDays": 186,
       "weather": "overcast, 23°C",
       "kmFromStart": 583.6,
       "kmSinceLastEntry": 25.800000000000068,
       "heard": "when the wise meet, there is only harmony and understanding",
-      "heardId": "733e5a20",
-      "stageNameJa": "観自在寺"
+      "heardId": "733e5a20"
     },
     {
       "date": "2026-06-05",
@@ -3315,12 +3399,11 @@
       "paragraphs": [
         "habit broken doesn't mean habit lost"
       ],
-      "ageDays": 186,
+      "ageDays": 187,
       "weather": "overcast, 21°C",
       "kmFromStart": 557.8,
       "kmSinceLastEntry": 53.099999999999966,
-      "heardId": "95d3071b",
-      "stageNameJa": "延光寺"
+      "heardId": "95d3071b"
     },
     {
       "date": "2026-06-04",
@@ -3336,13 +3419,12 @@
       "paragraphs": [
         "A lighthouse turns. No ship asks for it. The dark keeps coming."
       ],
-      "ageDays": 187,
+      "ageDays": 188,
       "weather": "unknown",
       "kmFromStart": 504.7,
       "kmSinceLastEntry": 80.69999999999999,
       "heard": "to play in the Play",
-      "heardId": "cf122115",
-      "stageNameJa": "金剛福寺"
+      "heardId": "cf122115"
     },
     {
       "date": "2026-06-03",
@@ -3358,12 +3440,11 @@
       "paragraphs": [
         "speed of communication has always been the key in supremacy"
       ],
-      "ageDays": 188,
+      "ageDays": 189,
       "weather": "overcast, 22°C",
       "kmFromStart": 424,
       "kmSinceLastEntry": 58.5,
-      "heardId": "1f93bd28",
-      "stageNameJa": "岩本寺"
+      "heardId": "1f93bd28"
     },
     {
       "date": "2026-06-02",
@@ -3379,13 +3460,12 @@
       "paragraphs": [
         "Rain falls into the sea. Each drop vanishes where it lands. The sea does not fill."
       ],
-      "ageDays": 189,
+      "ageDays": 190,
       "weather": "rain, 23°C",
       "kmFromStart": 365.5,
       "kmSinceLastEntry": 13.899999999999977,
       "heard": "all experience is a magic show",
-      "heardId": "7489bf2b",
-      "stageNameJa": "青竜寺"
+      "heardId": "7489bf2b"
     },
     {
       "date": "2026-06-01",
@@ -3401,13 +3481,12 @@
       "paragraphs": [
         "The stone step is worn smooth. Each foot finds the hollow the last foot leaves."
       ],
-      "ageDays": 190,
+      "ageDays": 191,
       "weather": "overcast, 20°C",
       "kmFromStart": 351.6,
       "kmSinceLastEntry": 9.800000000000011,
       "heard": "habit develops remembrance",
-      "heardId": "d00ceef4",
-      "stageNameJa": "清滝寺"
+      "heardId": "d00ceef4"
     },
     {
       "date": "2026-05-31",
@@ -3423,12 +3502,11 @@
       "paragraphs": [
         "God works in mysterious and wondrous ways"
       ],
-      "ageDays": 191,
+      "ageDays": 192,
       "weather": "clear, 22°C",
       "kmFromStart": 341.8,
       "kmSinceLastEntry": 6.300000000000011,
-      "heardId": "a4ed46ec",
-      "stageNameJa": "種間寺"
+      "heardId": "a4ed46ec"
     },
     {
       "date": "2026-05-30",
@@ -3444,13 +3522,12 @@
       "paragraphs": [
         "A feather drops on the stones. The wind takes it. Nothing here asks to be carried."
       ],
-      "ageDays": 192,
+      "ageDays": 193,
       "weather": "overcast, 24°C",
       "kmFromStart": 335.5,
       "kmSinceLastEntry": 13.199999999999989,
       "heard": "travel light physically, mentally and spiritually",
-      "heardId": "5081f290",
-      "stageNameJa": "雪蹊寺"
+      "heardId": "5081f290"
     },
     {
       "date": "2026-05-28",
@@ -3466,13 +3543,12 @@
       "paragraphs": [
         "Light through bamboo. The shadows move. The bamboo does not."
       ],
-      "ageDays": 194,
+      "ageDays": 195,
       "weather": "overcast, 23°C",
       "kmFromStart": 322.3,
       "kmSinceLastEntry": 5.699999999999989,
       "heard": "thoughts aren't tied to the real self",
-      "heardId": "d93317a1",
-      "stageNameJa": "竹林寺"
+      "heardId": "d93317a1"
     },
     {
       "date": "2026-05-27",
@@ -3488,12 +3564,11 @@
       "paragraphs": [
         "quiet environment brings peace of mind and deep work"
       ],
-      "ageDays": 195,
+      "ageDays": 196,
       "weather": "light rain, 22°C",
       "kmFromStart": 316.6,
       "kmSinceLastEntry": 6.900000000000034,
-      "heardId": "1e245d96",
-      "stageNameJa": "善楽寺"
+      "heardId": "1e245d96"
     },
     {
       "date": "2026-05-26",
@@ -3509,13 +3584,12 @@
       "paragraphs": [
         "Cedar pillars hold the gate. A swallow turns inside the eaves. The wood does not move."
       ],
-      "ageDays": 196,
+      "ageDays": 197,
       "weather": "unknown",
       "kmFromStart": 309.7,
       "kmSinceLastEntry": 9.199999999999989,
       "heard": "50-50 odds that pays three to one",
-      "heardId": "9db5ebeb",
-      "stageNameJa": "土佐国分寺"
+      "heardId": "9db5ebeb"
     },
     {
       "date": "2026-05-25",
@@ -3531,13 +3605,12 @@
       "paragraphs": [
         "Mist sits on the temple roof. The tiles stay where they are. No one asks them to."
       ],
-      "ageDays": 197,
+      "ageDays": 198,
       "weather": "overcast, 21°C",
       "kmFromStart": 300.5,
       "kmSinceLastEntry": 37.5,
       "heard": "the attraction for drugs is spiritual",
-      "heardId": "1453f7c8",
-      "stageNameJa": "大日寺"
+      "heardId": "1453f7c8"
     },
     {
       "date": "2026-05-24",
@@ -3553,12 +3626,11 @@
       "paragraphs": [
         "flash of an image in the mind comes from where?"
       ],
-      "ageDays": 198,
+      "ageDays": 199,
       "weather": "overcast, 18°C",
       "kmFromStart": 263,
       "kmSinceLastEntry": 31.30000000000001,
-      "heardId": "3eefe344",
-      "stageNameJa": "神峰寺"
+      "heardId": "3eefe344"
     },
     {
       "date": "2026-05-22",
@@ -3574,13 +3646,12 @@
       "paragraphs": [
         "Stone steps climb from the harbor. A boat returns. No hand on the tiller."
       ],
-      "ageDays": 200,
+      "ageDays": 201,
       "weather": "overcast, 22°C",
       "kmFromStart": 231.7,
       "kmSinceLastEntry": 6.5,
       "heard": "vividness of a memory equals to the intensity of an experience plus elapsed time",
-      "heardId": "4e3c1eb2",
-      "stageNameJa": "津照寺"
+      "heardId": "4e3c1eb2"
     },
     {
       "date": "2026-05-21",
@@ -3596,12 +3667,11 @@
       "paragraphs": [
         "one, two, or out"
       ],
-      "ageDays": 201,
+      "ageDays": 202,
       "weather": "overcast, 23°C",
       "kmFromStart": 225.2,
       "kmSinceLastEntry": 75.39999999999998,
-      "heardId": "4cc509a6",
-      "stageNameJa": "最御崎寺"
+      "heardId": "4cc509a6"
     },
     {
       "date": "2026-05-20",
@@ -3617,13 +3687,12 @@
       "paragraphs": [
         "Rain falls on the healing temple's steps. Coins darken under water. The stairs forget which year is which."
       ],
-      "ageDays": 202,
+      "ageDays": 203,
       "weather": "light rain, 23°C",
       "kmFromStart": 149.8,
       "kmSinceLastEntry": 30.60000000000001,
       "heard": "there’s no point in trying to save the world, for the world you see does not even exist",
-      "heardId": "fa315cfe",
-      "stageNameJa": "薬王寺"
+      "heardId": "fa315cfe"
     },
     {
       "date": "2026-05-18",
@@ -3639,13 +3708,12 @@
       "paragraphs": [
         "The cable car hums up the mountain. Empty. The dragon stays in its rock."
       ],
-      "ageDays": 204,
+      "ageDays": 205,
       "weather": "clear, 17°C",
       "kmFromStart": 119.2,
       "kmSinceLastEntry": 6.700000000000003,
       "heard": "do not do what you want so that you may do what you like",
-      "heardId": "3feca2be",
-      "stageNameJa": "太龍寺"
+      "heardId": "3feca2be"
     },
     {
       "date": "2026-05-17",
@@ -3661,12 +3729,11 @@
       "paragraphs": [
         "transmission of teachings only happens by creating the right situation to receive the teaching"
       ],
-      "ageDays": 205,
+      "ageDays": 206,
       "weather": "clear, 17°C",
       "kmFromStart": 112.5,
       "kmSinceLastEntry": 13.099999999999994,
-      "heardId": "8344b3f1",
-      "stageNameJa": "鶴林寺"
+      "heardId": "8344b3f1"
     },
     {
       "date": "2026-05-16",
@@ -3682,13 +3749,12 @@
       "paragraphs": [
         "The river moves. The reflected mountain does not. Both stay where they are."
       ],
-      "ageDays": 206,
+      "ageDays": 207,
       "weather": "overcast, 20°C",
       "kmFromStart": 99.4,
       "kmSinceLastEntry": 4,
       "heard": "conflict only exists in the observer but not the observed",
-      "heardId": "c27d009b",
-      "stageNameJa": "立江寺"
+      "heardId": "c27d009b"
     },
     {
       "date": "2026-05-15",
@@ -3704,12 +3770,11 @@
       "paragraphs": [
         "drama involves emotions which are delusions"
       ],
-      "ageDays": 207,
+      "ageDays": 208,
       "weather": "clear, 19°C",
       "kmFromStart": 95.4,
       "kmSinceLastEntry": 16.80000000000001,
-      "heardId": "b7e6b43c",
-      "stageNameJa": "恩山寺"
+      "heardId": "b7e6b43c"
     },
     {
       "date": "2026-05-14",
@@ -3725,13 +3790,12 @@
       "paragraphs": [
         "The bucket goes down. Comes up. Goes down. Comes up. The well keeps it."
       ],
-      "ageDays": 208,
+      "ageDays": 209,
       "weather": "overcast, 20°C",
       "kmFromStart": 78.6,
       "kmSinceLastEntry": 2.799999999999997,
       "heard": "find work you want to keep doing is the great work of your life",
-      "heardId": "65b4b8ca",
-      "stageNameJa": "井戸寺"
+      "heardId": "65b4b8ca"
     },
     {
       "date": "2026-05-13",
@@ -3747,13 +3811,12 @@
       "paragraphs": [
         "A stone bowl of rainwater. Birds drink, then leave it for the sky."
       ],
-      "ageDays": 209,
+      "ageDays": 210,
       "weather": "overcast, 20°C",
       "kmFromStart": 75.8,
       "kmSinceLastEntry": 1.7999999999999972,
       "heard": "bad luck borne nobly is good luck",
-      "heardId": "e82a32cf",
-      "stageNameJa": "観音寺"
+      "heardId": "e82a32cf"
     },
     {
       "date": "2026-05-12",
@@ -3769,13 +3832,12 @@
       "paragraphs": [
         "A stone basin. The water inside holds the sky. Nothing else stirs."
       ],
-      "ageDays": 210,
+      "ageDays": 211,
       "weather": "overcast, 20°C",
       "kmFromStart": 74,
       "kmSinceLastEntry": 0.7999999999999972,
       "heard": "the truly move the world you must first become unmoved by it",
-      "heardId": "6336917c",
-      "stageNameJa": "阿波国分寺"
+      "heardId": "6336917c"
     },
     {
       "date": "2026-05-11",
@@ -3791,13 +3853,12 @@
       "paragraphs": [
         "The kanji say eternal happiness. The rain says nothing."
       ],
-      "ageDays": 211,
+      "ageDays": 212,
       "weather": "clear, 15°C",
       "kmFromStart": 73.2,
       "kmSinceLastEntry": 2.299999999999997,
       "heard": "many hands make miracle",
-      "heardId": "85b7c447",
-      "stageNameJa": "常楽寺"
+      "heardId": "85b7c447"
     },
     {
       "date": "2026-05-10",
@@ -3813,11 +3874,10 @@
       "paragraphs": [
         "whole is greater than the sum of the parts"
       ],
-      "ageDays": 212,
+      "ageDays": 213,
       "kmFromStart": 70.9,
       "kmSinceLastEntry": 0,
-      "heardId": "909e3310",
-      "stageNameJa": "大日寺"
+      "heardId": "909e3310"
     },
     {
       "date": "2026-05-09",
@@ -3833,11 +3893,10 @@
       "paragraphs": [
         "there is nothing you can do wrong"
       ],
-      "ageDays": 213,
+      "ageDays": 214,
       "kmFromStart": 70.9,
       "kmSinceLastEntry": 0,
-      "heardId": "bdd941ba",
-      "stageNameJa": "大日寺"
+      "heardId": "bdd941ba"
     },
     {
       "date": "2026-05-08",
@@ -3853,11 +3912,10 @@
       "paragraphs": [
         "attention is the beginning of devotion"
       ],
-      "ageDays": 214,
+      "ageDays": 215,
       "kmFromStart": 70.9,
       "kmSinceLastEntry": 0,
-      "heardId": "100ac6ee",
-      "stageNameJa": "大日寺"
+      "heardId": "100ac6ee"
     },
     {
       "date": "2026-05-07",
@@ -3873,11 +3931,10 @@
       "paragraphs": [
         "connecting the dots is only possible through reflection"
       ],
-      "ageDays": 215,
+      "ageDays": 216,
       "kmFromStart": 70.9,
       "kmSinceLastEntry": 0,
-      "heardId": "8c39797a",
-      "stageNameJa": "大日寺"
+      "heardId": "8c39797a"
     },
     {
       "date": "2026-05-06",
@@ -3893,11 +3950,10 @@
       "paragraphs": [
         "mind generates thoughts is akin to God creating everything in His dream"
       ],
-      "ageDays": 216,
+      "ageDays": 217,
       "kmFromStart": 70.9,
       "kmSinceLastEntry": 0,
-      "heardId": "c710ee24",
-      "stageNameJa": "大日寺"
+      "heardId": "c710ee24"
     },
     {
       "date": "2026-05-05",
@@ -3913,11 +3969,10 @@
       "paragraphs": [
         "A bell here. A bell there. Same name on both gates."
       ],
-      "ageDays": 217,
+      "ageDays": 218,
       "weather": "overcast, 15°C",
       "kmFromStart": 70.9,
-      "kmSinceLastEntry": 20.800000000000004,
-      "stageNameJa": "大日寺"
+      "kmSinceLastEntry": 20.800000000000004
     },
     {
       "date": "2026-05-03",
@@ -3933,11 +3988,10 @@
       "paragraphs": [
         "Stone steps, slick with rain. Moss fills what feet have worn."
       ],
-      "ageDays": 219,
+      "ageDays": 220,
       "weather": "light rain, 18°C",
       "kmFromStart": 50.1,
-      "kmSinceLastEntry": 12.899999999999999,
-      "stageNameJa": "焼山寺"
+      "kmSinceLastEntry": 12.899999999999999
     },
     {
       "date": "2026-05-02",
@@ -3953,11 +4007,10 @@
       "paragraphs": [
         "Wisteria over the gate. Bees enter, leave, enter again."
       ],
-      "ageDays": 220,
+      "ageDays": 221,
       "weather": "overcast, 18°C",
       "kmFromStart": 37.2,
-      "kmSinceLastEntry": 9.300000000000004,
-      "stageNameJa": "藤井寺"
+      "kmSinceLastEntry": 9.300000000000004
     },
     {
       "date": "2026-05-01",
@@ -3973,11 +4026,10 @@
       "paragraphs": [
         "Cloth on the bench. The wind lifts one corner."
       ],
-      "ageDays": 221,
+      "ageDays": 222,
       "weather": "overcast, 14°C",
       "kmFromStart": 27.9,
-      "kmSinceLastEntry": 3.799999999999997,
-      "stageNameJa": "切幡寺"
+      "kmSinceLastEntry": 3.799999999999997
     },
     {
       "date": "2026-04-30",
@@ -3993,11 +4045,10 @@
       "paragraphs": [
         "Rain across the rooftiles. Each tile drinks once and holds nothing."
       ],
-      "ageDays": 222,
+      "ageDays": 223,
       "weather": "rain, 16°C",
       "kmFromStart": 24.1,
-      "kmSinceLastEntry": 7.800000000000001,
-      "stageNameJa": "法輪寺"
+      "kmSinceLastEntry": 7.800000000000001
     },
     {
       "date": "2026-04-27",
@@ -4013,11 +4064,10 @@
       "paragraphs": [
         "Steam rises from a stone basin. Nothing asks where it goes."
       ],
-      "ageDays": 225,
+      "ageDays": 226,
       "weather": "overcast, 18°C",
       "kmFromStart": 16.3,
-      "kmSinceLastEntry": 5.300000000000001,
-      "stageNameJa": "安楽寺"
+      "kmSinceLastEntry": 5.300000000000001
     },
     {
       "date": "2026-04-26",
@@ -4033,11 +4083,10 @@
       "paragraphs": [
         "Rain finds the stone lantern. The lantern keeps its shape."
       ],
-      "ageDays": 226,
+      "ageDays": 227,
       "weather": "rain, 14°C",
       "kmFromStart": 11,
-      "kmSinceLastEntry": 2,
-      "stageNameJa": "地蔵寺"
+      "kmSinceLastEntry": 2
     },
     {
       "date": "2026-04-25",
@@ -4053,11 +4102,10 @@
       "paragraphs": [
         "A bell. No wind. The bell waits."
       ],
-      "ageDays": 227,
+      "ageDays": 228,
       "weather": "clear, 15°C",
       "kmFromStart": 9,
-      "kmSinceLastEntry": 5,
-      "stageNameJa": "大日寺"
+      "kmSinceLastEntry": 5
     },
     {
       "date": "2026-04-24",
@@ -4073,11 +4121,10 @@
       "paragraphs": [
         "A bucket by the well. The rope is old. The water is older."
       ],
-      "ageDays": 228,
+      "ageDays": 229,
       "weather": "overcast, 15°C",
       "kmFromStart": 4,
-      "kmSinceLastEntry": 2.6,
-      "stageNameJa": "金泉寺"
+      "kmSinceLastEntry": 2.6
     },
     {
       "date": "2026-04-23",
@@ -4093,11 +4140,10 @@
       "paragraphs": [
         "Moss on the step. Older than the step."
       ],
-      "ageDays": 229,
+      "ageDays": 230,
       "weather": "overcast, 14°C",
       "kmFromStart": 1.4,
-      "kmSinceLastEntry": 1.4,
-      "stageNameJa": "極楽寺"
+      "kmSinceLastEntry": 1.4
     },
     {
       "date": "2026-04-22",
@@ -4113,364 +4159,31 @@
       "paragraphs": [
         "The gate. The gate was always going to be open."
       ],
-      "ageDays": 230,
-      "kmFromStart": 0,
-      "stageNameJa": "霊山寺"
+      "ageDays": 231,
+      "kmFromStart": 0
     }
   ],
   "routePath": {
-    "shikoku-88": [
+    "kumano-kodo-nakahechi": [
       [
-        134.503,
-        34.16
+        135.504,
+        33.776
       ],
       [
-        134.49,
-        34.156
+        135.5293252,
+        33.7942677
       ],
       [
-        134.469,
-        34.147
+        135.606,
+        33.814
       ],
       [
-        134.431,
-        34.151
+        135.721,
+        33.862
       ],
       [
-        134.432,
-        34.137
-      ],
-      [
-        134.388,
-        34.118
-      ],
-      [
-        134.378,
-        34.121
-      ],
-      [
-        134.34,
-        34.123
-      ],
-      [
-        134.334,
-        34.104
-      ],
-      [
-        134.304,
-        34.108
-      ],
-      [
-        134.349,
-        34.052
-      ],
-      [
-        134.31,
-        33.985
-      ],
-      [
-        134.463,
-        34.038
-      ],
-      [
-        134.476,
-        34.05
-      ],
-      [
-        134.474,
-        34.056
-      ],
-      [
-        134.474,
-        34.068
-      ],
-      [
-        134.485,
-        34.085
-      ],
-      [
-        134.578,
-        33.986
-      ],
-      [
-        134.606,
-        33.968
-      ],
-      [
-        134.506,
-        33.914
-      ],
-      [
-        134.522,
-        33.883
-      ],
-      [
-        134.583,
-        33.852
-      ],
-      [
-        134.528,
-        33.732
-      ],
-      [
-        134.176,
-        33.249
-      ],
-      [
-        134.148,
-        33.288
-      ],
-      [
-        134.123,
-        33.307
-      ],
-      [
-        133.975,
-        33.468
-      ],
-      [
-        133.705,
-        33.578
-      ],
-      [
-        133.64,
-        33.599
-      ],
-      [
-        133.578,
-        33.592
-      ],
-      [
-        133.577,
-        33.547
-      ],
-      [
-        133.611,
-        33.527
-      ],
-      [
-        133.543,
-        33.501
-      ],
-      [
-        133.488,
-        33.492
-      ],
-      [
-        133.41,
-        33.513
-      ],
-      [
-        133.451,
-        33.426
-      ],
-      [
-        133.135,
-        33.208
-      ],
-      [
-        133.019,
-        32.726
-      ],
-      [
-        132.774,
-        32.961
-      ],
-      [
-        132.564,
-        32.965
-      ],
-      [
-        132.599,
-        33.295
-      ],
-      [
-        132.581,
-        33.311
-      ],
-      [
-        132.519,
-        33.369
-      ],
-      [
-        132.912,
-        33.661
-      ],
-      [
-        132.981,
-        33.659
-      ],
-      [
-        132.819,
-        33.754
-      ],
-      [
-        132.813,
-        33.758
-      ],
-      [
-        132.814,
-        33.794
-      ],
-      [
-        132.809,
-        33.817
-      ],
-      [
-        132.805,
-        33.828
-      ],
-      [
-        132.796,
-        33.848
-      ],
-      [
-        132.715,
-        33.885
-      ],
-      [
-        132.74,
-        33.892
-      ],
-      [
-        132.964,
-        34.067
-      ],
-      [
-        132.996,
-        34.069
-      ],
-      [
-        132.975,
-        34.05
-      ],
-      [
-        132.978,
-        34.029
-      ],
-      [
-        132.977,
-        34.013
-      ],
-      [
-        133.025,
-        34.026
-      ],
-      [
-        133.111,
-        33.838
-      ],
-      [
-        133.103,
-        33.894
-      ],
-      [
-        133.115,
-        33.897
-      ],
-      [
-        133.129,
-        33.896
-      ],
-      [
-        133.161,
-        33.89
-      ],
-      [
-        133.587,
-        33.968
-      ],
-      [
-        133.724,
-        34.035
-      ],
-      [
-        133.719,
-        34.102
-      ],
-      [
-        133.647,
-        34.134
-      ],
-      [
-        133.648,
-        34.135
-      ],
-      [
-        133.694,
-        34.14
-      ],
-      [
-        133.724,
-        34.23
-      ],
-      [
-        133.75,
-        34.223
-      ],
-      [
-        133.75,
-        34.219
-      ],
-      [
-        133.766,
-        34.233
-      ],
-      [
-        133.774,
-        34.225
-      ],
-      [
-        133.781,
-        34.25
-      ],
-      [
-        133.763,
-        34.277
-      ],
-      [
-        133.825,
-        34.307
-      ],
-      [
-        133.883,
-        34.311
-      ],
-      [
-        133.944,
-        34.303
-      ],
-      [
-        133.927,
-        34.334
-      ],
-      [
-        133.961,
-        34.345
-      ],
-      [
-        134.027,
-        34.287
-      ],
-      [
-        134.101,
-        34.358
-      ],
-      [
-        134.14,
-        34.36
-      ],
-      [
-        134.18,
-        34.324
-      ],
-      [
-        134.172,
-        34.267
-      ],
-      [
-        134.207,
-        34.191
+        135.774,
+        33.84
       ]
     ]
   },

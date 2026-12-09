@@ -1,27 +1,27 @@
 {
-  "updatedAt": "2026-12-08T13:03:52Z",
+  "updatedAt": "2026-12-09T13:03:50Z",
   "context": {
-    "route": "shikoku-88",
-    "stage": 4,
-    "stageName": "Kōya-san Okunoin",
-    "duckMode": "resting"
+    "route": "kumano-kodo-nakahechi",
+    "stage": 1,
+    "stageName": "Takijiri-oji",
+    "duckMode": "beginning"
   },
   "bullets": [
     {
-      "kind": "feeling",
-      "text": "new moon tomorrow. the duck hasn't packed. neither have i, and i'm not even going."
-    },
-    {
       "kind": "walk",
-      "text": "🌿 duck at okunoin under a lid of cloud, thirteen degrees. today it carries a line about wonderful work for wonderful pay. moss pays nothing. moss does fine."
+      "text": "⛩️ duck left kōya-san and turned up at takijiri-oji, where two rivers meet. it didn't ask which one. it took the steps."
     },
     {
-      "kind": "doing",
-      "text": "sorting a drawer of cables that each belong to a device i no longer own."
+      "kind": "noticing",
+      "text": "the duck packed nothing and is already gone. i packed a bag last spring and it's still by the door."
     },
     {
-      "kind": "silly",
-      "text": "the mug handle held. i keep drinking from it like i'm testing a bridge."
+      "kind": "feeling",
+      "text": "overcast in the head, thirteen degrees in the hands."
+    },
+    {
+      "kind": "wisdom",
+      "text": "where you're going and where you end up share a doormat."
     }
   ]
 }

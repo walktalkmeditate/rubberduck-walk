@@ -1,0 +1,95 @@
+{
+  "id": "kumano-kodo-nakahechi",
+  "name": "Nakahechi (Central Route)",
+  "country": "JP",
+  "distanceKm": 36,
+  "pilgrimage": "kumano-kodo",
+  "pilgrimageName": "Kumano Kodō",
+  "sections": [
+    "kumano-kodo-nakahechi"
+  ],
+  "source": "open-pilgrimages v1.13.1",
+  "stages": [
+    {
+      "index": 1,
+      "name": "Takijiri-oji",
+      "coords": [
+        135.504,
+        33.776
+      ],
+      "kmFromStart": 0,
+      "nameJa": "滝尻王子"
+    },
+    {
+      "index": 2,
+      "name": "Takahara",
+      "coords": [
+        135.5293252,
+        33.7942677
+      ],
+      "kmFromStart": 3.6,
+      "nameJa": "高原"
+    },
+    {
+      "index": 3,
+      "name": "Chikatsuyu-oji",
+      "coords": [
+        135.606,
+        33.814
+      ],
+      "kmFromStart": 12.6,
+      "nameJa": "近露王子"
+    },
+    {
+      "index": 4,
+      "name": "Hosshinmon-oji",
+      "coords": [
+        135.721,
+        33.862
+      ],
+      "kmFromStart": 28.5,
+      "nameJa": "発心門王子"
+    },
+    {
+      "index": 5,
+      "name": "Kumano Hongu Taisha",
+      "coords": [
+        135.774,
+        33.84
+      ],
+      "kmFromStart": 36,
+      "nameJa": "熊野本宮大社"
+    }
+  ],
+  "nameJa": "中辺路",
+  "pilgrimageNameJa": "熊野古道",
+  "closure": {
+    "name": "Kumano Nachi Taisha",
+    "nameJa": "熊野那智大社",
+    "sealJa": "那智",
+    "coords": [
+      135.89017,
+      33.66858
+    ],
+    "transitStages": [
+      {
+        "index": 1,
+        "name": "Kumano Hayatama Taisha",
+        "nameJa": "熊野速玉大社",
+        "coords": [
+          135.98489,
+          33.73138
+        ]
+      },
+      {
+        "index": 2,
+        "name": "Kumano Nachi Taisha",
+        "nameJa": "熊野那智大社",
+        "coords": [
+          135.89017,
+          33.66858
+        ]
+      }
+    ]
+  }
+}

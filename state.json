@@ -1,12 +1,12 @@
 {
-  "route": "shikoku-88",
-  "stage": 4,
-  "stageName": "Kōya-san Okunoin",
+  "route": "kumano-kodo-nakahechi",
+  "stage": 1,
+  "stageName": "Takijiri-oji",
   "coords": [
-    135.589,
-    34.2167
+    135.504,
+    33.776
   ],
-  "mode": "resting",
-  "modeEnteredAt": "2026-07-29",
-  "lastAdvancedAt": "2026-07-29"
+  "mode": "beginning",
+  "modeEnteredAt": "2026-12-09",
+  "lastAdvancedAt": "2026-12-09"
 }
