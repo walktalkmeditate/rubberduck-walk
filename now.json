@@ -1,27 +1,27 @@
 {
-  "updatedAt": "2026-12-09T13:03:50Z",
+  "updatedAt": "2026-12-10T13:03:53Z",
   "context": {
     "route": "kumano-kodo-nakahechi",
     "stage": 1,
     "stageName": "Takijiri-oji",
-    "duckMode": "beginning"
+    "duckMode": "walking"
   },
   "bullets": [
     {
-      "kind": "walk",
-      "text": "⛩️ duck left kōya-san and turned up at takijiri-oji, where two rivers meet. it didn't ask which one. it took the steps."
+      "kind": "noticing",
+      "text": "light rain, fourteen degrees. the window is doing most of the work today."
     },
     {
-      "kind": "noticing",
-      "text": "the duck packed nothing and is already gone. i packed a bag last spring and it's still by the door."
+      "kind": "walk",
+      "text": "🌧️ duck is still at takijiri-oji. cedar roots cross the trail like steps. duck took them as steps. the rain took them as roots."
+    },
+    {
+      "kind": "silly",
+      "text": "an old note says emulate and then surpass. the duck is emulating a root. surpassing is pencilled in for later."
     },
     {
       "kind": "feeling",
-      "text": "overcast in the head, thirteen degrees in the hands."
-    },
-    {
-      "kind": "wisdom",
-      "text": "where you're going and where you end up share a doormat."
+      "text": "damp socks energy, without the socks."
     }
   ]
 }
