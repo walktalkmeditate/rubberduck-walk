@@ -1,27 +1,27 @@
 {
-  "updatedAt": "2026-12-10T13:03:53Z",
+  "updatedAt": "2026-12-11T13:03:39Z",
   "context": {
     "route": "kumano-kodo-nakahechi",
-    "stage": 1,
-    "stageName": "Takijiri-oji",
+    "stage": 2,
+    "stageName": "Takahara",
     "duckMode": "walking"
   },
   "bullets": [
     {
-      "kind": "noticing",
-      "text": "light rain, fourteen degrees. the window is doing most of the work today."
+      "kind": "walk",
+      "text": "🍃 duck climbed to takahara. old camphors, small shrine. a leaf landed on the duck and the duck accepted the promotion to ground."
     },
     {
-      "kind": "walk",
-      "text": "🌧️ duck is still at takijiri-oji. cedar roots cross the trail like steps. duck took them as steps. the rain took them as roots."
+      "kind": "wisdom",
+      "text": "a thing stops offending you and turns into a chair."
+    },
+    {
+      "kind": "noticing",
+      "text": "clear, ten degrees. yesterday's puddle has gone home without its shape."
     },
     {
       "kind": "silly",
-      "text": "an old note says emulate and then surpass. the duck is emulating a root. surpassing is pencilled in for later."
-    },
-    {
-      "kind": "feeling",
-      "text": "damp socks energy, without the socks."
+      "text": "the leaf has not filed any paperwork. it may be there until spring."
     }
   ]
 }

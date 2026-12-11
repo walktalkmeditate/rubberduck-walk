@@ -1,22 +1,44 @@
 {
-  "generatedAt": "2026-12-10T13:03:40.081Z",
+  "generatedAt": "2026-12-11T13:03:32.640Z",
   "duck": {
     "route": "kumano-kodo-nakahechi",
     "routeName": "Nakahechi (Central Route)",
-    "stage": 1,
-    "stageName": "Takijiri-oji",
+    "stage": 2,
+    "stageName": "Takahara",
     "coords": [
-      135.504,
-      33.776
+      135.5293252,
+      33.7942677
     ],
     "mode": "walking",
-    "progress": 0.2,
-    "kmFromStart": 0,
+    "progress": 0.4,
+    "kmFromStart": 3.6,
     "totalKm": 36,
-    "daysOnRoute": 0,
-    "stageNameJa": "滝尻王子"
+    "daysOnRoute": 1,
+    "stageNameJa": "高原"
   },
   "entries": [
+    {
+      "date": "2026-12-11",
+      "route": "kumano-kodo-nakahechi",
+      "stage": 2,
+      "stageName": "Takahara",
+      "coords": [
+        135.5293252,
+        33.7942677
+      ],
+      "kind": "offering",
+      "glyph": "🍃",
+      "paragraphs": [
+        "Big camphors lean over a small shrine. A leaf lands on the duck. The duck is ground now."
+      ],
+      "ageDays": 0,
+      "weather": "clear, 10°C",
+      "kmFromStart": 3.6,
+      "kmSinceLastEntry": 3.6,
+      "heard": "when a thing no longer offends you it ceases to exist in its old way",
+      "heardId": "93e174f7",
+      "stageNameJa": "高原"
+    },
     {
       "date": "2026-12-10",
       "route": "kumano-kodo-nakahechi",
@@ -31,7 +53,7 @@
       "paragraphs": [
         "Cedar roots cross the trail like steps. The duck uses them as steps. Rain uses them as roots."
       ],
-      "ageDays": 0,
+      "ageDays": 1,
       "weather": "light rain, 14°C",
       "kmFromStart": 0,
       "kmSinceLastEntry": 0,
@@ -53,7 +75,7 @@
       "paragraphs": [
         "Rivers meet below the shrine. Neither asks where to go. The duck climbs the stone steps."
       ],
-      "ageDays": 1,
+      "ageDays": 2,
       "weather": "overcast, 13°C",
       "kmFromStart": 0,
       "heard": "where am I going to where I end up is there a difference?",
@@ -74,7 +96,7 @@
       "paragraphs": [
         "i do wonderful work in a wonderful way; i give wonderful service for wonderful pay"
       ],
-      "ageDays": 2,
+      "ageDays": 3,
       "weather": "overcast, 13°C",
       "heardId": "a8939400"
     },
@@ -92,7 +114,7 @@
       "paragraphs": [
         "the nature of a thing's more important than a form of a thing"
       ],
-      "ageDays": 3,
+      "ageDays": 4,
       "weather": "overcast, 15°C",
       "heardId": "d50102f5"
     },
@@ -110,7 +132,7 @@
       "paragraphs": [
         "meeting of two minds creates an opening for becoming one"
       ],
-      "ageDays": 4,
+      "ageDays": 5,
       "weather": "light rain, 14°C",
       "heardId": "a9097906"
     },
@@ -128,7 +150,7 @@
       "paragraphs": [
         "let go in order to grow"
       ],
-      "ageDays": 5,
+      "ageDays": 6,
       "weather": "overcast, 12°C",
       "heardId": "13647e28"
     },
@@ -146,7 +168,7 @@
       "paragraphs": [
         "all behavior makes sense with enough information"
       ],
-      "ageDays": 6,
+      "ageDays": 7,
       "weather": "clear, 5°C",
       "heardId": "7f7f8551"
     },
@@ -164,7 +186,7 @@
       "paragraphs": [
         "don't solve problems; pursue opportunities"
       ],
-      "ageDays": 7,
+      "ageDays": 8,
       "weather": "overcast, 10°C",
       "heardId": "3952baa6"
     },
@@ -182,7 +204,7 @@
       "paragraphs": [
         "without evil there cannot be free will"
       ],
-      "ageDays": 8,
+      "ageDays": 9,
       "weather": "clear, 9°C",
       "heardId": "73b5f4e1"
     },
@@ -200,7 +222,7 @@
       "paragraphs": [
         "we don't own anything"
       ],
-      "ageDays": 9,
+      "ageDays": 10,
       "heardId": "678ec099"
     },
     {
@@ -217,7 +239,7 @@
       "paragraphs": [
         "every abundance creates a new scarcity"
       ],
-      "ageDays": 10,
+      "ageDays": 11,
       "weather": "overcast, 9°C",
       "heardId": "1084ef0e"
     },
@@ -235,7 +257,7 @@
       "paragraphs": [
         "exert your strength in this life to attain or else incur long aeons of further pain"
       ],
-      "ageDays": 11,
+      "ageDays": 12,
       "weather": "clear, 1°C",
       "kmFromStart": 9,
       "kmSinceLastEntry": 0,
@@ -255,7 +277,7 @@
       "paragraphs": [
         "you teach best what you most need to learn"
       ],
-      "ageDays": 12,
+      "ageDays": 13,
       "weather": "overcast, 6°C",
       "kmFromStart": 9,
       "kmSinceLastEntry": 0,
@@ -275,7 +297,7 @@
       "paragraphs": [
         "reflect weekly on the upward and downward energy flow of every action"
       ],
-      "ageDays": 13,
+      "ageDays": 14,
       "weather": "rain, 11°C",
       "kmFromStart": 9,
       "kmSinceLastEntry": 0,
@@ -295,7 +317,7 @@
       "paragraphs": [
         "existence is a thought of God and we are able to generate thoughts with our minds"
       ],
-      "ageDays": 14,
+      "ageDays": 15,
       "weather": "overcast, 7°C",
       "kmFromStart": 9,
       "kmSinceLastEntry": 0,
@@ -315,7 +337,7 @@
       "paragraphs": [
         "most things are useless"
       ],
-      "ageDays": 15,
+      "ageDays": 16,
       "weather": "clear, -2°C",
       "kmFromStart": 9,
       "kmSinceLastEntry": 0,
@@ -335,7 +357,7 @@
       "paragraphs": [
         "take care of one's temple to prevent evil of entering within"
       ],
-      "ageDays": 16,
+      "ageDays": 17,
       "weather": "overcast, 2°C",
       "kmFromStart": 9,
       "kmSinceLastEntry": 0,
@@ -355,7 +377,7 @@
       "paragraphs": [
         "God is to the world as the mind is to the body"
       ],
-      "ageDays": 17,
+      "ageDays": 18,
       "weather": "overcast, 6°C",
       "kmFromStart": 9,
       "kmSinceLastEntry": 0,
@@ -375,7 +397,7 @@
       "paragraphs": [
         "black was an elegant and auspicious color in the chinese mind"
       ],
-      "ageDays": 20,
+      "ageDays": 21,
       "weather": "overcast, 2°C",
       "kmFromStart": 9,
       "kmSinceLastEntry": 0,
@@ -395,7 +417,7 @@
       "paragraphs": [
         "time doesn't really exist but the tick tock is real"
       ],
-      "ageDays": 21,
+      "ageDays": 22,
       "weather": "overcast, 3°C",
       "kmFromStart": 9,
       "kmSinceLastEntry": 0,
@@ -415,7 +437,7 @@
       "paragraphs": [
         "pass by whatever you do not love"
       ],
-      "ageDays": 22,
+      "ageDays": 23,
       "weather": "light rain, 9°C",
       "kmFromStart": 9,
       "kmSinceLastEntry": 0,
@@ -435,7 +457,7 @@
       "paragraphs": [
         "no road is long with good companies"
       ],
-      "ageDays": 23,
+      "ageDays": 24,
       "weather": "light rain, 9°C",
       "kmFromStart": 9,
       "kmSinceLastEntry": 0,
@@ -455,7 +477,7 @@
       "paragraphs": [
         "attention is worship"
       ],
-      "ageDays": 24,
+      "ageDays": 25,
       "weather": "overcast, 6°C",
       "kmFromStart": 9,
       "kmSinceLastEntry": 0,
@@ -475,7 +497,7 @@
       "paragraphs": [
         "where your attention goes, your energy flows"
       ],
-      "ageDays": 25,
+      "ageDays": 26,
       "weather": "overcast, 9°C",
       "kmFromStart": 9,
       "kmSinceLastEntry": 0,
@@ -495,7 +517,7 @@
       "paragraphs": [
         "enjoy where ever the vibration of your heart takes you"
       ],
-      "ageDays": 27,
+      "ageDays": 28,
       "weather": "overcast, 10°C",
       "kmFromStart": 9,
       "kmSinceLastEntry": 0,
@@ -515,7 +537,7 @@
       "paragraphs": [
         "there is great attraction to shortcuts"
       ],
-      "ageDays": 28,
+      "ageDays": 29,
       "weather": "clear, 10°C",
       "kmFromStart": 9,
       "kmSinceLastEntry": 0,
@@ -535,7 +557,7 @@
       "paragraphs": [
         "human, harmony, heaven"
       ],
-      "ageDays": 29,
+      "ageDays": 30,
       "weather": "clear, 6°C",
       "kmFromStart": 9,
       "kmSinceLastEntry": 0,
@@ -555,7 +577,7 @@
       "paragraphs": [
         "creating without possessing, acting without expecting, guiding without interfering"
       ],
-      "ageDays": 30,
+      "ageDays": 31,
       "weather": "clear, 3°C",
       "kmFromStart": 9,
       "kmSinceLastEntry": 0,
@@ -575,7 +597,7 @@
       "paragraphs": [
         "it is important to differentiate between detachment and nonattachment"
       ],
-      "ageDays": 31,
+      "ageDays": 32,
       "weather": "overcast, 8°C",
       "kmFromStart": 9,
       "kmSinceLastEntry": 0,
@@ -595,7 +617,7 @@
       "paragraphs": [
         "when dream manifests certain way, listen and act"
       ],
-      "ageDays": 32,
+      "ageDays": 33,
       "weather": "clear, 6°C",
       "kmFromStart": 9,
       "kmSinceLastEntry": 0,
@@ -615,7 +637,7 @@
       "paragraphs": [
         "a problem is the difference between things as perceived and desired"
       ],
-      "ageDays": 33,
+      "ageDays": 34,
       "weather": "clear, 5°C",
       "kmFromStart": 9,
       "kmSinceLastEntry": 0,
@@ -635,7 +657,7 @@
       "paragraphs": [
         "a smile breads a smile"
       ],
-      "ageDays": 34,
+      "ageDays": 35,
       "weather": "overcast, 9°C",
       "kmFromStart": 9,
       "kmSinceLastEntry": 0,
@@ -655,7 +677,7 @@
       "paragraphs": [
         "one looks within and in time finds the measure and meaning of the universe"
       ],
-      "ageDays": 35,
+      "ageDays": 36,
       "weather": "overcast, 15°C",
       "kmFromStart": 9,
       "kmSinceLastEntry": 0,
@@ -675,7 +697,7 @@
       "paragraphs": [
         "recontextualize to remember the whole"
       ],
-      "ageDays": 36,
+      "ageDays": 37,
       "weather": "overcast, 11°C",
       "kmFromStart": 9,
       "kmSinceLastEntry": 0,
@@ -695,7 +717,7 @@
       "paragraphs": [
         "you should never fool anybody, and you are the easiest person to fool"
       ],
-      "ageDays": 37,
+      "ageDays": 38,
       "weather": "clear, 9°C",
       "kmFromStart": 9,
       "kmSinceLastEntry": 0,
@@ -715,7 +737,7 @@
       "paragraphs": [
         "do not mistake the technique for the goal"
       ],
-      "ageDays": 38,
+      "ageDays": 39,
       "weather": "overcast, 10°C",
       "kmFromStart": 9,
       "kmSinceLastEntry": 0,
@@ -735,7 +757,7 @@
       "paragraphs": [
         "courage is measured by one’s willingness to surrender"
       ],
-      "ageDays": 40,
+      "ageDays": 41,
       "weather": "clear, 9°C",
       "kmFromStart": 9,
       "kmSinceLastEntry": 0,
@@ -755,7 +777,7 @@
       "paragraphs": [
         "adding 'i' into the natural flow of life which runs everything \"ruins\" your life"
       ],
-      "ageDays": 41,
+      "ageDays": 42,
       "weather": "rain, 14°C",
       "kmFromStart": 9,
       "kmSinceLastEntry": 0,
@@ -775,7 +797,7 @@
       "paragraphs": [
         "happiness depends on others; bliss depends just on you"
       ],
-      "ageDays": 42,
+      "ageDays": 43,
       "weather": "overcast, 12°C",
       "kmFromStart": 9,
       "kmSinceLastEntry": 0,
@@ -795,7 +817,7 @@
       "paragraphs": [
         "be even-minded and cheerful under all circumstances"
       ],
-      "ageDays": 43,
+      "ageDays": 44,
       "weather": "clear, 6°C",
       "kmFromStart": 9,
       "kmSinceLastEntry": 0,
@@ -815,7 +837,7 @@
       "paragraphs": [
         "i walk the edge between sacred and absurd because that's where the transmission is cleanest"
       ],
-      "ageDays": 44,
+      "ageDays": 45,
       "weather": "overcast, 13°C",
       "kmFromStart": 9,
       "kmSinceLastEntry": 0,
@@ -835,7 +857,7 @@
       "paragraphs": [
         "observe what is trying to happen here and then try to create harmony from there"
       ],
-      "ageDays": 45,
+      "ageDays": 46,
       "weather": "light rain, 16°C",
       "kmFromStart": 9,
       "kmSinceLastEntry": 0,
@@ -855,7 +877,7 @@
       "paragraphs": [
         "mind deeply of the world and lightly of yourself"
       ],
-      "ageDays": 46,
+      "ageDays": 47,
       "weather": "overcast, 15°C",
       "kmFromStart": 9,
       "kmSinceLastEntry": 0,
@@ -875,7 +897,7 @@
       "paragraphs": [
         "live and let live is not enough; live and help live is not too much"
       ],
-      "ageDays": 47,
+      "ageDays": 48,
       "weather": "overcast, 19°C",
       "kmFromStart": 9,
       "kmSinceLastEntry": 0,
@@ -895,7 +917,7 @@
       "paragraphs": [
         "to follow, without halt, one aim"
       ],
-      "ageDays": 48,
+      "ageDays": 49,
       "weather": "overcast, 17°C",
       "kmFromStart": 9,
       "kmSinceLastEntry": 0,
@@ -915,7 +937,7 @@
       "paragraphs": [
         "healing starts from within and the result can be seen from the outside"
       ],
-      "ageDays": 49,
+      "ageDays": 50,
       "weather": "overcast, 10°C",
       "kmFromStart": 9,
       "kmSinceLastEntry": 0,
@@ -935,7 +957,7 @@
       "paragraphs": [
         "slowing down in a fast paced environment is good for the soul"
       ],
-      "ageDays": 50,
+      "ageDays": 51,
       "weather": "light rain, 15°C",
       "kmFromStart": 9,
       "kmSinceLastEntry": 0,
@@ -955,7 +977,7 @@
       "paragraphs": [
         "you are unique and yet one with existence"
       ],
-      "ageDays": 51,
+      "ageDays": 52,
       "weather": "overcast, 19°C",
       "kmFromStart": 9,
       "kmSinceLastEntry": 0,
@@ -975,7 +997,7 @@
       "paragraphs": [
         "in our everyday life, our thinking is 99% self-centered"
       ],
-      "ageDays": 52,
+      "ageDays": 53,
       "weather": "light rain, 18°C",
       "kmFromStart": 9,
       "kmSinceLastEntry": 0,
@@ -995,7 +1017,7 @@
       "paragraphs": [
         "things that matter most must never be at the mercy of things that matter least"
       ],
-      "ageDays": 54,
+      "ageDays": 55,
       "weather": "clear, 12°C",
       "kmFromStart": 9,
       "kmSinceLastEntry": 0,
@@ -1015,7 +1037,7 @@
       "paragraphs": [
         "always be receptive to life"
       ],
-      "ageDays": 55,
+      "ageDays": 56,
       "weather": "overcast, 14°C",
       "kmFromStart": 9,
       "kmSinceLastEntry": 0,
@@ -1035,7 +1057,7 @@
       "paragraphs": [
         "impersonalize the personal"
       ],
-      "ageDays": 56,
+      "ageDays": 57,
       "weather": "clear, 11°C",
       "kmFromStart": 9,
       "kmSinceLastEntry": 0,
@@ -1055,7 +1077,7 @@
       "paragraphs": [
         "good karma is toward moksha while bad karma is away from moksha"
       ],
-      "ageDays": 57,
+      "ageDays": 58,
       "weather": "overcast, 12°C",
       "kmFromStart": 9,
       "kmSinceLastEntry": 0,
@@ -1075,7 +1097,7 @@
       "paragraphs": [
         "the best way to find yourself is lose yourself in the service of others"
       ],
-      "ageDays": 58,
+      "ageDays": 59,
       "weather": "overcast, 17°C",
       "kmFromStart": 9,
       "kmSinceLastEntry": 0,
@@ -1095,7 +1117,7 @@
       "paragraphs": [
         "soul reminder is God remembrance"
       ],
-      "ageDays": 59,
+      "ageDays": 60,
       "weather": "overcast, 15°C",
       "kmFromStart": 9,
       "kmSinceLastEntry": 0,
@@ -1115,7 +1137,7 @@
       "paragraphs": [
         "that is how it seems to be"
       ],
-      "ageDays": 60,
+      "ageDays": 61,
       "weather": "clear, 14°C",
       "kmFromStart": 9,
       "kmSinceLastEntry": 0,
@@ -1135,7 +1157,7 @@
       "paragraphs": [
         "cubes and circles run the universe"
       ],
-      "ageDays": 61,
+      "ageDays": 62,
       "weather": "clear, 14°C",
       "kmFromStart": 9,
       "kmSinceLastEntry": 0,
@@ -1155,7 +1177,7 @@
       "paragraphs": [
         "learning happens when placed in the right situation for a particular lesson"
       ],
-      "ageDays": 62,
+      "ageDays": 63,
       "weather": "clear, 15°C",
       "kmFromStart": 9,
       "kmSinceLastEntry": 0,
@@ -1175,7 +1197,7 @@
       "paragraphs": [
         "sometimes hard, sometimes easy - only difference is the minds perception"
       ],
-      "ageDays": 63,
+      "ageDays": 64,
       "weather": "clear, 15°C",
       "kmFromStart": 9,
       "kmSinceLastEntry": 0,
@@ -1195,7 +1217,7 @@
       "paragraphs": [
         "past karma is surfaced in the present through life"
       ],
-      "ageDays": 64,
+      "ageDays": 65,
       "weather": "clear, 11°C",
       "kmFromStart": 9,
       "kmSinceLastEntry": 0,
@@ -1215,7 +1237,7 @@
       "paragraphs": [
         "appeal to interest and not to reason"
       ],
-      "ageDays": 65,
+      "ageDays": 66,
       "weather": "clear, 13°C",
       "kmFromStart": 9,
       "kmSinceLastEntry": 0,
@@ -1235,7 +1257,7 @@
       "paragraphs": [
         "we shall never understand each other until we reduce the language to seven words"
       ],
-      "ageDays": 66,
+      "ageDays": 67,
       "weather": "light rain, 15°C",
       "kmFromStart": 9,
       "kmSinceLastEntry": 0,
@@ -1255,7 +1277,7 @@
       "paragraphs": [
         "three layers deep in all things"
       ],
-      "ageDays": 69,
+      "ageDays": 70,
       "weather": "overcast, 13°C",
       "kmFromStart": 9,
       "kmSinceLastEntry": 0,
@@ -1275,7 +1297,7 @@
       "paragraphs": [
         "God and Guru create the right situation for a disciple's spiritual growth"
       ],
-      "ageDays": 70,
+      "ageDays": 71,
       "weather": "clear, 16°C",
       "kmFromStart": 9,
       "kmSinceLastEntry": 0,
@@ -1295,7 +1317,7 @@
       "paragraphs": [
         "a doctor only knows so much compared to Divine healing"
       ],
-      "ageDays": 71,
+      "ageDays": 72,
       "weather": "overcast, 16°C",
       "kmFromStart": 9,
       "kmSinceLastEntry": 0,
@@ -1315,7 +1337,7 @@
       "paragraphs": [
         "teachings about the way of virtue is deep"
       ],
-      "ageDays": 72,
+      "ageDays": 73,
       "weather": "rain, 14°C",
       "kmFromStart": 9,
       "kmSinceLastEntry": 0,
@@ -1335,7 +1357,7 @@
       "paragraphs": [
         "be like a chime without the wind"
       ],
-      "ageDays": 73,
+      "ageDays": 74,
       "weather": "light rain, 18°C",
       "kmFromStart": 9,
       "kmSinceLastEntry": 0,
@@ -1355,7 +1377,7 @@
       "paragraphs": [
         "repeated actions create remembrance becomes habits"
       ],
-      "ageDays": 74,
+      "ageDays": 75,
       "weather": "overcast, 18°C",
       "kmFromStart": 9,
       "kmSinceLastEntry": 0,
@@ -1375,7 +1397,7 @@
       "paragraphs": [
         "sleeping and resting is different in realms"
       ],
-      "ageDays": 75,
+      "ageDays": 76,
       "weather": "light rain, 18°C",
       "kmFromStart": 9,
       "kmSinceLastEntry": 0,
@@ -1395,7 +1417,7 @@
       "paragraphs": [
         "sensations are just outputs from sensors - none of them are real"
       ],
-      "ageDays": 76,
+      "ageDays": 77,
       "weather": "overcast, 18°C",
       "kmFromStart": 9,
       "kmSinceLastEntry": 0,
@@ -1415,7 +1437,7 @@
       "paragraphs": [
         "secret to freedom and happiness is to cease to cherish your opinions"
       ],
-      "ageDays": 77,
+      "ageDays": 78,
       "weather": "clear, 16°C",
       "kmFromStart": 9,
       "kmSinceLastEntry": 0,
@@ -1435,7 +1457,7 @@
       "paragraphs": [
         "Divine Mother may Thy love being peace and harmony to all"
       ],
-      "ageDays": 78,
+      "ageDays": 79,
       "weather": "light rain, 18°C",
       "kmFromStart": 9,
       "kmSinceLastEntry": 0,
@@ -1455,7 +1477,7 @@
       "paragraphs": [
         "one's dharma is moksha"
       ],
-      "ageDays": 79,
+      "ageDays": 80,
       "weather": "overcast, 16°C",
       "kmFromStart": 9,
       "kmSinceLastEntry": 0,
@@ -1475,7 +1497,7 @@
       "paragraphs": [
         "man is an interior castle with seven dwelling places in whom God lives"
       ],
-      "ageDays": 80,
+      "ageDays": 81,
       "weather": "overcast, 17°C",
       "kmFromStart": 9,
       "kmSinceLastEntry": 0,
@@ -1495,7 +1517,7 @@
       "paragraphs": [
         "those who play the game do not see as clearly as those who watch"
       ],
-      "ageDays": 81,
+      "ageDays": 82,
       "weather": "overcast, 18°C",
       "kmFromStart": 9,
       "kmSinceLastEntry": 0,
@@ -1515,7 +1537,7 @@
       "paragraphs": [
         "the feeling of being understood emanates tears from the heart"
       ],
-      "ageDays": 82,
+      "ageDays": 83,
       "weather": "light rain, 19°C",
       "kmFromStart": 9,
       "kmSinceLastEntry": 0,
@@ -1535,7 +1557,7 @@
       "paragraphs": [
         "surrendering of positionalities is surrendering of ego in an illusory world"
       ],
-      "ageDays": 83,
+      "ageDays": 84,
       "weather": "overcast, 19°C",
       "kmFromStart": 9,
       "kmSinceLastEntry": 0,
@@ -1555,7 +1577,7 @@
       "paragraphs": [
         "once a man is set on his purpose, no one can take it away from him"
       ],
-      "ageDays": 84,
+      "ageDays": 85,
       "weather": "overcast, 18°C",
       "kmFromStart": 9,
       "kmSinceLastEntry": 0,
@@ -1575,7 +1597,7 @@
       "paragraphs": [
         "mind for others, no mind for yourself"
       ],
-      "ageDays": 85,
+      "ageDays": 86,
       "weather": "overcast, 17°C",
       "kmFromStart": 9,
       "kmSinceLastEntry": 0,
@@ -1595,7 +1617,7 @@
       "paragraphs": [
         "making the right cut somewhere between the support and collapse"
       ],
-      "ageDays": 86,
+      "ageDays": 87,
       "weather": "overcast, 18°C",
       "kmFromStart": 9,
       "kmSinceLastEntry": 0,
@@ -1615,7 +1637,7 @@
       "paragraphs": [
         "the objective of education is to teach self-reliance"
       ],
-      "ageDays": 87,
+      "ageDays": 88,
       "weather": "overcast, 20°C",
       "kmFromStart": 9,
       "kmSinceLastEntry": 0,
@@ -1635,7 +1657,7 @@
       "paragraphs": [
         "aggregation of marginal gains"
       ],
-      "ageDays": 88,
+      "ageDays": 89,
       "weather": "clear, 21°C",
       "kmFromStart": 9,
       "kmSinceLastEntry": 0,
@@ -1655,7 +1677,7 @@
       "paragraphs": [
         "an eye for an eye leaves the whole world blind"
       ],
-      "ageDays": 89,
+      "ageDays": 90,
       "weather": "overcast, 20°C",
       "kmFromStart": 9,
       "kmSinceLastEntry": 0,
@@ -1675,7 +1697,7 @@
       "paragraphs": [
         "only an idiot and a sage break man-made laws; they are nearest to the heart of God"
       ],
-      "ageDays": 90,
+      "ageDays": 91,
       "weather": "overcast, 19°C",
       "kmFromStart": 9,
       "kmSinceLastEntry": 0,
@@ -1695,7 +1717,7 @@
       "paragraphs": [
         "if the news is fake, imagine history"
       ],
-      "ageDays": 91,
+      "ageDays": 92,
       "weather": "light rain, 18°C",
       "kmFromStart": 9,
       "kmSinceLastEntry": 0,
@@ -1715,7 +1737,7 @@
       "paragraphs": [
         "reflection for even the most boring moments"
       ],
-      "ageDays": 92,
+      "ageDays": 93,
       "weather": "overcast, 17°C",
       "kmFromStart": 9,
       "kmSinceLastEntry": 0,
@@ -1735,7 +1757,7 @@
       "paragraphs": [
         "better late than never and action better than reaction"
       ],
-      "ageDays": 93,
+      "ageDays": 94,
       "weather": "overcast, 23°C",
       "kmFromStart": 9,
       "kmSinceLastEntry": 0,
@@ -1755,7 +1777,7 @@
       "paragraphs": [
         "wool, titanium, carbon fiber"
       ],
-      "ageDays": 94,
+      "ageDays": 95,
       "weather": "light rain, 20°C",
       "kmFromStart": 9,
       "kmSinceLastEntry": 0,
@@ -1775,7 +1797,7 @@
       "paragraphs": [
         "send with third-eye, receive with heart"
       ],
-      "ageDays": 95,
+      "ageDays": 96,
       "weather": "light rain, 19°C",
       "kmFromStart": 9,
       "kmSinceLastEntry": 0,
@@ -1795,7 +1817,7 @@
       "paragraphs": [
         "a sick man in bed only has one wish"
       ],
-      "ageDays": 96,
+      "ageDays": 97,
       "weather": "overcast, 20°C",
       "kmFromStart": 9,
       "kmSinceLastEntry": 0,
@@ -1815,7 +1837,7 @@
       "paragraphs": [
         "language has limited way of communication while opening up channels for misunderstandings"
       ],
-      "ageDays": 97,
+      "ageDays": 98,
       "weather": "light rain, 16°C",
       "kmFromStart": 9,
       "kmSinceLastEntry": 0,
@@ -1835,7 +1857,7 @@
       "paragraphs": [
         "saving souls is the name of the game"
       ],
-      "ageDays": 98,
+      "ageDays": 99,
       "weather": "overcast, 19°C",
       "kmFromStart": 9,
       "kmSinceLastEntry": 0,
@@ -1855,7 +1877,7 @@
       "paragraphs": [
         "there is nothing greater than the power of the mind"
       ],
-      "ageDays": 99,
+      "ageDays": 100,
       "weather": "overcast, 22°C",
       "kmFromStart": 9,
       "kmSinceLastEntry": 0,
@@ -1875,7 +1897,7 @@
       "paragraphs": [
         "do what works, not only at the moment, but long-lastingly"
       ],
-      "ageDays": 100,
+      "ageDays": 101,
       "weather": "clear, 21°C",
       "kmFromStart": 9,
       "kmSinceLastEntry": 0,
@@ -1895,7 +1917,7 @@
       "paragraphs": [
         "agitated chitta becomes restless wasted energy"
       ],
-      "ageDays": 101,
+      "ageDays": 102,
       "weather": "clear, 21°C",
       "kmFromStart": 9,
       "kmSinceLastEntry": 0,
@@ -1915,7 +1937,7 @@
       "paragraphs": [
         "all is process; all is change"
       ],
-      "ageDays": 102,
+      "ageDays": 103,
       "weather": "overcast, 22°C",
       "kmFromStart": 9,
       "kmSinceLastEntry": 0,
@@ -1935,7 +1957,7 @@
       "paragraphs": [
         "there can be no peace of mind without strength of mind"
       ],
-      "ageDays": 104,
+      "ageDays": 105,
       "weather": "overcast, 21°C",
       "kmFromStart": 9,
       "kmSinceLastEntry": 0,
@@ -1955,7 +1977,7 @@
       "paragraphs": [
         "be comfortable within your purse; extravagance will buy you discomfort"
       ],
-      "ageDays": 105,
+      "ageDays": 106,
       "weather": "overcast, 23°C",
       "kmFromStart": 9,
       "kmSinceLastEntry": 0,
@@ -1975,7 +1997,7 @@
       "paragraphs": [
         "familiarity plus impersonality breeds love"
       ],
-      "ageDays": 106,
+      "ageDays": 107,
       "weather": "clear, 23°C",
       "kmFromStart": 9,
       "kmSinceLastEntry": 0,
@@ -1995,7 +2017,7 @@
       "paragraphs": [
         "remembrance is a form of meeting; forgetfulness is a form of freedom"
       ],
-      "ageDays": 107,
+      "ageDays": 108,
       "weather": "clear, 22°C",
       "kmFromStart": 9,
       "kmSinceLastEntry": 0,
@@ -2015,7 +2037,7 @@
       "paragraphs": [
         "remove toxic people from your life and do it fast"
       ],
-      "ageDays": 108,
+      "ageDays": 109,
       "weather": "overcast, 22°C",
       "kmFromStart": 9,
       "kmSinceLastEntry": 0,
@@ -2035,7 +2057,7 @@
       "paragraphs": [
         "as the heart feels, the mind thinks"
       ],
-      "ageDays": 109,
+      "ageDays": 110,
       "weather": "overcast, 22°C",
       "kmFromStart": 9,
       "kmSinceLastEntry": 0,
@@ -2055,7 +2077,7 @@
       "paragraphs": [
         "deportment, countenance, and speech are essential to cultivate for one's character"
       ],
-      "ageDays": 110,
+      "ageDays": 111,
       "weather": "clear, 22°C",
       "kmFromStart": 9,
       "kmSinceLastEntry": 0,
@@ -2075,7 +2097,7 @@
       "paragraphs": [
         "birds born in cages think flying is a disease"
       ],
-      "ageDays": 111,
+      "ageDays": 112,
       "weather": "clear, 21°C",
       "kmFromStart": 9,
       "kmSinceLastEntry": 0,
@@ -2095,7 +2117,7 @@
       "paragraphs": [
         "center everywhere; circumference nowhere"
       ],
-      "ageDays": 112,
+      "ageDays": 113,
       "weather": "overcast, 21°C",
       "kmFromStart": 9,
       "kmSinceLastEntry": 0,
@@ -2115,7 +2137,7 @@
       "paragraphs": [
         "a peace beyond all understanding can be reached when still and calm"
       ],
-      "ageDays": 113,
+      "ageDays": 114,
       "weather": "clear, 21°C",
       "kmFromStart": 9,
       "kmSinceLastEntry": 0,
@@ -2135,7 +2157,7 @@
       "paragraphs": [
         "go positive; go first; and be constant in doing it"
       ],
-      "ageDays": 114,
+      "ageDays": 115,
       "weather": "overcast, 21°C",
       "kmFromStart": 9,
       "kmSinceLastEntry": 0,
@@ -2155,7 +2177,7 @@
       "paragraphs": [
         "it is not necessary to hope in order to persevere"
       ],
-      "ageDays": 115,
+      "ageDays": 116,
       "kmFromStart": 9,
       "kmSinceLastEntry": 0,
       "heardId": "d282555a"
@@ -2174,7 +2196,7 @@
       "paragraphs": [
         "joy is the solution, not the reward"
       ],
-      "ageDays": 117,
+      "ageDays": 118,
       "weather": "overcast, 21°C",
       "kmFromStart": 9,
       "kmSinceLastEntry": 0,
@@ -2194,7 +2216,7 @@
       "paragraphs": [
         "if you know your why you will find any how"
       ],
-      "ageDays": 118,
+      "ageDays": 119,
       "weather": "light rain, 19°C",
       "kmFromStart": 9,
       "kmSinceLastEntry": 0,
@@ -2214,7 +2236,7 @@
       "paragraphs": [
         "rich in kind; rich in mind"
       ],
-      "ageDays": 119,
+      "ageDays": 120,
       "weather": "overcast, 20°C",
       "kmFromStart": 9,
       "kmSinceLastEntry": 0,
@@ -2234,7 +2256,7 @@
       "paragraphs": [
         "constant consistency begets trust and trust can be broken by inconsistency"
       ],
-      "ageDays": 120,
+      "ageDays": 121,
       "weather": "overcast, 18°C",
       "kmFromStart": 9,
       "kmSinceLastEntry": 0,
@@ -2254,7 +2276,7 @@
       "paragraphs": [
         "evolve in consciousness"
       ],
-      "ageDays": 121,
+      "ageDays": 122,
       "weather": "overcast, 18°C",
       "kmFromStart": 9,
       "kmSinceLastEntry": 0,
@@ -2274,7 +2296,7 @@
       "paragraphs": [
         "sorrow looks back, worry looks around, faith looks up"
       ],
-      "ageDays": 122,
+      "ageDays": 123,
       "weather": "clear, 19°C",
       "kmFromStart": 9,
       "kmSinceLastEntry": 0,
@@ -2294,7 +2316,7 @@
       "paragraphs": [
         "personal finance is more personal than it is finance"
       ],
-      "ageDays": 123,
+      "ageDays": 124,
       "weather": "overcast, 21°C",
       "kmFromStart": 9,
       "kmSinceLastEntry": 0,
@@ -2314,7 +2336,7 @@
       "paragraphs": [
         "live simply so that others may simply live"
       ],
-      "ageDays": 126,
+      "ageDays": 127,
       "weather": "overcast, 23°C",
       "kmFromStart": 9,
       "kmSinceLastEntry": 0,
@@ -2334,7 +2356,7 @@
       "paragraphs": [
         "shakti has will of its own"
       ],
-      "ageDays": 127,
+      "ageDays": 128,
       "weather": "overcast, 23°C",
       "kmFromStart": 9,
       "kmSinceLastEntry": 0,
@@ -2354,7 +2376,7 @@
       "paragraphs": [
         "learn to be comfortable within your purse"
       ],
-      "ageDays": 128,
+      "ageDays": 129,
       "weather": "clear, 21°C",
       "kmFromStart": 9,
       "kmSinceLastEntry": 0,
@@ -2374,7 +2396,7 @@
       "paragraphs": [
         "the unexamined life is not worth living"
       ],
-      "ageDays": 130,
+      "ageDays": 131,
       "weather": "clear, 24°C",
       "kmFromStart": 9,
       "kmSinceLastEntry": 0,
@@ -2394,7 +2416,7 @@
       "paragraphs": [
         "the mind is intrinsically incapable of discerning essence from appearance"
       ],
-      "ageDays": 131,
+      "ageDays": 132,
       "weather": "overcast, 24°C",
       "kmFromStart": 9,
       "kmSinceLastEntry": 0,
@@ -2414,7 +2436,7 @@
       "paragraphs": [
         "when ecstasy comes, everything goes"
       ],
-      "ageDays": 132,
+      "ageDays": 133,
       "weather": "clear, 22°C",
       "kmFromStart": 9,
       "kmSinceLastEntry": 0,
@@ -2434,7 +2456,7 @@
       "paragraphs": [
         "be totally empty to welcome the divine as a guest"
       ],
-      "ageDays": 133,
+      "ageDays": 134,
       "weather": "clear, 23°C",
       "kmFromStart": 9,
       "kmSinceLastEntry": 0,
@@ -2454,7 +2476,7 @@
       "paragraphs": [
         "Cedars stand in rows. A lamp burns in daylight. No one comes to relight it."
       ],
-      "ageDays": 134,
+      "ageDays": 135,
       "weather": "overcast, 22°C",
       "kmFromStart": 9,
       "kmSinceLastEntry": 5,
@@ -2475,7 +2497,7 @@
       "paragraphs": [
         "Rain finds the river. The river is already wet. Cedars lean toward the mountain."
       ],
-      "ageDays": 135,
+      "ageDays": 136,
       "weather": "light rain, 28°C",
       "kmFromStart": 4,
       "kmSinceLastEntry": 2.6,
@@ -2496,7 +2518,7 @@
       "paragraphs": [
         "gratefulness is being willing to surrender to life's flow"
       ],
-      "ageDays": 136,
+      "ageDays": 137,
       "weather": "overcast, 28°C",
       "kmFromStart": 1.4,
       "kmSinceLastEntry": 1.4,
@@ -2516,7 +2538,7 @@
       "paragraphs": [
         "today's debts are tomorrow's profits"
       ],
-      "ageDays": 137,
+      "ageDays": 138,
       "weather": "overcast, 30°C",
       "kmFromStart": 0,
       "kmSinceLastEntry": 0,
@@ -2536,7 +2558,7 @@
       "paragraphs": [
         "you are loved and cherished, dearly, forever"
       ],
-      "ageDays": 138,
+      "ageDays": 139,
       "weather": "overcast, 26°C",
       "kmFromStart": 1080.5,
       "kmSinceLastEntry": 12.299999999999955,
@@ -2556,7 +2578,7 @@
       "paragraphs": [
         "The gate stands open. A camphor leaf falls. The cloud does not move."
       ],
-      "ageDays": 139,
+      "ageDays": 140,
       "weather": "overcast, 29°C",
       "kmFromStart": 1068.2,
       "kmSinceLastEntry": 7,
@@ -2577,7 +2599,7 @@
       "paragraphs": [
         "patience is surrender is harmony"
       ],
-      "ageDays": 140,
+      "ageDays": 141,
       "weather": "clear, 30°C",
       "kmFromStart": 1061.2,
       "kmSinceLastEntry": 6.5,
@@ -2597,7 +2619,7 @@
       "paragraphs": [
         "A chestnut opens on the stone. The sword peaks keep still. No hand near it."
       ],
-      "ageDays": 141,
+      "ageDays": 142,
       "weather": "clear, 28°C",
       "kmFromStart": 1054.7,
       "kmSinceLastEntry": 5.400000000000091,
@@ -2618,7 +2640,7 @@
       "paragraphs": [
         "relax and release to shift polarity"
       ],
-      "ageDays": 142,
+      "ageDays": 143,
       "weather": "overcast, 27°C",
       "kmFromStart": 1049.3,
       "kmSinceLastEntry": 14.099999999999909,
@@ -2638,7 +2660,7 @@
       "paragraphs": [
         "maintenance of the body is important"
       ],
-      "ageDays": 143,
+      "ageDays": 144,
       "weather": "clear, 29°C",
       "kmFromStart": 1035.2,
       "kmSinceLastEntry": 11.5,
@@ -2658,7 +2680,7 @@
       "paragraphs": [
         "Mist in the cedars. The bronze beast at the gate keeps its mouth open. Nothing goes in."
       ],
-      "ageDays": 144,
+      "ageDays": 145,
       "weather": "overcast, 25°C",
       "kmFromStart": 1023.7,
       "kmSinceLastEntry": 5,
@@ -2679,7 +2701,7 @@
       "paragraphs": [
         "still mind, stills minds"
       ],
-      "ageDays": 145,
+      "ageDays": 146,
       "weather": "overcast, 27°C",
       "kmFromStart": 1018.7,
       "kmSinceLastEntry": 6.5,
@@ -2699,7 +2721,7 @@
       "paragraphs": [
         "calmly active and actively calm"
       ],
-      "ageDays": 146,
+      "ageDays": 147,
       "weather": "overcast, 27°C",
       "kmFromStart": 1012.2,
       "kmSinceLastEntry": 6.900000000000091,
@@ -2719,7 +2741,7 @@
       "paragraphs": [
         "energy begets more energy"
       ],
-      "ageDays": 147,
+      "ageDays": 148,
       "weather": "overcast, 28°C",
       "kmFromStart": 1005.3,
       "kmSinceLastEntry": 5.899999999999977,
@@ -2739,7 +2761,7 @@
       "paragraphs": [
         "Overcast. A snail on the gatepost, going around, not up."
       ],
-      "ageDays": 148,
+      "ageDays": 149,
       "weather": "overcast, 28°C",
       "kmFromStart": 999.4,
       "kmSinceLastEntry": 7.199999999999932,
@@ -2760,7 +2782,7 @@
       "paragraphs": [
         "all a guru can do is to set the right environment to create the right situations"
       ],
-      "ageDays": 149,
+      "ageDays": 150,
       "weather": "overcast, 27°C",
       "kmFromStart": 992.2,
       "kmSinceLastEntry": 3.900000000000091,
@@ -2780,7 +2802,7 @@
       "paragraphs": [
         "when you see a good move, look for a better one"
       ],
-      "ageDays": 150,
+      "ageDays": 151,
       "weather": "overcast, 29°C",
       "kmFromStart": 988.3,
       "kmSinceLastEntry": 3.8999999999999773,
@@ -2800,7 +2822,7 @@
       "paragraphs": [
         "Under the temple, no light. A wall to follow. The duck goes down."
       ],
-      "ageDays": 151,
+      "ageDays": 152,
       "weather": "overcast, 26°C",
       "kmFromStart": 984.4,
       "kmSinceLastEntry": 3.7999999999999545,
@@ -2821,7 +2843,7 @@
       "paragraphs": [
         "A hill in the shape of a helmet. Moss takes it back."
       ],
-      "ageDays": 152,
+      "ageDays": 153,
       "weather": "overcast, 27°C",
       "kmFromStart": 980.6,
       "kmSinceLastEntry": 3.800000000000068,
@@ -2842,7 +2864,7 @@
       "paragraphs": [
         "The cliff leans out to look at the plain. The duck does the same."
       ],
-      "ageDays": 153,
+      "ageDays": 154,
       "weather": "overcast, 26°C",
       "kmFromStart": 976.8,
       "kmSinceLastEntry": 0.5,
@@ -2863,7 +2885,7 @@
       "paragraphs": [
         "An old camphor leans over the wall. Its shade arrives before the gate does."
       ],
-      "ageDays": 154,
+      "ageDays": 155,
       "weather": "overcast, 25°C",
       "kmFromStart": 976.3,
       "kmSinceLastEntry": 4.099999999999909,
@@ -2884,7 +2906,7 @@
       "paragraphs": [
         "Stairs climb the cliff. At the top, more stairs."
       ],
-      "ageDays": 155,
+      "ageDays": 156,
       "weather": "overcast, 23°C",
       "kmFromStart": 972.2,
       "kmSinceLastEntry": 11.300000000000068,
@@ -2905,7 +2927,7 @@
       "paragraphs": [
         "change your underlying magnetism and you can change your life"
       ],
-      "ageDays": 156,
+      "ageDays": 157,
       "weather": "overcast, 26°C",
       "kmFromStart": 960.9,
       "kmSinceLastEntry": 4.5,
@@ -2925,7 +2947,7 @@
       "paragraphs": [
         "stay true to an idea to let it guide you on where it wants to go"
       ],
-      "ageDays": 157,
+      "ageDays": 158,
       "weather": "overcast, 25°C",
       "kmFromStart": 956.4,
       "kmSinceLastEntry": 0,
@@ -2945,7 +2967,7 @@
       "paragraphs": [
         "An empty bowl on the altar. Nothing in it. That is what it holds."
       ],
-      "ageDays": 158,
+      "ageDays": 159,
       "weather": "overcast, 25°C",
       "kmFromStart": 956.4,
       "kmSinceLastEntry": 18.100000000000023,
@@ -2966,7 +2988,7 @@
       "paragraphs": [
         "Mist goes up the mountain. Rain comes down. The same water, going both ways."
       ],
-      "ageDays": 160,
+      "ageDays": 161,
       "weather": "overcast, 18°C",
       "kmFromStart": 938.3,
       "kmSinceLastEntry": 64.5,
@@ -2987,7 +3009,7 @@
       "paragraphs": [
         "how you do anything is how you do everything"
       ],
-      "ageDays": 162,
+      "ageDays": 163,
       "weather": "light rain, 26°C",
       "kmFromStart": 873.8,
       "kmSinceLastEntry": 3.199999999999932,
@@ -3007,7 +3029,7 @@
       "paragraphs": [
         "Marks scratched on the gatepost. Alone, nothing. Strung together, a road."
       ],
-      "ageDays": 163,
+      "ageDays": 164,
       "weather": "overcast, 24°C",
       "kmFromStart": 870.6,
       "kmSinceLastEntry": 1.3999999999999773,
@@ -3028,7 +3050,7 @@
       "paragraphs": [
         "the more you let go the more you receive"
       ],
-      "ageDays": 164,
+      "ageDays": 165,
       "weather": "overcast, 24°C",
       "kmFromStart": 869.2,
       "kmSinceLastEntry": 1.3000000000000682,
@@ -3048,7 +3070,7 @@
       "paragraphs": [
         "Wind fills the empty robe on the line. Nothing inside. Still it moves."
       ],
-      "ageDays": 166,
+      "ageDays": 167,
       "weather": "overcast, 23°C",
       "kmFromStart": 867.9,
       "kmSinceLastEntry": 9.600000000000023,
@@ -3069,7 +3091,7 @@
       "paragraphs": [
         "Fog swallows the mountain. The stone steps climb into it and do not stop."
       ],
-      "ageDays": 167,
+      "ageDays": 168,
       "weather": "light rain, 18°C",
       "kmFromStart": 858.3,
       "kmSinceLastEntry": 33.09999999999991,
@@ -3090,7 +3112,7 @@
       "paragraphs": [
         "The trail forks. The duck steps off it, into the wet grass."
       ],
-      "ageDays": 169,
+      "ageDays": 170,
       "weather": "light rain, 20°C",
       "kmFromStart": 825.2,
       "kmSinceLastEntry": 5.5,
@@ -3111,7 +3133,7 @@
       "paragraphs": [
         "Steam off the kettle. It climbs, bends, falls back as rain."
       ],
-      "ageDays": 171,
+      "ageDays": 172,
       "weather": "light rain, 20°C",
       "kmFromStart": 819.7,
       "kmSinceLastEntry": 6.400000000000091,
@@ -3132,7 +3154,7 @@
       "paragraphs": [
         "liquidity begets more liquidity; energy begets more energy"
       ],
-      "ageDays": 173,
+      "ageDays": 174,
       "weather": "light rain, 26°C",
       "kmFromStart": 813.3,
       "kmSinceLastEntry": 36.89999999999998,
@@ -3152,7 +3174,7 @@
       "paragraphs": [
         "being honest but fair is the best policy"
       ],
-      "ageDays": 175,
+      "ageDays": 176,
       "weather": "overcast, 21°C",
       "kmFromStart": 776.4,
       "kmSinceLastEntry": 11.199999999999932,
@@ -3172,7 +3194,7 @@
       "paragraphs": [
         "A stone in a closed hand. The hand opens on its own. The stone stays."
       ],
-      "ageDays": 176,
+      "ageDays": 177,
       "weather": "overcast, 23°C",
       "kmFromStart": 765.2,
       "kmSinceLastEntry": 2.800000000000068,
@@ -3193,7 +3215,7 @@
       "paragraphs": [
         "Rice cools in the bowl. A sparrow takes a grain. The bowl does not grow lighter."
       ],
-      "ageDays": 177,
+      "ageDays": 178,
       "weather": "overcast, 23°C",
       "kmFromStart": 762.4,
       "kmSinceLastEntry": 1.7999999999999545,
@@ -3214,7 +3236,7 @@
       "paragraphs": [
         "A seed on the temple step. No hand placed it. Green already in the crack."
       ],
-      "ageDays": 178,
+      "ageDays": 179,
       "weather": "overcast, 22°C",
       "kmFromStart": 760.6,
       "kmSinceLastEntry": 3.2000000000000455,
@@ -3235,7 +3257,7 @@
       "paragraphs": [
         "Pines stand at the gate. A well holds the sky. The water does not reach for it."
       ],
-      "ageDays": 179,
+      "ageDays": 180,
       "weather": "overcast, 20°C",
       "kmFromStart": 757.4,
       "kmSinceLastEntry": 4.399999999999977,
@@ -3256,7 +3278,7 @@
       "paragraphs": [
         "A broom leans on the gate. The gravel lies even. No one tends it now."
       ],
-      "ageDays": 180,
+      "ageDays": 181,
       "weather": "overcast, 23°C",
       "kmFromStart": 753,
       "kmSinceLastEntry": 0.8999999999999773,
@@ -3277,7 +3299,7 @@
       "paragraphs": [
         "i expect nothing; i can handle anything"
       ],
-      "ageDays": 181,
+      "ageDays": 182,
       "weather": "overcast, 21°C",
       "kmFromStart": 752.1,
       "kmSinceLastEntry": 29.5,
@@ -3297,7 +3319,7 @@
       "paragraphs": [
         "A hall clings to the cliff. The cliff holds the mountain. No one holds the cliff."
       ],
-      "ageDays": 182,
+      "ageDays": 183,
       "weather": "overcast, 17°C",
       "kmFromStart": 722.6,
       "kmSinceLastEntry": 8.399999999999977,
@@ -3318,7 +3340,7 @@
       "paragraphs": [
         "A cedar holds the slope. It asks the slope for nothing."
       ],
-      "ageDays": 183,
+      "ageDays": 184,
       "weather": "clear, 16°C",
       "kmFromStart": 714.2,
       "kmSinceLastEntry": 67.20000000000005,
@@ -3339,7 +3361,7 @@
       "paragraphs": [
         "invert, always invert"
       ],
-      "ageDays": 184,
+      "ageDays": 185,
       "weather": "overcast, 16°C",
       "kmFromStart": 647,
       "kmSinceLastEntry": 10.600000000000023,
@@ -3359,7 +3381,7 @@
       "paragraphs": [
         "Rain on one tile, then the next. The roof does not hurry to finish."
       ],
-      "ageDays": 185,
+      "ageDays": 186,
       "weather": "light rain, 18°C",
       "kmFromStart": 636.4,
       "kmSinceLastEntry": 2.6000000000000227,
@@ -3380,7 +3402,7 @@
       "paragraphs": [
         "suffering is required; misery is optional"
       ],
-      "ageDays": 186,
+      "ageDays": 187,
       "weather": "clear, 20°C",
       "kmFromStart": 633.8,
       "kmSinceLastEntry": 50.19999999999993,
@@ -3400,7 +3422,7 @@
       "paragraphs": [
         "Stream meets stream below the gate. Neither asks which is older. The water knows."
       ],
-      "ageDays": 187,
+      "ageDays": 188,
       "weather": "overcast, 23°C",
       "kmFromStart": 583.6,
       "kmSinceLastEntry": 25.800000000000068,
@@ -3421,7 +3443,7 @@
       "paragraphs": [
         "habit broken doesn't mean habit lost"
       ],
-      "ageDays": 188,
+      "ageDays": 189,
       "weather": "overcast, 21°C",
       "kmFromStart": 557.8,
       "kmSinceLastEntry": 53.099999999999966,
@@ -3441,7 +3463,7 @@
       "paragraphs": [
         "A lighthouse turns. No ship asks for it. The dark keeps coming."
       ],
-      "ageDays": 189,
+      "ageDays": 190,
       "weather": "unknown",
       "kmFromStart": 504.7,
       "kmSinceLastEntry": 80.69999999999999,
@@ -3462,7 +3484,7 @@
       "paragraphs": [
         "speed of communication has always been the key in supremacy"
       ],
-      "ageDays": 190,
+      "ageDays": 191,
       "weather": "overcast, 22°C",
       "kmFromStart": 424,
       "kmSinceLastEntry": 58.5,
@@ -3482,7 +3504,7 @@
       "paragraphs": [
         "Rain falls into the sea. Each drop vanishes where it lands. The sea does not fill."
       ],
-      "ageDays": 191,
+      "ageDays": 192,
       "weather": "rain, 23°C",
       "kmFromStart": 365.5,
       "kmSinceLastEntry": 13.899999999999977,
@@ -3503,7 +3525,7 @@
       "paragraphs": [
         "The stone step is worn smooth. Each foot finds the hollow the last foot leaves."
       ],
-      "ageDays": 192,
+      "ageDays": 193,
       "weather": "overcast, 20°C",
       "kmFromStart": 351.6,
       "kmSinceLastEntry": 9.800000000000011,
@@ -3524,7 +3546,7 @@
       "paragraphs": [
         "God works in mysterious and wondrous ways"
       ],
-      "ageDays": 193,
+      "ageDays": 194,
       "weather": "clear, 22°C",
       "kmFromStart": 341.8,
       "kmSinceLastEntry": 6.300000000000011,
@@ -3544,7 +3566,7 @@
       "paragraphs": [
         "A feather drops on the stones. The wind takes it. Nothing here asks to be carried."
       ],
-      "ageDays": 194,
+      "ageDays": 195,
       "weather": "overcast, 24°C",
       "kmFromStart": 335.5,
       "kmSinceLastEntry": 13.199999999999989,
@@ -3565,7 +3587,7 @@
       "paragraphs": [
         "Light through bamboo. The shadows move. The bamboo does not."
       ],
-      "ageDays": 196,
+      "ageDays": 197,
       "weather": "overcast, 23°C",
       "kmFromStart": 322.3,
       "kmSinceLastEntry": 5.699999999999989,
@@ -3586,7 +3608,7 @@
       "paragraphs": [
         "quiet environment brings peace of mind and deep work"
       ],
-      "ageDays": 197,
+      "ageDays": 198,
       "weather": "light rain, 22°C",
       "kmFromStart": 316.6,
       "kmSinceLastEntry": 6.900000000000034,
@@ -3606,7 +3628,7 @@
       "paragraphs": [
         "Cedar pillars hold the gate. A swallow turns inside the eaves. The wood does not move."
       ],
-      "ageDays": 198,
+      "ageDays": 199,
       "weather": "unknown",
       "kmFromStart": 309.7,
       "kmSinceLastEntry": 9.199999999999989,
@@ -3627,7 +3649,7 @@
       "paragraphs": [
         "Mist sits on the temple roof. The tiles stay where they are. No one asks them to."
       ],
-      "ageDays": 199,
+      "ageDays": 200,
       "weather": "overcast, 21°C",
       "kmFromStart": 300.5,
       "kmSinceLastEntry": 37.5,
@@ -3648,7 +3670,7 @@
       "paragraphs": [
         "flash of an image in the mind comes from where?"
       ],
-      "ageDays": 200,
+      "ageDays": 201,
       "weather": "overcast, 18°C",
       "kmFromStart": 263,
       "kmSinceLastEntry": 31.30000000000001,
@@ -3668,7 +3690,7 @@
       "paragraphs": [
         "Stone steps climb from the harbor. A boat returns. No hand on the tiller."
       ],
-      "ageDays": 202,
+      "ageDays": 203,
       "weather": "overcast, 22°C",
       "kmFromStart": 231.7,
       "kmSinceLastEntry": 6.5,
@@ -3689,7 +3711,7 @@
       "paragraphs": [
         "one, two, or out"
       ],
-      "ageDays": 203,
+      "ageDays": 204,
       "weather": "overcast, 23°C",
       "kmFromStart": 225.2,
       "kmSinceLastEntry": 75.39999999999998,
@@ -3709,7 +3731,7 @@
       "paragraphs": [
         "Rain falls on the healing temple's steps. Coins darken under water. The stairs forget which year is which."
       ],
-      "ageDays": 204,
+      "ageDays": 205,
       "weather": "light rain, 23°C",
       "kmFromStart": 149.8,
       "kmSinceLastEntry": 30.60000000000001,
@@ -3730,7 +3752,7 @@
       "paragraphs": [
         "The cable car hums up the mountain. Empty. The dragon stays in its rock."
       ],
-      "ageDays": 206,
+      "ageDays": 207,
       "weather": "clear, 17°C",
       "kmFromStart": 119.2,
       "kmSinceLastEntry": 6.700000000000003,
@@ -3751,7 +3773,7 @@
       "paragraphs": [
         "transmission of teachings only happens by creating the right situation to receive the teaching"
       ],
-      "ageDays": 207,
+      "ageDays": 208,
       "weather": "clear, 17°C",
       "kmFromStart": 112.5,
       "kmSinceLastEntry": 13.099999999999994,
@@ -3771,7 +3793,7 @@
       "paragraphs": [
         "The river moves. The reflected mountain does not. Both stay where they are."
       ],
-      "ageDays": 208,
+      "ageDays": 209,
       "weather": "overcast, 20°C",
       "kmFromStart": 99.4,
       "kmSinceLastEntry": 4,
@@ -3792,7 +3814,7 @@
       "paragraphs": [
         "drama involves emotions which are delusions"
       ],
-      "ageDays": 209,
+      "ageDays": 210,
       "weather": "clear, 19°C",
       "kmFromStart": 95.4,
       "kmSinceLastEntry": 16.80000000000001,
@@ -3812,7 +3834,7 @@
       "paragraphs": [
         "The bucket goes down. Comes up. Goes down. Comes up. The well keeps it."
       ],
-      "ageDays": 210,
+      "ageDays": 211,
       "weather": "overcast, 20°C",
       "kmFromStart": 78.6,
       "kmSinceLastEntry": 2.799999999999997,
@@ -3833,7 +3855,7 @@
       "paragraphs": [
         "A stone bowl of rainwater. Birds drink, then leave it for the sky."
       ],
-      "ageDays": 211,
+      "ageDays": 212,
       "weather": "overcast, 20°C",
       "kmFromStart": 75.8,
       "kmSinceLastEntry": 1.7999999999999972,
@@ -3854,7 +3876,7 @@
       "paragraphs": [
         "A stone basin. The water inside holds the sky. Nothing else stirs."
       ],
-      "ageDays": 212,
+      "ageDays": 213,
       "weather": "overcast, 20°C",
       "kmFromStart": 74,
       "kmSinceLastEntry": 0.7999999999999972,
@@ -3875,7 +3897,7 @@
       "paragraphs": [
         "The kanji say eternal happiness. The rain says nothing."
       ],
-      "ageDays": 213,
+      "ageDays": 214,
       "weather": "clear, 15°C",
       "kmFromStart": 73.2,
       "kmSinceLastEntry": 2.299999999999997,
@@ -3896,7 +3918,7 @@
       "paragraphs": [
         "whole is greater than the sum of the parts"
       ],
-      "ageDays": 214,
+      "ageDays": 215,
       "kmFromStart": 70.9,
       "kmSinceLastEntry": 0,
       "heardId": "909e3310"
@@ -3915,7 +3937,7 @@
       "paragraphs": [
         "there is nothing you can do wrong"
       ],
-      "ageDays": 215,
+      "ageDays": 216,
       "kmFromStart": 70.9,
       "kmSinceLastEntry": 0,
       "heardId": "bdd941ba"
@@ -3934,7 +3956,7 @@
       "paragraphs": [
         "attention is the beginning of devotion"
       ],
-      "ageDays": 216,
+      "ageDays": 217,
       "kmFromStart": 70.9,
       "kmSinceLastEntry": 0,
       "heardId": "100ac6ee"
@@ -3953,7 +3975,7 @@
       "paragraphs": [
         "connecting the dots is only possible through reflection"
       ],
-      "ageDays": 217,
+      "ageDays": 218,
       "kmFromStart": 70.9,
       "kmSinceLastEntry": 0,
       "heardId": "8c39797a"
@@ -3972,7 +3994,7 @@
       "paragraphs": [
         "mind generates thoughts is akin to God creating everything in His dream"
       ],
-      "ageDays": 218,
+      "ageDays": 219,
       "kmFromStart": 70.9,
       "kmSinceLastEntry": 0,
       "heardId": "c710ee24"
@@ -3991,7 +4013,7 @@
       "paragraphs": [
         "A bell here. A bell there. Same name on both gates."
       ],
-      "ageDays": 219,
+      "ageDays": 220,
       "weather": "overcast, 15°C",
       "kmFromStart": 70.9,
       "kmSinceLastEntry": 20.800000000000004
@@ -4010,7 +4032,7 @@
       "paragraphs": [
         "Stone steps, slick with rain. Moss fills what feet have worn."
       ],
-      "ageDays": 221,
+      "ageDays": 222,
       "weather": "light rain, 18°C",
       "kmFromStart": 50.1,
       "kmSinceLastEntry": 12.899999999999999
@@ -4029,7 +4051,7 @@
       "paragraphs": [
         "Wisteria over the gate. Bees enter, leave, enter again."
       ],
-      "ageDays": 222,
+      "ageDays": 223,
       "weather": "overcast, 18°C",
       "kmFromStart": 37.2,
       "kmSinceLastEntry": 9.300000000000004
@@ -4048,7 +4070,7 @@
       "paragraphs": [
         "Cloth on the bench. The wind lifts one corner."
       ],
-      "ageDays": 223,
+      "ageDays": 224,
       "weather": "overcast, 14°C",
       "kmFromStart": 27.9,
       "kmSinceLastEntry": 3.799999999999997
@@ -4067,7 +4089,7 @@
       "paragraphs": [
         "Rain across the rooftiles. Each tile drinks once and holds nothing."
       ],
-      "ageDays": 224,
+      "ageDays": 225,
       "weather": "rain, 16°C",
       "kmFromStart": 24.1,
       "kmSinceLastEntry": 7.800000000000001
@@ -4086,7 +4108,7 @@
       "paragraphs": [
         "Steam rises from a stone basin. Nothing asks where it goes."
       ],
-      "ageDays": 227,
+      "ageDays": 228,
       "weather": "overcast, 18°C",
       "kmFromStart": 16.3,
       "kmSinceLastEntry": 5.300000000000001
@@ -4105,7 +4127,7 @@
       "paragraphs": [
         "Rain finds the stone lantern. The lantern keeps its shape."
       ],
-      "ageDays": 228,
+      "ageDays": 229,
       "weather": "rain, 14°C",
       "kmFromStart": 11,
       "kmSinceLastEntry": 2
@@ -4124,7 +4146,7 @@
       "paragraphs": [
         "A bell. No wind. The bell waits."
       ],
-      "ageDays": 229,
+      "ageDays": 230,
       "weather": "clear, 15°C",
       "kmFromStart": 9,
       "kmSinceLastEntry": 5
@@ -4143,7 +4165,7 @@
       "paragraphs": [
         "A bucket by the well. The rope is old. The water is older."
       ],
-      "ageDays": 230,
+      "ageDays": 231,
       "weather": "overcast, 15°C",
       "kmFromStart": 4,
       "kmSinceLastEntry": 2.6
@@ -4162,7 +4184,7 @@
       "paragraphs": [
         "Moss on the step. Older than the step."
       ],
-      "ageDays": 231,
+      "ageDays": 232,
       "weather": "overcast, 14°C",
       "kmFromStart": 1.4,
       "kmSinceLastEntry": 1.4
@@ -4181,7 +4203,7 @@
       "paragraphs": [
         "The gate. The gate was always going to be open."
       ],
-      "ageDays": 232,
+      "ageDays": 233,
       "kmFromStart": 0
     }
   ],

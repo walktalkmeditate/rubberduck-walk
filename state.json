@@ -1,12 +1,12 @@
 {
   "route": "kumano-kodo-nakahechi",
-  "stage": 1,
-  "stageName": "Takijiri-oji",
+  "stage": 2,
+  "stageName": "Takahara",
   "coords": [
-    135.504,
-    33.776
+    135.5293252,
+    33.7942677
   ],
   "mode": "walking",
   "modeEnteredAt": "2026-12-10",
-  "lastAdvancedAt": "2026-12-10"
+  "lastAdvancedAt": "2026-12-11"
 }
