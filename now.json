@@ -1,27 +1,27 @@
 {
-  "updatedAt": "2026-12-11T13:03:39Z",
+  "updatedAt": "2026-12-12T13:03:37Z",
   "context": {
     "route": "kumano-kodo-nakahechi",
-    "stage": 2,
-    "stageName": "Takahara",
+    "stage": 3,
+    "stageName": "Chikatsuyu-oji",
     "duckMode": "walking"
   },
   "bullets": [
     {
-      "kind": "walk",
-      "text": "🍃 duck climbed to takahara. old camphors, small shrine. a leaf landed on the duck and the duck accepted the promotion to ground."
+      "kind": "feeling",
+      "text": "six degrees and clear. cold enough that wanting tea counts as a personality."
     },
     {
-      "kind": "wisdom",
-      "text": "a thing stops offending you and turns into a chair."
+      "kind": "walk",
+      "text": "〰️ duck came down into chikatsuyu-oji and said nothing. carried one line instead: desire and let go. the river did both before breakfast."
     },
     {
       "kind": "noticing",
-      "text": "clear, ten degrees. yesterday's puddle has gone home without its shape."
+      "text": "yesterday's leaf is gone from the duck. no forwarding address."
     },
     {
-      "kind": "silly",
-      "text": "the leaf has not filed any paperwork. it may be there until spring."
+      "kind": "doing",
+      "text": "holding a cup with both hands like it owes me rent."
     }
   ]
 }

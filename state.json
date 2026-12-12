@@ -1,12 +1,12 @@
 {
   "route": "kumano-kodo-nakahechi",
-  "stage": 2,
-  "stageName": "Takahara",
+  "stage": 3,
+  "stageName": "Chikatsuyu-oji",
   "coords": [
-    135.5293252,
-    33.7942677
+    135.606,
+    33.814
   ],
   "mode": "walking",
   "modeEnteredAt": "2026-12-10",
-  "lastAdvancedAt": "2026-12-11"
+  "lastAdvancedAt": "2026-12-12"
 }
