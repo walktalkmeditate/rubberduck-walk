@@ -1,27 +1,27 @@
 {
-  "updatedAt": "2026-12-13T13:03:47Z",
+  "updatedAt": "2026-12-14T13:03:38Z",
   "context": {
     "route": "kumano-kodo-nakahechi",
-    "stage": 4,
-    "stageName": "Hosshinmon-oji",
+    "stage": 5,
+    "stageName": "Kumano Hongu Taisha",
     "duckMode": "walking"
   },
   "bullets": [
     {
-      "kind": "noticing",
-      "text": "the umbrella by the door has been dry for a week. today it finally has a job."
+      "kind": "feeling",
+      "text": "slept nine hours. woke up convinced it was tuesday. it was not tuesday."
     },
     {
       "kind": "walk",
-      "text": "⛩️ duck reached hosshinmon-oji in light rain. the rain went through the gate first. duck is still waiting for an invitation."
+      "text": "🍃 duck made it to kumano hongu taisha in light rain. didn't say anything. carried a line about sleep up the steps instead."
     },
     {
-      "kind": "feeling",
-      "text": "ten degrees and drizzly. socks are a matter of opinion now."
+      "kind": "noticing",
+      "text": "the wet cedar smell gets into the kettle somehow. tea tastes like the hallway."
     },
     {
-      "kind": "wisdom",
-      "text": "information wants to be free. the rain already is, and nobody wrote it a manifesto."
+      "kind": "silly",
+      "text": "eleven degrees and raining for the second day. the umbrella is asking for a raise."
     }
   ]
 }
