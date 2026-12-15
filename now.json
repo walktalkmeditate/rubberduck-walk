@@ -1,27 +1,27 @@
 {
-  "updatedAt": "2026-12-14T13:03:38Z",
+  "updatedAt": "2026-12-15T13:03:46Z",
   "context": {
     "route": "kumano-kodo-nakahechi",
-    "stage": 5,
-    "stageName": "Kumano Hongu Taisha",
-    "duckMode": "walking"
+    "stage": 1,
+    "stageName": "Kumano Hayatama Taisha",
+    "duckMode": "completing"
   },
   "bullets": [
     {
-      "kind": "feeling",
-      "text": "slept nine hours. woke up convinced it was tuesday. it was not tuesday."
+      "kind": "noticing",
+      "text": "overcast since breakfast. the sky looks like the inside of a rice cooker lid."
     },
     {
       "kind": "walk",
-      "text": "🍃 duck made it to kumano hongu taisha in light rain. didn't say anything. carried a line about sleep up the steps instead."
+      "text": "◯ duck came downriver to kumano hayatama taisha. stood under the old nagi tree and kept quiet, carrying a line about letting others be others."
     },
     {
-      "kind": "noticing",
-      "text": "the wet cedar smell gets into the kettle somehow. tea tastes like the hallway."
+      "kind": "doing",
+      "text": "drying socks on the radiator. the radiator has opinions about wool."
     },
     {
-      "kind": "silly",
-      "text": "eleven degrees and raining for the second day. the umbrella is asking for a raise."
+      "kind": "wisdom",
+      "text": "the river reached the sea without asking anyone for directions."
     }
   ]
 }

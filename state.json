@@ -1,12 +1,12 @@
 {
   "route": "kumano-kodo-nakahechi",
-  "stage": 5,
-  "stageName": "Kumano Hongu Taisha",
+  "stage": 1,
+  "stageName": "Kumano Hayatama Taisha",
   "coords": [
-    135.774,
-    33.84
+    135.98489,
+    33.73138
   ],
-  "mode": "walking",
-  "modeEnteredAt": "2026-12-10",
-  "lastAdvancedAt": "2026-12-14"
+  "mode": "completing",
+  "modeEnteredAt": "2026-12-15",
+  "lastAdvancedAt": "2026-12-15"
 }
