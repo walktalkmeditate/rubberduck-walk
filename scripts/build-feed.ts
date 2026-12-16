@@ -5,9 +5,15 @@ import { buildFeed } from "../src/feed.ts";
 import { summarizeArchive } from "../src/archive.ts";
 import { writeRestArchive } from "../src/archive-io.ts";
 import { loadAllEntries, pruneOldEntries } from "../src/entries.ts";
+import { mainFeedItems, thresholdItems } from "../src/follow.ts";
+import { toAtom } from "../src/atom.ts";
+import { almanacEvents } from "../src/almanac.ts";
+import { toIcs } from "../src/ics.ts";
 import type { Archive, State, Route } from "../src/types.ts";
 
 const REPO_ROOT = path.resolve(import.meta.dirname, "..");
+const CDN_BASE = "https://cdn.jsdelivr.net/gh/walktalkmeditate/rubberduck-walk@main";
+const TAG = "tag:pilgrimapp.org,2026:walk";
 
 async function main() {
   const today = new Date().toISOString().slice(0, 10);
@@ -41,6 +47,18 @@ async function main() {
     JSON.stringify(feed, null, 2) + "\n"
   );
   console.log(`feed.json built — ${feed.entries.length} entries, duck at ${feed.duck.stageName}`);
+
+  const followItems = mainFeedItems(entries);
+  await writeFile(
+    path.join(REPO_ROOT, "feed.xml"),
+    toAtom({ id: `${TAG}/feed`, selfUrl: `${CDN_BASE}/feed.xml`, items: followItems }),
+  );
+  await writeFile(
+    path.join(REPO_ROOT, "thresholds.xml"),
+    toAtom({ id: `${TAG}/thresholds`, selfUrl: `${CDN_BASE}/thresholds.xml`, items: thresholdItems(entries) }),
+  );
+  await writeFile(path.join(REPO_ROOT, "almanac.ics"), toIcs(almanacEvents(state, route, today)));
+  console.log(`feed.xml, thresholds.xml, almanac.ics built — ${followItems.length} feed items`);
 }
 
 main().catch((err) => {

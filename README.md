@@ -7,6 +7,9 @@ One stage a day. Most days nothing happens. Some days a sentence.
 ## where to watch
 
 - **feed** — https://cdn.jsdelivr.net/gh/walktalkmeditate/rubberduck-walk@main/feed.json
+- **follow** — https://cdn.jsdelivr.net/gh/walktalkmeditate/rubberduck-walk@main/feed.xml (Atom: the duck's words; each rest arrives as one postcard when it sets out again)
+- **thresholds** — https://cdn.jsdelivr.net/gh/walktalkmeditate/rubberduck-walk@main/thresholds.xml (Atom: arrivals and departures only)
+- **almanac** — https://cdn.jsdelivr.net/gh/walktalkmeditate/rubberduck-walk@main/almanac.ics (calendar: the next arrival, or the rest and the new moon it may set out on)
 - **og card** — https://cdn.jsdelivr.net/gh/walktalkmeditate/rubberduck-walk@main/og-image.png (refreshed daily)
 - **web** — https://pilgrimapp.org/walk
 

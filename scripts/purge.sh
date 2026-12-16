@@ -13,6 +13,9 @@ PATHS=(
   "/${REPO}/state.json"
   "/${REPO}/og-image.png"
   "/${REPO}/now.json"
+  "/${REPO}/feed.xml"
+  "/${REPO}/thresholds.xml"
+  "/${REPO}/almanac.ics"
 )
 for f in archive/*.json; do
   [ -e "$f" ] && PATHS+=("/${REPO}/${f}")
