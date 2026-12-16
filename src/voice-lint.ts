@@ -1,3 +1,4 @@
+import { isRestView } from "./rest.ts";
 import type { Entry } from "./types.ts";
 
 export const GLYPH_PALETTE: readonly string[] = Object.freeze([
@@ -50,9 +51,8 @@ const MAX_WORDS = 20;
 
 function isExemptFromVoiceRules(entry: Entry): boolean {
   if (entry.kind === "letter") return true;
-  // A meditation carrying `heard` is a rest-day view in the duck's own voice;
-  // without it, the body is a pool line and is not the duck speaking.
-  return entry.kind === "meditation" && !entry.heard;
+  // A plain meditation's body is a pool line, not the duck speaking.
+  return entry.kind === "meditation" && !isRestView(entry);
 }
 
 function buildWordBoundaryRegex(words: readonly string[]): RegExp {
