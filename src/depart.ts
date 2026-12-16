@@ -15,6 +15,14 @@ export function firstDepartureDate(restedAt: string): string {
   return newMoonDates(earliest, addDays(earliest, 31))[0];
 }
 
+/** The new moon on which a duck resting since `restedAt` may next set out, as seen on `today`. */
+export function nextDepartureDate(restedAt: string, today: string): string {
+  const first = firstDepartureDate(restedAt);
+  const catchUpStart = addDays(today, -CATCH_UP_DAYS);
+  const from = first > catchUpStart ? first : catchUpStart;
+  return newMoonDates(from, addDays(from, 31))[0];
+}
+
 export function departureDue(state: State, today: string): boolean {
   if (state.mode !== "resting") return false;
   const first = firstDepartureDate(state.modeEnteredAt);

@@ -1,6 +1,6 @@
 import { test } from "node:test";
 import assert from "node:assert/strict";
-import { departureDue, firstDepartureDate } from "../src/depart.ts";
+import { departureDue, firstDepartureDate, nextDepartureDate } from "../src/depart.ts";
 import type { State } from "../src/types.ts";
 
 const resting = (modeEnteredAt: string): State => ({
@@ -40,4 +40,23 @@ test("not due before a full cycle has passed", () => {
 
 test("walking ducks are never due", () => {
   assert.equal(departureDue({ ...resting("2026-07-29"), mode: "walking" }, "2026-12-09"), false);
+});
+
+test("next departure during the Nachi rest is the February new moon", () => {
+  assert.equal(nextDepartureDate("2026-12-16", "2026-12-17"), "2027-02-06");
+});
+
+test("next departure stays on a missed moon through the catch-up window", () => {
+  assert.equal(nextDepartureDate("2026-12-16", "2027-02-07"), "2027-02-06");
+  assert.equal(nextDepartureDate("2026-12-16", "2027-02-08"), "2027-02-06");
+});
+
+test("next departure rolls to the following moon once catch-up has passed", () => {
+  assert.equal(nextDepartureDate("2026-12-16", "2027-02-09"), "2027-03-08");
+});
+
+test("next departure agrees with departureDue on the day it is due", () => {
+  const due = nextDepartureDate("2026-07-29", "2026-12-09");
+  assert.equal(due, "2026-12-09");
+  assert.equal(departureDue(resting("2026-07-29"), due), true);
 });
