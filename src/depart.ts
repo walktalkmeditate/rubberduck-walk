@@ -5,7 +5,7 @@ export const LUNAR_CYCLE_DAYS = 29.530588861;
 const CATCH_UP_DAYS = 2;
 const DAY_MS = 86400000;
 
-function addDays(iso: string, days: number): string {
+export function addDays(iso: string, days: number): string {
   return new Date(Date.parse(iso + "T00:00:00Z") + days * DAY_MS).toISOString().slice(0, 10);
 }
 

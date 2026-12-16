@@ -2,18 +2,16 @@
 import { mkdir, readdir, readFile, writeFile } from "node:fs/promises";
 import path from "node:path";
 import { buildFeed } from "../src/feed.ts";
-import { summarizeArchive } from "../src/archive.ts";
+import { CDN_BASE, summarizeArchive } from "../src/archive.ts";
 import { writeRestArchive } from "../src/archive-io.ts";
 import { loadAllEntries, pruneOldEntries } from "../src/entries.ts";
-import { mainFeedItems, thresholdItems } from "../src/follow.ts";
+import { TAG, mainFeedItems, thresholdItems } from "../src/follow.ts";
 import { toAtom } from "../src/atom.ts";
 import { almanacEvents } from "../src/almanac.ts";
 import { toIcs } from "../src/ics.ts";
 import type { Archive, State, Route } from "../src/types.ts";
 
 const REPO_ROOT = path.resolve(import.meta.dirname, "..");
-const CDN_BASE = "https://cdn.jsdelivr.net/gh/walktalkmeditate/rubberduck-walk@main";
-const TAG = "tag:pilgrimapp.org,2026:walk";
 
 async function main() {
   const today = new Date().toISOString().slice(0, 10);

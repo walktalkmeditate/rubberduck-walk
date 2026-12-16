@@ -2,7 +2,7 @@ import { isRestView } from "./rest.ts";
 import type { Entry } from "./types.ts";
 
 export const WALK_URL = "https://pilgrimapp.org/walk";
-const TAG = "tag:pilgrimapp.org,2026:walk";
+export const TAG = "tag:pilgrimapp.org,2026:walk";
 
 export interface FollowItem {
   id: string;
@@ -38,7 +38,9 @@ function postcards(entries: Entry[]): FollowItem[] {
   for (const e of ascending) {
     if (!isRestView(e)) continue;
     const key = `${e.route}/${e.stageName}`;
-    rests.set(key, [...(rests.get(key) ?? []), e]);
+    const run = rests.get(key);
+    if (run) run.push(e);
+    else rests.set(key, [e]);
   }
   const out: FollowItem[] = [];
   for (const restViews of rests.values()) {

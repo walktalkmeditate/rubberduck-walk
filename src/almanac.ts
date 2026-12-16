@@ -1,4 +1,4 @@
-import { nextDepartureDate } from "./depart.ts";
+import { addDays, nextDepartureDate } from "./depart.ts";
 import type { Route, State } from "./types.ts";
 
 export interface AlmanacEvent {
@@ -12,12 +12,7 @@ export interface AlmanacEvent {
   stamp: string;
 }
 
-const DAY_MS = 86400000;
 const UID_DOMAIN = "pilgrimapp.org";
-
-function addDays(iso: string, days: number): string {
-  return new Date(Date.parse(iso + "T00:00:00Z") + days * DAY_MS).toISOString().slice(0, 10);
-}
 
 function lastStage(route: Route) {
   return route.stages.reduce((a, b) => (b.index > a.index ? b : a));

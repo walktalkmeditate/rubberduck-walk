@@ -1,7 +1,8 @@
 import type { Archive, Entry, FeedEntry, PilgrimageSummary, Route, State } from "./types.ts";
 import { toFeedEntries } from "./feed.ts";
 
-export const ARCHIVE_BASE = "https://cdn.jsdelivr.net/gh/walktalkmeditate/rubberduck-walk@main/archive";
+export const CDN_BASE = "https://cdn.jsdelivr.net/gh/walktalkmeditate/rubberduck-walk@main";
+export const ARCHIVE_BASE = `${CDN_BASE}/archive`;
 
 const key = (e: FeedEntry) => `${e.date}|${e.kind}|${e.stageName}`;
 
