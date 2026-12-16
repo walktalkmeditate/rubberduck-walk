@@ -44,12 +44,11 @@ function postcards(entries: Entry[]): FollowItem[] {
   }
   const out: FollowItem[] = [];
   for (const restViews of rests.values()) {
-    const first = restViews[0];
     const last = restViews[restViews.length - 1];
     const setOut = ascending.find((e) => e.date > last.date && e.route !== last.route);
     if (!setOut) continue;
     out.push({
-      id: `${TAG}/rest/${first.route}/${first.date}`,
+      id: `${TAG}/rest/${last.route}/${setOut.date}`,
       date: setOut.date,
       title: `${last.glyph} ${last.stageName}`,
       link: WALK_URL,

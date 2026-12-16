@@ -24,9 +24,5 @@ export function nextDepartureDate(restedAt: string, today: string): string {
 }
 
 export function departureDue(state: State, today: string): boolean {
-  if (state.mode !== "resting") return false;
-  const first = firstDepartureDate(state.modeEnteredAt);
-  if (today < first) return false;
-  const recent = newMoonDates(addDays(today, -CATCH_UP_DAYS), today);
-  return recent.some((d) => d >= first);
+  return state.mode === "resting" && nextDepartureDate(state.modeEnteredAt, today) <= today;
 }

@@ -118,3 +118,11 @@ test("ids are stable and unique across builds", () => {
   assert.deepEqual(a, b);
   assert.equal(new Set(a).size, a.length);
 });
+
+test("a postcard keeps its id as its oldest views age out", () => {
+  const before = mainFeedItems([arrival, ...views, departure]).find((i) => i.id.includes("/rest/"));
+  const after = mainFeedItems([...views.slice(1), departure]).find((i) => i.id.includes("/rest/"));
+  assert.ok(before && after);
+  assert.equal(after.id, before.id);
+  assert.deepEqual(after.paragraphs, ["The falls in sun.", "A crow on the rail."]);
+});
