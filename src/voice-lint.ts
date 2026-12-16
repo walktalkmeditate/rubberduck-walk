@@ -48,7 +48,12 @@ const BANNED_ABSTRACTIONS = [
 const ADVICE_VERBS = ["remember", "notice", "try", "consider", "learn"];
 const MAX_WORDS = 20;
 
-const UNCONSTRAINED_KINDS = new Set(["letter", "meditation"]);
+function isExemptFromVoiceRules(entry: Entry): boolean {
+  if (entry.kind === "letter") return true;
+  // A meditation carrying `heard` is a rest-day view in the duck's own voice;
+  // without it, the body is a pool line and is not the duck speaking.
+  return entry.kind === "meditation" && !entry.heard;
+}
 
 function buildWordBoundaryRegex(words: readonly string[]): RegExp {
   const alternation = words.map(escapeRegex).join("|");
@@ -80,7 +85,7 @@ function countWords(body: string): number {
 }
 
 export function lintEntry(entry: Entry): LintIssue[] {
-  if (UNCONSTRAINED_KINDS.has(entry.kind)) {
+  if (isExemptFromVoiceRules(entry)) {
     return [];
   }
 

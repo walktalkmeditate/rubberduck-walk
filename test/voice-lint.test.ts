@@ -101,6 +101,39 @@ test("kind=letter returns no issues regardless of content", () => {
   assert.deepEqual(lintEntry(entry), []);
 });
 
+function makeView(body: string, overrides: Partial<Entry> = {}): Entry {
+  return makeEntry({
+    kind: "meditation" as EntryKind,
+    glyph: "💧",
+    heard: "a stone by the door, no one had moved it",
+    heardId: "8f2a7b91",
+    body,
+    ...overrides,
+  });
+}
+
+test("a rest-day view (meditation carrying heard) with a clean body passes", () => {
+  const entry = makeView("White water over the black rock. A crow on the rail does not look up.");
+  assert.deepEqual(lintEntry(entry), []);
+});
+
+test("a rest-day view in first person fails", () => {
+  const kinds = lintEntry(makeView("I watch the falls")).map((i) => i.kind);
+  assert.ok(kinds.includes("first-person"));
+});
+
+test("a rest-day view over twenty words fails", () => {
+  const body =
+    "The falls come down and down and down past the red pagoda and the cedars and the wet stones under the old wooden rail.";
+  const kinds = lintEntry(makeView(body)).map((i) => i.kind);
+  assert.ok(kinds.includes("word-count"));
+});
+
+test("a rest-day view with a glyph outside the palette fails", () => {
+  const kinds = lintEntry(makeView("Mist on the falls.", { glyph: "🦆" })).map((i) => i.kind);
+  assert.ok(kinds.includes("glyph-not-in-palette"));
+});
+
 test("meditation kind is exempt from voice rules", () => {
   // #given a meditation body with banned abstractions and digits — anything goes
   const entry = makeEntry({
