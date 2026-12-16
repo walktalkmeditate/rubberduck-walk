@@ -1,27 +1,27 @@
 {
-  "updatedAt": "2026-12-15T13:03:46Z",
+  "updatedAt": "2026-12-16T13:04:04Z",
   "context": {
     "route": "kumano-kodo-nakahechi",
-    "stage": 1,
-    "stageName": "Kumano Hayatama Taisha",
-    "duckMode": "completing"
+    "stage": 2,
+    "stageName": "Kumano Nachi Taisha",
+    "duckMode": "resting"
   },
   "bullets": [
     {
-      "kind": "noticing",
-      "text": "overcast since breakfast. the sky looks like the inside of a rice cooker lid."
+      "kind": "feeling",
+      "text": "the quiet after finishing something. like when the dishwasher stops and the kitchen gets bigger."
     },
     {
       "kind": "walk",
-      "text": "◯ duck came downriver to kumano hayatama taisha. stood under the old nagi tree and kept quiet, carrying a line about letting others be others."
+      "text": "💧 duck reached kumano nachi taisha and sat at the foot of the waterfall. route's done. the water didn't stop to say so."
     },
     {
       "kind": "doing",
-      "text": "drying socks on the radiator. the radiator has opinions about wool."
+      "text": "putting the walking shoes by the door, laces tucked in, as if they might leave without me."
     },
     {
-      "kind": "wisdom",
-      "text": "the river reached the sea without asking anyone for directions."
+      "kind": "noticing",
+      "text": "a crow on the shrine rail counted its feet twice. came up short both times, looked fine about it."
     }
   ]
 }

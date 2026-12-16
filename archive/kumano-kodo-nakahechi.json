@@ -1,0 +1,203 @@
+{
+  "route": "kumano-kodo-nakahechi",
+  "pilgrimage": "kumano-kodo",
+  "name": "Kumano Kodō",
+  "startedAt": "2026-12-09",
+  "restedAt": "2026-12-16",
+  "lastDate": "2026-12-16",
+  "km": 36,
+  "path": [
+    [
+      135.504,
+      33.776
+    ],
+    [
+      135.5293252,
+      33.7942677
+    ],
+    [
+      135.606,
+      33.814
+    ],
+    [
+      135.721,
+      33.862
+    ],
+    [
+      135.774,
+      33.84
+    ]
+  ],
+  "entries": [
+    {
+      "date": "2026-12-16",
+      "route": "kumano-kodo-nakahechi",
+      "stage": 2,
+      "stageName": "Kumano Nachi Taisha",
+      "coords": [
+        135.89017,
+        33.66858
+      ],
+      "kind": "threshold",
+      "glyph": "💧",
+      "paragraphs": [
+        "White water falls behind the red pagoda. It never arrives. The duck sits down at the bottom."
+      ],
+      "ageDays": 0,
+      "weather": "overcast, 10°C",
+      "heard": "dharma changes as consciousness changes",
+      "heardId": "c487c764",
+      "stageNameJa": "熊野那智大社"
+    },
+    {
+      "date": "2026-12-15",
+      "route": "kumano-kodo-nakahechi",
+      "stage": 1,
+      "stageName": "Kumano Hayatama Taisha",
+      "coords": [
+        135.98489,
+        33.73138
+      ],
+      "kind": "meditation",
+      "glyph": "◯",
+      "paragraphs": [
+        "allow me to be me; others to be others"
+      ],
+      "ageDays": 1,
+      "weather": "overcast, 12°C",
+      "heardId": "8125a5a4",
+      "stageNameJa": "熊野速玉大社"
+    },
+    {
+      "date": "2026-12-14",
+      "route": "kumano-kodo-nakahechi",
+      "stage": 5,
+      "stageName": "Kumano Hongu Taisha",
+      "coords": [
+        135.774,
+        33.84
+      ],
+      "kind": "meditation",
+      "glyph": "🍃",
+      "paragraphs": [
+        "time is relative especially in sleep"
+      ],
+      "ageDays": 2,
+      "weather": "light rain, 11°C",
+      "kmFromStart": 36,
+      "kmSinceLastEntry": 7.5,
+      "heardId": "c737ccb3",
+      "stageNameJa": "熊野本宮大社"
+    },
+    {
+      "date": "2026-12-13",
+      "route": "kumano-kodo-nakahechi",
+      "stage": 4,
+      "stageName": "Hosshinmon-oji",
+      "coords": [
+        135.721,
+        33.862
+      ],
+      "kind": "offering",
+      "glyph": "⛩️",
+      "paragraphs": [
+        "Rain falls through the gate without asking. The duck waits to be asked."
+      ],
+      "ageDays": 3,
+      "weather": "light rain, 10°C",
+      "kmFromStart": 28.5,
+      "kmSinceLastEntry": 15.9,
+      "heard": "information wants to be free",
+      "heardId": "0b9073f4",
+      "stageNameJa": "発心門王子"
+    },
+    {
+      "date": "2026-12-12",
+      "route": "kumano-kodo-nakahechi",
+      "stage": 3,
+      "stageName": "Chikatsuyu-oji",
+      "coords": [
+        135.606,
+        33.814
+      ],
+      "kind": "meditation",
+      "glyph": "〰️",
+      "paragraphs": [
+        "desire and let go"
+      ],
+      "ageDays": 4,
+      "weather": "clear, 6°C",
+      "kmFromStart": 12.6,
+      "kmSinceLastEntry": 9,
+      "heardId": "b56709cb",
+      "stageNameJa": "近露王子"
+    },
+    {
+      "date": "2026-12-11",
+      "route": "kumano-kodo-nakahechi",
+      "stage": 2,
+      "stageName": "Takahara",
+      "coords": [
+        135.5293252,
+        33.7942677
+      ],
+      "kind": "offering",
+      "glyph": "🍃",
+      "paragraphs": [
+        "Big camphors lean over a small shrine. A leaf lands on the duck. The duck is ground now."
+      ],
+      "ageDays": 5,
+      "weather": "clear, 10°C",
+      "kmFromStart": 3.6,
+      "kmSinceLastEntry": 3.6,
+      "heard": "when a thing no longer offends you it ceases to exist in its old way",
+      "heardId": "93e174f7",
+      "stageNameJa": "高原"
+    },
+    {
+      "date": "2026-12-10",
+      "route": "kumano-kodo-nakahechi",
+      "stage": 1,
+      "stageName": "Takijiri-oji",
+      "coords": [
+        135.504,
+        33.776
+      ],
+      "kind": "offering",
+      "glyph": "🌧️",
+      "paragraphs": [
+        "Cedar roots cross the trail like steps. The duck uses them as steps. Rain uses them as roots."
+      ],
+      "ageDays": 6,
+      "weather": "light rain, 14°C",
+      "kmFromStart": 0,
+      "kmSinceLastEntry": 0,
+      "heard": "emulate and then surpass",
+      "heardId": "ec8f90cb",
+      "stageNameJa": "滝尻王子"
+    },
+    {
+      "date": "2026-12-09",
+      "route": "kumano-kodo-nakahechi",
+      "stage": 1,
+      "stageName": "Takijiri-oji",
+      "coords": [
+        135.504,
+        33.776
+      ],
+      "kind": "threshold",
+      "glyph": "⛩️",
+      "paragraphs": [
+        "Rivers meet below the shrine. Neither asks where to go. The duck climbs the stone steps."
+      ],
+      "ageDays": 7,
+      "weather": "overcast, 13°C",
+      "kmFromStart": 0,
+      "heard": "where am I going to where I end up is there a difference?",
+      "heardId": "7fad5a04",
+      "stageNameJa": "滝尻王子"
+    }
+  ],
+  "nameJa": "熊野古道",
+  "sealJa": "那智"
+}
