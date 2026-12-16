@@ -20,7 +20,7 @@ Daily walk pipeline. All steps are shell commands; no inline tsx scripts needed.
 
    - **meditate:** `./duck meditate <heardId> <line text>`. The duck CLI writes the file with slug=meditation, body=line, date-seeded glyph, heardId.
 
-   - **watch:** run `./duck rest-context`. If `object` is `null`, use the meditate branch instead. Otherwise draft one view of that object in the duck's voice (CLAUDE.md voice rules): what the object is doing today, in this weather and light. Read every entry in `views` first; the new view must notice something none of them did. Pick a glyph from the palette. Write it with `./duck watch <heardId> <glyph> <view text>`. The CLI writes a meditation with slug=meditation, `heard`, `heardId`. If it refuses the view as a repeat, redraft.
+   - **watch:** run `./duck rest-context`. If `object` is `null`, use the meditate branch instead. Otherwise draft one view of that object in the duck's voice (CLAUDE.md voice rules): what the object is doing today, in this weather and light. Read every entry in `views` first; the new view must notice something none of them did. Pick a glyph from the palette. Write it with `./duck watch <heardId> <glyph> <view text>`. The CLI writes a meditation with slug=meditation, `heard`, `heardId`. If it refuses the view as a repeat, redraft; a refused repeat counts as one of the three drafts in step 7.
 
 7. **Self-review + voice-lint** (walk-with-line and watch). Self-review against CLAUDE.md checklist; redraft up to 2x. Then run `npm run voice-lint -- entries/<file>.md`. If lint still fails after the third draft: delete the failed file, fall back to meditate via `./duck meditate <heardId> <line text>`.
 
