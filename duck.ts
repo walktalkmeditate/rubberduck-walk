@@ -7,6 +7,8 @@ import yaml from "js-yaml";
 import type { State, Route, EntryKind } from "./src/types.ts";
 import { setOut } from "./src/set-out.ts";
 import { stageByName } from "./src/route-lookup.ts";
+import { loadAllEntries } from "./src/entries.ts";
+import { isRepeatView, restObject, restViews } from "./src/rest.ts";
 import { fetchWeather } from "./src/weather.ts";
 import {
   pickDayKind,
@@ -157,6 +159,48 @@ async function cmdMeditate(heardId: string | undefined, text: string) {
   console.log(filePath);
 }
 
+async function cmdRestContext() {
+  const state = await readState();
+  const today = new Date().toISOString().slice(0, 10);
+  const route = await readRoute(state.route);
+  const entries = await loadAllEntries(path.join(REPO_ROOT, "entries"), today);
+  const context = {
+    object: restObject(route, state, entries),
+    restingSince: state.modeEnteredAt,
+    views: restViews(state, entries),
+  };
+  console.log(JSON.stringify(context, null, 2));
+}
+
+async function cmdWatch(heardId: string | undefined, glyph: string | undefined, body: string) {
+  if (!heardId || !glyph || !body.trim()) {
+    console.error("usage: ./duck watch <heardId> <glyph> <view text...>");
+    process.exit(1);
+  }
+  const state = await readState();
+  const today = new Date().toISOString().slice(0, 10);
+  const entries = await loadAllEntries(path.join(REPO_ROOT, "entries"), today);
+  const earlier = restViews(state, entries).filter((v) => v.date < today);
+  if (isRepeatView(body, earlier)) {
+    console.error("this view repeats an earlier view of this rest; draft a different one");
+    process.exit(1);
+  }
+  const pool = await readPool(path.join(REPO_ROOT, "lines", "pool.json"));
+  const line = pool.find((p) => p.id === heardId);
+  if (!line) {
+    console.error(`no line with id ${heardId} in lines/pool.json`);
+    process.exit(1);
+  }
+  const filePath = await writeEntry({
+    kind: "meditation",
+    glyph,
+    body: body.trim(),
+    heard: line.text,
+    heardId,
+  });
+  console.log(filePath);
+}
+
 async function cmdRecordUsage(id: string | undefined, kind: string | undefined) {
   if (!id || (kind !== "heard" && kind !== "meditation")) {
     console.error("usage: ./duck record-usage <id> heard|meditation");
@@ -252,6 +296,8 @@ async function main() {
     case "pick-line":      return cmdPickLine();
     case "glyph":          return cmdGlyph();
     case "meditate":       return cmdMeditate(rest[0], rest.slice(1).join(" "));
+    case "rest-context":   return cmdRestContext();
+    case "watch":          return cmdWatch(rest[0], rest[1], rest.slice(2).join(" "));
     case "record-usage":   return cmdRecordUsage(rest[0], rest[1]);
     case "lines":
       if (rest[0] === "status") return cmdLinesStatus();
@@ -259,7 +305,7 @@ async function main() {
       process.exit(1);
     default:
       console.error(
-        "usage: ./duck {status|advance|build-feed|offer|letter|next <open-pilgrimages-id>|preview|refresh-lines|lines status|pick-kind|pick-line|glyph|meditate <heardId> <text>|record-usage <id> <kind>}",
+        "usage: ./duck {status|advance|build-feed|offer|letter|next <open-pilgrimages-id>|preview|refresh-lines|lines status|pick-kind|pick-line|glyph|meditate <heardId> <text>|rest-context|watch <heardId> <glyph> <text>|record-usage <id> <kind>}",
       );
       process.exit(1);
   }

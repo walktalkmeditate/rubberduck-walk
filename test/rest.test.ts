@@ -1,7 +1,7 @@
 import { test } from "node:test";
 import assert from "node:assert/strict";
 import { readFileSync } from "node:fs";
-import { restObject } from "../src/rest.ts";
+import { isRepeatView, restObject, restViews } from "../src/rest.ts";
 import type { Entry, EntryKind, Route, State } from "../src/types.ts";
 
 const NACHI: [number, number] = [135.89017, 33.66858];
@@ -88,4 +88,56 @@ test("restObject: a threshold from another date or route is ignored", () => {
 test("the stored Kumano route carries the curated rest object for the current rest", () => {
   const stored: Route = JSON.parse(readFileSync("routes/kumano-kodo-nakahechi.json", "utf8"));
   assert.equal(restObject(stored, restingState(), [])?.name, "the Nachi falls");
+});
+
+function view(date: string, body: string, overrides: Partial<Entry> = {}): Entry {
+  return entry({
+    date,
+    kind: "meditation" as EntryKind,
+    body,
+    paragraphs: [body],
+    heard: "a stone by the door",
+    heardId: "8f2a7b91",
+    ...overrides,
+  });
+}
+
+test("restViews: views of the current rest are returned oldest first", () => {
+  const entries = [
+    view("2026-12-19", "Fog. The falls are a sound only."),
+    entry(),
+    view("2026-12-17", "White water over the black rock."),
+    view("2026-12-18", "A crow on the rail. The falls do not stop for it."),
+  ];
+  const out = restViews(restingState(), entries);
+  assert.deepEqual(
+    out.map((v) => v.date),
+    ["2026-12-17", "2026-12-18", "2026-12-19"],
+  );
+  assert.equal(out[0].body, "White water over the black rock.");
+});
+
+test("restViews: pool-line meditations, earlier rests, and other routes are excluded", () => {
+  const poolLine = view("2026-12-17", "words don't communicate, silence does", { heard: undefined });
+  const earlierRest = view("2026-11-02", "Cedars in snow.");
+  const otherRoute = view("2026-12-18", "Lanterns.", { route: "shikoku-88" });
+  assert.deepEqual(restViews(restingState(), [poolLine, earlierRest, otherRoute]), []);
+});
+
+test("isRepeatView: Covers AE4. A body matching an earlier view up to case and punctuation is a repeat", () => {
+  const earlier = [
+    { date: "2026-12-17", body: "White water over the black rock." },
+    { date: "2026-12-18", body: "A crow on the rail. The falls do not stop for it." },
+    { date: "2026-12-19", body: "Fog. The falls are a sound only." },
+  ];
+  assert.equal(isRepeatView("a crow on the rail  the falls do not stop for it", earlier), true);
+});
+
+test("isRepeatView: shared words without the same body is not a repeat", () => {
+  const earlier = [{ date: "2026-12-17", body: "White water over the black rock." }];
+  assert.equal(isRepeatView("White water. No rock today, only mist.", earlier), false);
+});
+
+test("isRepeatView: with no earlier views nothing is a repeat", () => {
+  assert.equal(isRepeatView("White water over the black rock.", []), false);
 });
