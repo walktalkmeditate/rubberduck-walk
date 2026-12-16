@@ -19,7 +19,7 @@ const STOPWORDS = new Set(
 const MOVE_WORDS = new Set(["duck", "no", "not", "nothing", "nobody", "never", "doesn't"]);
 
 const MOVES: { move: string; pattern: RegExp }[] = [
-  { move: "negation", pattern: /\b(nothing|no one|nobody|not|never|doesn't)\b/i },
+  { move: "negation", pattern: /\b(nothing|no|nobody|not|never|doesn't)\b/i },
   { move: "ask", pattern: /\bask(s|ed|ing)?\b/i },
   { move: "the duck as subject", pattern: /\bthe duck\b/i },
 ];

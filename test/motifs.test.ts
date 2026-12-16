@@ -114,3 +114,8 @@ test("restExemptWords: a resting duck at Nachi exempts the curated words and the
   assert.deepEqual(restExemptWords(route, resting, []), ["falls", "water", "white", "nachi"]);
   assert.deepEqual(restExemptWords(route, { ...resting, mode: "walking" }, []), []);
 });
+
+test("a bare 'No ...' counts as negation, since 'no' is left out of the word list", () => {
+  const t = motifTally([entry("A chestnut opens on the stone. No hand near it.")]);
+  assert.equal(t.moves.find((m) => m.move === "negation")?.recent, 1);
+});
