@@ -87,13 +87,13 @@ test("pickDayKind: closure-arrival forces walk-with-line + threshold", () => {
   assert.equal(out.entryKind, "threshold");
 });
 
-test("pickDayKind: resting non-arrival day forces meditate", () => {
+test("pickDayKind: resting non-arrival day asks for a watch view, kept as a meditation", () => {
   // #given resting but entered yesterday
   const s = state({ mode: "resting", modeEnteredAt: "2026-05-10" });
   // #when
   const out = pickDayKind(s, "2026-05-11");
   // #then
-  assert.equal(out.dayKind, "meditate");
+  assert.equal(out.dayKind, "watch");
   assert.equal(out.entryKind, "meditation");
 });
 

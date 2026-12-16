@@ -49,7 +49,7 @@ export function parsePool(raw: string): PoolLine[] {
   return out;
 }
 
-export type DayKind = "walk-with-line" | "meditate";
+export type DayKind = "walk-with-line" | "meditate" | "watch";
 
 export interface DayKindResult {
   dayKind: DayKind;
@@ -67,9 +67,10 @@ export function pickDayKind(state: State, today: string): DayKindResult {
   if (state.mode === "resting" && state.modeEnteredAt === today) {
     return { dayKind: "walk-with-line", entryKind: "threshold" };
   }
-  // Resting-not-arrival: any later resting day — voice rules need motion, so meditate.
+  // Resting-not-arrival: the duck watches its rest object. Kept as a meditation so
+  // /walk folds the rest run into one stillness card.
   if (state.mode === "resting" && state.modeEnteredAt < today) {
-    return { dayKind: "meditate", entryKind: "meditation" };
+    return { dayKind: "watch", entryKind: "meditation" };
   }
   if (state.mode === "beginning" && state.modeEnteredAt === today) {
     return { dayKind: "walk-with-line", entryKind: "threshold" };
