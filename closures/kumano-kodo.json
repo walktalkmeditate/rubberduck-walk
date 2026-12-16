@@ -4,6 +4,7 @@
   "sealJa": "那智",
   "watch": "the Nachi falls",
   "watchJa": "那智の滝",
+  "watchWords": ["falls", "water", "white"],
   "coords": [135.89017, 33.66858],
   "transitStages": [
     { "index": 1, "name": "Kumano Hayatama Taisha", "nameJa": "熊野速玉大社", "coords": [135.98489, 33.73138] },

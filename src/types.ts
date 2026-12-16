@@ -50,6 +50,8 @@ export interface Closure {
   /** The one thing the duck watches here through its rest, e.g. "the Nachi falls". */
   watch?: string;
   watchJa?: string;
+  /** Words about the watched object that the motif tally never reports as worn during the rest. */
+  watchWords?: string[];
 }
 
 export interface Localized { en: string; ja?: string; [lang: string]: string | undefined }

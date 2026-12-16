@@ -9,6 +9,7 @@ import { setOut } from "./src/set-out.ts";
 import { stageByName } from "./src/route-lookup.ts";
 import { loadAllEntries } from "./src/entries.ts";
 import { isRepeatView, restObject, restViews } from "./src/rest.ts";
+import { motifTally, tallyWords } from "./src/motifs.ts";
 import { fetchWeather } from "./src/weather.ts";
 import {
   pickDayKind,
@@ -172,6 +173,33 @@ async function cmdRestContext() {
   console.log(JSON.stringify(context, null, 2));
 }
 
+async function cmdTally() {
+  const state = await readState();
+  const today = new Date().toISOString().slice(0, 10);
+  const route = await readRoute(state.route);
+  const entries = await loadAllEntries(path.join(REPO_ROOT, "entries"), today);
+  const exempt: string[] = [];
+  if (state.mode === "resting") {
+    exempt.push(...(route.closure?.watchWords ?? []));
+    const object = restObject(route, state, entries);
+    if (object) exempt.push(...tallyWords(object.name));
+  }
+  const t = motifTally(entries, exempt);
+  const lines = [
+    `Worn lately — the duck's last ${t.window} entries in its own voice. Rest these; find another concrete thing.`,
+    "A worn word may still be used when it is the truest one.",
+    "",
+    "Words (entries using it: last " + t.window + " / all time):",
+    ...(t.words.length ? t.words.map((w) => `  ${w.word} ${w.recent} / ${w.allTime}`) : ["  (none worn)"]),
+    "",
+    `Moves (entries out of the last ${t.window}):`,
+    ...t.moves.map((m) => `  ${m.move}: ${m.recent}`),
+  ];
+  if (exempt.length) lines.push("", `Not counted as worn during this rest: ${[...new Set(exempt)].join(", ")}`);
+  lines.push("", "Latest:", ...t.latest.map((l) => `  ${l.date}  ${l.body}`));
+  console.log(lines.join("\n"));
+}
+
 async function cmdWatch(heardId: string | undefined, glyph: string | undefined, body: string) {
   if (!heardId || !glyph || !body.trim()) {
     console.error("usage: ./duck watch <heardId> <glyph> <view text...>");
@@ -297,6 +325,7 @@ async function main() {
     case "glyph":          return cmdGlyph();
     case "meditate":       return cmdMeditate(rest[0], rest.slice(1).join(" "));
     case "rest-context":   return cmdRestContext();
+    case "tally":          return cmdTally();
     case "watch":          return cmdWatch(rest[0], rest[1], rest.slice(2).join(" "));
     case "record-usage":   return cmdRecordUsage(rest[0], rest[1]);
     case "lines":
@@ -305,7 +334,7 @@ async function main() {
       process.exit(1);
     default:
       console.error(
-        "usage: ./duck {status|advance|build-feed|offer|letter|next <open-pilgrimages-id>|preview|refresh-lines|lines status|pick-kind|pick-line|glyph|meditate <heardId> <text>|rest-context|watch <heardId> <glyph> <text>|record-usage <id> <kind>}",
+        "usage: ./duck {status|advance|build-feed|offer|letter|next <open-pilgrimages-id>|preview|refresh-lines|lines status|pick-kind|pick-line|glyph|meditate <heardId> <text>|rest-context|tally|watch <heardId> <glyph> <text>|record-usage <id> <kind>}",
       );
       process.exit(1);
   }

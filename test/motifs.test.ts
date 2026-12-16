@@ -1,6 +1,6 @@
 import { test } from "node:test";
 import assert from "node:assert/strict";
-import { motifTally } from "../src/motifs.ts";
+import { motifTally, tallyWords } from "../src/motifs.ts";
 import type { Entry, EntryKind } from "../src/types.ts";
 
 let day = 0;
@@ -97,4 +97,9 @@ test("the latest ten own-voice entries are listed newest first", () => {
   const t = motifTally(all);
   assert.equal(t.latest.length, 10);
   assert.equal(t.latest[0].date, all[11].date);
+});
+
+test("tallyWords drops stopwords and move words from a rest object's name", () => {
+  assert.deepEqual(tallyWords("the Nachi falls"), ["nachi", "falls"]);
+  assert.deepEqual(tallyWords("the old cedars along the Okunoin approach"), ["old", "cedars", "along", "okunoin", "approach"]);
 });

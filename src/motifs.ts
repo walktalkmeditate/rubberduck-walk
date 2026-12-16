@@ -49,6 +49,11 @@ function bodyOf(e: Entry): string {
   return e.paragraphs.join(" ");
 }
 
+/** The words of `text` the tally would count: lowercase, without stopwords or the words the moves already count. */
+export function tallyWords(text: string): string[] {
+  return [...contentWords(text, new Set())];
+}
+
 function contentWords(body: string, exempt: Set<string>): Set<string> {
   const tokens = body.toLowerCase().match(/[a-z']+/g) ?? [];
   return new Set(tokens.filter((w) => !STOPWORDS.has(w) && !MOVE_WORDS.has(w) && !exempt.has(w)));

@@ -141,3 +141,9 @@ test("isRepeatView: shared words without the same body is not a repeat", () => {
 test("isRepeatView: with no earlier views nothing is a repeat", () => {
   assert.equal(isRepeatView("White water over the black rock.", []), false);
 });
+
+test("the stored Kumano route carries the falls' exempt words for the tally", () => {
+  const stored: Route = JSON.parse(readFileSync("routes/kumano-kodo-nakahechi.json", "utf8"));
+  assert.ok(stored.closure?.watchWords?.includes("falls"));
+  assert.ok(stored.closure?.watchWords?.includes("water"));
+});
