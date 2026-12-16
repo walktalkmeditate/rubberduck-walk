@@ -14,7 +14,7 @@ Daily walk pipeline. All steps are shell commands; no inline tsx scripts needed.
 
 5. **Weather + km.** `npm run weather 2>/dev/null || echo unknown`. Look up `kmFromStart` from `routes/<state.route>.json` for the stage whose `name` equals `state.stageName` (search `stages`, then `closure.transitStages`; indexes collide, names do not). Omit `kmFromStart` if that stage has none.
 
-6. **Write entry by dayKind.**
+6. **Write entry by dayKind.** Before drafting in the duck's own voice (walk-with-line: offerings and both thresholds; watch: rest views), run `./duck tally`. It shows what the duck has worn lately: words, habitual moves, and its last ten entries. Rest what it shows and find another concrete thing. A worn word may still be used when it is the truest one; nothing is forbidden, and voice-lint is unchanged.
 
    - **walk-with-line:** read the 3 most recent files in `entries/` for voice context. Draft body per CLAUDE.md voice rules. Write the entry file at `entries/<today>-<slug>.md` (slug from state.stageName) via the Write tool. Include frontmatter fields: `date, route, stage, stageName, coords, kind: offering` (or `threshold` if dayKind=walk-with-line + entryKind=threshold), `glyph, weather, kmFromStart, heard, heardId`. On an arrival threshold (mode `resting`, entered today), if the route's `closure` has no `watch`, choose one concrete thing at the rest site for the duck to watch through its rest and add it as `watching: <noun phrase>` in the frontmatter.
 

@@ -26,7 +26,7 @@ When invoked by the daily `/schedule` cron, follow this sequence exactly:
 
 3a. **Look up this stage's kmFromStart** from `routes/<current-route>.json`. Find the stage whose `name` equals `state.stageName` (search `stages`, then `closure.transitStages`; indexes collide, names do not) and note its `kmFromStart` value. This gets written into the entry frontmatter so the entry is self-describing — `/walk` uses it to display "distance since the last offering."
 
-4. **Draft the entry** following the voice rules below. Read the 3 most recent files in `entries/` as context for voice consistency.
+4. **Draft the entry** following the voice rules below. Read the 3 most recent files in `entries/` as context for voice consistency, and run `./duck tally` to see what the duck has worn lately (words, habitual moves such as negation or "asks", and its last ten entries). Rest what is worn and find another concrete thing. This is a nudge, not a rule: a worn word may still be used when it is the truest one.
 
 5. **Self-review** against the checklist. If fails, redraft. Up to 2 regenerations. If still failing after 3 attempts: fall back to `kind: meditation` with today's line as the body (see 5a).
 
@@ -119,6 +119,7 @@ Before publishing a drafted entry (kinds: offering / notice / threshold, and res
 - [ ] No advice verbs: *remember, notice, try, consider, learn*
 - [ ] Glyph is in the 27-symbol palette
 - [ ] Reads as child / fool / sage, not generic mindfulness bot
+- [ ] Checked `./duck tally`, and doesn't lean on what it shows as worn unless that is the truest word
 - [ ] If 3 drafts fail this checklist: fall back to `kind: meditation` with today's line
 
 ## Programmatic enforcement
