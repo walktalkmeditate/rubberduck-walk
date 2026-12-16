@@ -9,7 +9,7 @@ import { setOut } from "./src/set-out.ts";
 import { stageByName } from "./src/route-lookup.ts";
 import { loadAllEntries } from "./src/entries.ts";
 import { isRepeatView, restObject, restViews } from "./src/rest.ts";
-import { motifTally, tallyWords } from "./src/motifs.ts";
+import { motifTally, restExemptWords } from "./src/motifs.ts";
 import { fetchWeather } from "./src/weather.ts";
 import {
   pickDayKind,
@@ -178,12 +178,7 @@ async function cmdTally() {
   const today = new Date().toISOString().slice(0, 10);
   const route = await readRoute(state.route);
   const entries = await loadAllEntries(path.join(REPO_ROOT, "entries"), today);
-  const exempt: string[] = [];
-  if (state.mode === "resting") {
-    exempt.push(...(route.closure?.watchWords ?? []));
-    const object = restObject(route, state, entries);
-    if (object) exempt.push(...tallyWords(object.name));
-  }
+  const exempt = restExemptWords(route, state, entries);
   const t = motifTally(entries, exempt);
   const lines = [
     `Worn lately — the duck's last ${t.window} entries in its own voice. Rest these; find another concrete thing.`,
@@ -195,7 +190,7 @@ async function cmdTally() {
     `Moves (entries out of the last ${t.window}):`,
     ...t.moves.map((m) => `  ${m.move}: ${m.recent}`),
   ];
-  if (exempt.length) lines.push("", `Not counted as worn during this rest: ${[...new Set(exempt)].join(", ")}`);
+  if (exempt.length) lines.push("", `Not counted as worn during this rest: ${exempt.join(", ")}`);
   lines.push("", "Latest:", ...t.latest.map((l) => `  ${l.date}  ${l.body}`));
   console.log(lines.join("\n"));
 }

@@ -1,6 +1,6 @@
 import { test } from "node:test";
 import assert from "node:assert/strict";
-import { motifTally, tallyWords } from "../src/motifs.ts";
+import { motifTally, restExemptWords, tallyWords } from "../src/motifs.ts";
 import type { Entry, EntryKind } from "../src/types.ts";
 
 let day = 0;
@@ -102,4 +102,15 @@ test("the latest ten own-voice entries are listed newest first", () => {
 test("tallyWords drops stopwords and move words from a rest object's name", () => {
   assert.deepEqual(tallyWords("the Nachi falls"), ["nachi", "falls"]);
   assert.deepEqual(tallyWords("the old cedars along the Okunoin approach"), ["old", "cedars", "along", "okunoin", "approach"]);
+});
+
+test("restExemptWords: a resting duck at Nachi exempts the curated words and the object's name", () => {
+  const route = {
+    id: "kumano-kodo-nakahechi", name: "Nakahechi", country: "JP", distanceKm: 70,
+    stages: [{ index: 1, name: "Takijiri-oji", coords: [135.4, 33.8] as [number, number] }],
+    closure: { name: "Kumano Nachi Taisha", coords: [135.9, 33.7] as [number, number], transitStages: [], watch: "the Nachi falls", watchWords: ["falls", "water", "white"] },
+  };
+  const resting = { route: route.id, stage: 2, stageName: "Kumano Nachi Taisha", coords: [135.9, 33.7] as [number, number], mode: "resting" as const, modeEnteredAt: "2026-12-16", lastAdvancedAt: "2026-12-16" };
+  assert.deepEqual(restExemptWords(route, resting, []), ["falls", "water", "white", "nachi"]);
+  assert.deepEqual(restExemptWords(route, { ...resting, mode: "walking" }, []), []);
 });

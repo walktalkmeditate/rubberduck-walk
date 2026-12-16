@@ -1,5 +1,5 @@
-import { isRestView } from "./rest.ts";
-import type { Entry } from "./types.ts";
+import { isRestView, restObject } from "./rest.ts";
+import type { Entry, Route, State } from "./types.ts";
 
 export const TALLY_WINDOW = 30;
 const MIN_RECENT_USES = 3;
@@ -15,6 +15,7 @@ const STOPWORDS = new Set(
     "up down out off away back"
   ).split(" "),
 );
+// Words the MOVES patterns below already count; keep the two lists in step.
 const MOVE_WORDS = new Set(["duck", "no", "not", "nothing", "nobody", "never", "doesn't"]);
 
 const MOVES: { move: string; pattern: RegExp }[] = [
@@ -92,4 +93,12 @@ export function motifTally(entries: Entry[], exempt: string[] = []): Tally {
 
   const latest = own.slice(0, LATEST_COUNT).map((e) => ({ date: e.date, body: bodyOf(e) }));
   return { window: window.length, words, moves, latest };
+}
+
+/** Words never reported as worn while resting: the closure's watchWords plus the words of the rest object's name. */
+export function restExemptWords(route: Route, state: State, entries: Entry[]): string[] {
+  if (state.mode !== "resting") return [];
+  const object = restObject(route, state, entries);
+  const words = [...(route.closure?.watchWords ?? []), ...(object ? tallyWords(object.name) : [])];
+  return [...new Set(words)];
 }
