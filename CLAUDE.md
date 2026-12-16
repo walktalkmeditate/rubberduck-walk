@@ -14,7 +14,7 @@ When invoked by the daily `/schedule` cron, follow this sequence exactly:
 
 2. **Pick day kind.** Read the new `state.json` and call the helpers in `src/lines.ts`:
    - **Closure-arrival** (`state.mode == "resting"` AND `state.modeEnteredAt == today`, where `today` is the UTC date from `new Date().toISOString().slice(0,10)`): always write `kind: threshold`. Fires exactly once per route.
-   - **Resting non-arrival** (`mode == "resting"` AND `modeEnteredAt < today`): always write `kind: meditation`. The duck stays at the closure-site coords and carries a line.
+   - **Resting non-arrival** (`mode == "resting"` AND `modeEnteredAt < today`): `pickDayKind` returns `dayKind: watch`. The duck stays at the closure-site coords and writes a **rest view** (see "Rest views" below): a `kind: meditation` entry in its own voice, carrying the day's line in `heard:`. If no rest object can be found, write a plain meditation with the line as the body.
    - **Departure day** (`state.mode == "beginning"` AND `state.modeEnteredAt == today`): always write `kind: threshold`. It is the counterpart of the arrival threshold: the first step onto a new route. Voice rules and lint apply.
    - **Walking / beginning / completing:** flip the date-seeded coin (`MEDITATE_PCT = 30`). 30% chance `kind: meditation`, else `kind: offering`.
 
@@ -28,11 +28,11 @@ When invoked by the daily `/schedule` cron, follow this sequence exactly:
 
 4. **Draft the entry** following the voice rules below. Read the 3 most recent files in `entries/` as context for voice consistency.
 
-5. **Self-review** against the checklist. If fails, redraft. Up to 2 regenerations. If still failing after 3 attempts: emit a `kind: silence` entry via `./duck silence` instead.
+5. **Self-review** against the checklist. If fails, redraft. Up to 2 regenerations. If still failing after 3 attempts: fall back to `kind: meditation` with today's line as the body (see 5a).
 
-5a. **Programmatic voice lint** — run `npm run voice-lint -- entries/<new-entry>.md`. This applies to `offering` and `threshold` entries only. `meditation` and `letter` are exempt (body is an attributed quote or human-authored). If lint fails 3x on a walk-with-line draft, delete the file and re-emit as `kind: meditation` with today's line as the body — never produce a silence entry.
+5a. **Programmatic voice lint** — run `npm run voice-lint -- entries/<new-entry>.md`. This applies to `offering` and `threshold` entries and to rest views (a `meditation` carrying `heard:`). Plain meditations (body is the line) and `letter` are exempt (body is an attributed quote or human-authored). If lint fails 3x on a walk-with-line draft, delete the file and re-emit as `kind: meditation` with today's line as the body — never produce a silence entry.
 
-5b. **Record line usage.** After the entry file is successfully written, append `{ id, date, kind: "heard"|"meditation" }` to `lines/used.json`. Idempotent by date — second-time writes are no-ops.
+5b. **Record line usage.** After the entry file is successfully written, append `{ id, date, kind: "heard"|"meditation" }` to `lines/used.json`: `heard` when the entry carries `heard:` (offerings, thresholds, rest views), `meditation` when the line is the body. Idempotent by date — second-time writes are no-ops.
 
 6. **Rebuild feed** — `./duck build-feed`.
 
@@ -50,7 +50,7 @@ When invoked by the daily `/schedule` cron, follow this sequence exactly:
 
    On a departure day the commit also carries the new `routes/<id>.json`; on resting days it carries `archive/<route>.json`.
 
-## Voice rules (hard — apply to kinds: offering, notice, threshold)
+## Voice rules (hard — apply to kinds: offering, notice, threshold, and rest views)
 
 - **Never "I", "me", "my", or "we".** Subject-less or third-person only.
 - **≤20 words per entry body.** Usually far fewer.
@@ -61,7 +61,7 @@ When invoked by the daily `/schedule` cron, follow this sequence exactly:
 - **No advice / lessons / "today I learned".**
 - **No self-congratulation.**
 
-These rules **do not apply** to `kind: letter` (human-authored via `./duck letter`) or `kind: meditation` (body is an attributed line from the pool).
+These rules also apply to rest views (`kind: meditation` carrying `heard:`). They **do not apply** to `kind: letter` (human-authored via `./duck letter`) or to a plain `kind: meditation` whose body is an attributed line from the pool.
 
 ## Voice modes — pick one per entry
 
@@ -96,7 +96,7 @@ Never use a glyph outside this palette.
 
 ## Heard lines
 
-The duck carries lines from chiefrubberduck's old one-line journal as **overheard material**. Lines are never spoken by the duck (they don't pass through voice rules) — they appear in entry frontmatter on walk days (`heard:`) or as the body verbatim on meditate days (`kind: meditation`, body = line).
+The duck carries lines from chiefrubberduck's old one-line journal as **overheard material**. Lines are never spoken by the duck (they don't pass through voice rules) — they appear in entry frontmatter on walk days and rest-view days (`heard:`) or as the body verbatim on meditate days (`kind: meditation`, body = line).
 
 **Source:** `https://raw.githubusercontent.com/momentmaker/um/refs/heads/master/self/one-line.md`. Populated into `lines/pool.json` via `./duck refresh-lines`. Each line gets a stable 8-char sha1 id.
 
@@ -108,7 +108,7 @@ The duck carries lines from chiefrubberduck's old one-line journal as **overhear
 
 ## Self-review checklist
 
-Before publishing a drafted entry (kinds: offering / notice / threshold), verify ALL of:
+Before publishing a drafted entry (kinds: offering / notice / threshold, and rest views), verify ALL of:
 
 - [ ] No "I", "me", "my", or "we"
 - [ ] Body word count ≤ 20
@@ -123,7 +123,7 @@ Before publishing a drafted entry (kinds: offering / notice / threshold), verify
 
 ## Programmatic enforcement
 
-The self-review checklist above is aspirational — the model does it to itself, and the model is wrong sometimes. The authoritative gate is `npm run voice-lint -- entries/<file>.md`, run in step 5a of the daily flow. It enforces the hard rules (no "I/me/my/we", ≤20 words, no digits, no "!", no banned abstractions, no advice verbs, glyph in palette) as a non-zero exit. Applies to `offering` and `threshold` only — `meditation` and `letter` are exempt. If the linter rejects an entry after 3 tries, delete the file and fall back to `kind: meditation`. The checklist stays because it shapes the draft; the linter stays because it stops a bad draft from reaching the feed.
+The self-review checklist above is aspirational — the model does it to itself, and the model is wrong sometimes. The authoritative gate is `npm run voice-lint -- entries/<file>.md`, run in step 5a of the daily flow. It enforces the hard rules (no "I/me/my/we", ≤20 words, no digits, no "!", no banned abstractions, no advice verbs, glyph in palette) as a non-zero exit. Applies to `offering`, `threshold`, and rest views (meditations carrying `heard:`) — plain meditations and `letter` are exempt. If the linter rejects an entry after 3 tries, delete the file and fall back to `kind: meditation`. The checklist stays because it shapes the draft; the linter stays because it stops a bad draft from reaching the feed.
 
 ## Writing an entry to disk
 
@@ -147,7 +147,13 @@ New entry files go in `entries/` as `<YYYY-MM-DD>-<slug>.md`:
 
 Prose is plain text — no markdown formatting (no headings, lists, links, or images). Paragraphs are separated by blank lines. Coords are GeoJSON `[longitude, latitude]`. `kmFromStart` is copied from `routes/<route>.json` the stage named `state.stageName` — see step 3a.
 
-For `kind: meditation` entries, the slug is fixed to `meditation` (not derived from `stageName`). The body is the line text verbatim — voice rules do not apply. `heard:` is omitted (body is the line); only `heardId` appears in frontmatter.
+For `kind: meditation` entries, the slug is fixed to `meditation` (not derived from `stageName`). A plain meditation's body is the line text verbatim — voice rules do not apply, `heard:` is omitted, and only `heardId` appears in frontmatter. A rest view's body is the duck's own words and carries both `heard:` and `heardId:`; `./duck watch` writes it.
+
+## Rest views
+
+During a rest the duck watches one thing at the rest site, one view per day. The object comes from the route's `closure.watch` (curated per pilgrimage in `closures/<pilgrimage>.json`, copied into `routes/<route>.json` at import). When a route has no curated object, the duck chooses one on its arrival day and records it on the arrival threshold as `watching: <noun phrase>`.
+
+Each rest day: `./duck rest-context` prints the object and every earlier view of this rest. Draft a view that notices something none of them did — the same object in different light, weather, moon, or company. Voice rules and voice-lint apply. Write it with `./duck watch <heardId> <glyph> <text>`; the CLI refuses an exact repeat. On /walk the rest run folds into one stillness card.
 
 ## What happens when the duck can't speak
 
