@@ -1,5 +1,6 @@
 import type { Feed, FeedEntry, PilgrimageSummary, Route, State, Entry } from "./types.ts";
 import { stageByName } from "./route-lookup.ts";
+import { restObject } from "./rest.ts";
 
 const MAX_AGE_DAYS = 365;
 
@@ -95,6 +96,7 @@ export function buildFeed({ state, route, entries, today, pilgrimages }: BuildFe
     : undefined;
 
   const stageNameJa = stageByName(route, state.stageName)?.nameJa;
+  const watched = state.mode === "resting" ? restObject(route, state, entries) : null;
   const feed: Feed = {
     generatedAt: new Date().toISOString(),
     duck: {
@@ -109,6 +111,8 @@ export function buildFeed({ state, route, entries, today, pilgrimages }: BuildFe
       ...(route.distanceKm !== undefined ? { totalKm: route.distanceKm } : {}),
       ...(daysOnRoute !== undefined ? { daysOnRoute } : {}),
       ...(stageNameJa ? { stageNameJa } : {}),
+      ...(watched ? { watch: watched.name } : {}),
+      ...(watched?.nameJa ? { watchJa: watched.nameJa } : {}),
     },
     entries: feedEntries,
     routePath: {

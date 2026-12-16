@@ -121,6 +121,9 @@ export interface FeedDuck {
   totalKm?: number;
   /** Days since entering the current mode (typically: days on current route). */
   daysOnRoute?: number;
+  /** While resting: the one thing the duck watches through its rest (src/rest.ts). */
+  watch?: string;
+  watchJa?: string;
 }
 
 export interface FeedEntry {

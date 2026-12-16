@@ -243,3 +243,48 @@ test("toFeedEntries keeps a walk-stage entry's own frontmatter km", () => {
   const [gokurakuji] = toFeedEntries([{ ...walkedToGokurakuji, kmFromStart: 1.5 }], withClosure);
   assert.equal(gokurakuji.kmFromStart, 1.5);
 });
+
+const nachi: Route = {
+  id: "kumano-kodo-nakahechi",
+  name: "Nakahechi (Central Route)",
+  country: "JP",
+  distanceKm: 36,
+  stages: [{ index: 1, name: "Takijiri-oji", coords: [135.504, 33.776] }],
+  closure: {
+    name: "Kumano Nachi Taisha",
+    coords: [135.89017, 33.66858],
+    transitStages: [],
+    watch: "the Nachi falls",
+    watchJa: "那智の滝",
+  },
+};
+
+const resting: State = {
+  route: "kumano-kodo-nakahechi",
+  stage: 2,
+  stageName: "Kumano Nachi Taisha",
+  coords: [135.89017, 33.66858],
+  mode: "resting",
+  modeEnteredAt: "2026-12-16",
+  lastAdvancedAt: "2026-12-16",
+};
+
+test("buildFeed names what a resting duck watches", () => {
+  const feed = buildFeed({ state: resting, route: nachi, entries: [], today: "2026-12-17" });
+  assert.equal(feed.duck.watch, "the Nachi falls");
+  assert.equal(feed.duck.watchJa, "那智の滝");
+});
+
+test("buildFeed names the object a resting duck chose when its closure names none", () => {
+  const route = { ...nachi, closure: { ...nachi.closure!, watch: undefined, watchJa: undefined } };
+  const arrival: Entry = { ...recentEntry, route: "kumano-kodo-nakahechi", date: "2026-12-16", kind: "threshold", watching: "the red pagoda" };
+  const feed = buildFeed({ state: resting, route, entries: [arrival], today: "2026-12-17" });
+  assert.equal(feed.duck.watch, "the red pagoda");
+  assert.equal(feed.duck.watchJa, undefined);
+});
+
+test("buildFeed names nothing to watch while the duck walks", () => {
+  const feed = buildFeed({ state, route: shikoku, entries: [recentEntry], today: "2026-04-23" });
+  assert.equal(feed.duck.watch, undefined);
+  assert.equal("watchJa" in feed.duck, false);
+});
