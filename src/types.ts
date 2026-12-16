@@ -47,6 +47,9 @@ export interface Closure {
   sealJa?: string;
   coords: Coords;
   transitStages: RouteStage[];
+  /** The one thing the duck watches here through its rest, e.g. "the Nachi falls". */
+  watch?: string;
+  watchJa?: string;
 }
 
 export interface Localized { en: string; ja?: string; [lang: string]: string | undefined }
@@ -86,10 +89,12 @@ export interface EntryFrontmatter {
   author?: string;       // only for kind=letter; defaults to "— the pilgrim"
   /** Cumulative km from route start, captured at write time. */
   kmFromStart?: number;
-  /** Verbatim text of the curated line carried this day (walk-with-line only). */
+  /** Verbatim text of the curated line carried this day (walk-with-line and rest-day views). */
   heard?: string;
   /** Stable id of the line in `lines/pool.json`. Present on both walk-with-line and meditation. */
   heardId?: string;
+  /** On an arrival threshold whose closure names no `watch`: the object the duck chose to watch. */
+  watching?: string;
 }
 
 export interface Entry extends EntryFrontmatter {

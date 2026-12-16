@@ -2,6 +2,8 @@
   "name": "Kōya-san Okunoin",
   "nameJa": "高野山奥之院",
   "sealJa": "高野山",
+  "watch": "the old cedars along the Okunoin approach",
+  "watchJa": "奥之院の杉並木",
   "coords": [135.589, 34.2167],
   "transitStages": [
     { "index": 1, "name": "Tokushima port", "nameJa": "徳島港", "coords": [134.555, 34.067] },

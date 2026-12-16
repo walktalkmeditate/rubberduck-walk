@@ -29,6 +29,8 @@ test("imported routes carry their pilgrimage and source", () => {
   assert.equal(r.source, "open-pilgrimages v1.13.0");
   assert.equal(r.country, "JP");
   assert.equal(r.closure?.sealJa, "那智");
+  assert.equal(r.closure?.watch, "the Nachi falls");
+  assert.equal(r.closure?.watchJa, "那智の滝");
 });
 
 test("legs join into one route without repeating the seam points", () => {
