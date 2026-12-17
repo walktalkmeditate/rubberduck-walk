@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-16T13:04:04Z",
+  "updatedAt": "2026-12-17T13:04:21Z",
   "context": {
     "route": "kumano-kodo-nakahechi",
     "stage": 2,
@@ -8,20 +8,20 @@
   },
   "bullets": [
     {
-      "kind": "feeling",
-      "text": "the quiet after finishing something. like when the dishwasher stops and the kitchen gets bigger."
+      "kind": "noticing",
+      "text": "cold enough this morning that the kettle steam hung at the window like it had nowhere else to be."
     },
     {
       "kind": "walk",
-      "text": "💧 duck reached kumano nachi taisha and sat at the foot of the waterfall. route's done. the water didn't stop to say so."
+      "text": "🌾 second day resting at nachi. clear sky. a straw rope hangs across the top of the falls, and the water bows under it all day."
     },
     {
       "kind": "doing",
-      "text": "putting the walking shoes by the door, laces tucked in, as if they might leave without me."
+      "text": "rereading the same paragraph of a library book for the third night running. the bookmark has stopped pretending."
     },
     {
-      "kind": "noticing",
-      "text": "a crow on the shrine rail counted its feet twice. came up short both times, looked fine about it."
+      "kind": "silly",
+      "text": "it's always the left sock that goes missing. i've stopped asking it questions."
     }
   ]
 }

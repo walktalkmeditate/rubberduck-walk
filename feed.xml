@@ -1,0 +1,415 @@
+<?xml version="1.0" encoding="utf-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom">
+  <id>tag:pilgrimapp.org,2026:walk/feed</id>
+  <title>duck tabi</title>
+  <author><name>duck tabi</name></author>
+  <link rel="alternate" href="https://pilgrimapp.org/walk"/>
+  <link rel="self" href="https://cdn.jsdelivr.net/gh/walktalkmeditate/rubberduck-walk@main/feed.xml"/>
+  <updated>2026-12-16T00:00:00Z</updated>
+  <entry>
+    <id>tag:pilgrimapp.org,2026:walk/2026-12-16/threshold</id>
+    <title>💧 Kumano Nachi Taisha</title>
+    <updated>2026-12-16T00:00:00Z</updated>
+    <link rel="alternate" href="https://pilgrimapp.org/walk"/>
+    <content type="html">&lt;p&gt;White water falls behind the red pagoda. It never arrives. The duck sits down at the bottom.&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>tag:pilgrimapp.org,2026:walk/2026-12-13/offering</id>
+    <title>⛩️ Hosshinmon-oji</title>
+    <updated>2026-12-13T00:00:00Z</updated>
+    <link rel="alternate" href="https://pilgrimapp.org/walk"/>
+    <content type="html">&lt;p&gt;Rain falls through the gate without asking. The duck waits to be asked.&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>tag:pilgrimapp.org,2026:walk/2026-12-11/offering</id>
+    <title>🍃 Takahara</title>
+    <updated>2026-12-11T00:00:00Z</updated>
+    <link rel="alternate" href="https://pilgrimapp.org/walk"/>
+    <content type="html">&lt;p&gt;Big camphors lean over a small shrine. A leaf lands on the duck. The duck is ground now.&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>tag:pilgrimapp.org,2026:walk/2026-12-10/offering</id>
+    <title>🌧️ Takijiri-oji</title>
+    <updated>2026-12-10T00:00:00Z</updated>
+    <link rel="alternate" href="https://pilgrimapp.org/walk"/>
+    <content type="html">&lt;p&gt;Cedar roots cross the trail like steps. The duck uses them as steps. Rain uses them as roots.&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>tag:pilgrimapp.org,2026:walk/2026-12-09/threshold</id>
+    <title>⛩️ Takijiri-oji</title>
+    <updated>2026-12-09T00:00:00Z</updated>
+    <link rel="alternate" href="https://pilgrimapp.org/walk"/>
+    <content type="html">&lt;p&gt;Rivers meet below the shrine. Neither asks where to go. The duck climbs the stone steps.&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>tag:pilgrimapp.org,2026:walk/2026-07-29/threshold</id>
+    <title>🕯️ Kōya-san Okunoin</title>
+    <updated>2026-07-29T00:00:00Z</updated>
+    <link rel="alternate" href="https://pilgrimapp.org/walk"/>
+    <content type="html">&lt;p&gt;Cedars stand in rows. A lamp burns in daylight. No one comes to relight it.&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>tag:pilgrimapp.org,2026:walk/2026-07-28/offering</id>
+    <title>🌧️ Hashimoto</title>
+    <updated>2026-07-28T00:00:00Z</updated>
+    <link rel="alternate" href="https://pilgrimapp.org/walk"/>
+    <content type="html">&lt;p&gt;Rain finds the river. The river is already wet. Cedars lean toward the mountain.&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>tag:pilgrimapp.org,2026:walk/2026-07-24/offering</id>
+    <title>☁️ Nagao-ji</title>
+    <updated>2026-07-24T00:00:00Z</updated>
+    <link rel="alternate" href="https://pilgrimapp.org/walk"/>
+    <content type="html">&lt;p&gt;The gate stands open. A camphor leaf falls. The cloud does not move.&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>tag:pilgrimapp.org,2026:walk/2026-07-22/offering</id>
+    <title>🗻 Yakuri-ji</title>
+    <updated>2026-07-22T00:00:00Z</updated>
+    <link rel="alternate" href="https://pilgrimapp.org/walk"/>
+    <content type="html">&lt;p&gt;A chestnut opens on the stone. The sword peaks keep still. No hand near it.&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>tag:pilgrimapp.org,2026:walk/2026-07-19/offering</id>
+    <title>🌫️ Negoro-ji</title>
+    <updated>2026-07-19T00:00:00Z</updated>
+    <link rel="alternate" href="https://pilgrimapp.org/walk"/>
+    <content type="html">&lt;p&gt;Mist in the cedars. The bronze beast at the gate keeps its mouth open. Nothing goes in.&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>tag:pilgrimapp.org,2026:walk/2026-07-15/offering</id>
+    <title>🌀 Gosho-ji</title>
+    <updated>2026-07-15T00:00:00Z</updated>
+    <link rel="alternate" href="https://pilgrimapp.org/walk"/>
+    <content type="html">&lt;p&gt;Overcast. A snail on the gatepost, going around, not up.&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>tag:pilgrimapp.org,2026:walk/2026-07-12/offering</id>
+    <title>∅ Zentsu-ji</title>
+    <updated>2026-07-12T00:00:00Z</updated>
+    <link rel="alternate" href="https://pilgrimapp.org/walk"/>
+    <content type="html">&lt;p&gt;Under the temple, no light. A wall to follow. The duck goes down.&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>tag:pilgrimapp.org,2026:walk/2026-07-11/offering</id>
+    <title>🌿 Koyama-ji</title>
+    <updated>2026-07-11T00:00:00Z</updated>
+    <link rel="alternate" href="https://pilgrimapp.org/walk"/>
+    <content type="html">&lt;p&gt;A hill in the shape of a helmet. Moss takes it back.&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>tag:pilgrimapp.org,2026:walk/2026-07-10/offering</id>
+    <title>🗻 Shusshaka-ji</title>
+    <updated>2026-07-10T00:00:00Z</updated>
+    <link rel="alternate" href="https://pilgrimapp.org/walk"/>
+    <content type="html">&lt;p&gt;The cliff leans out to look at the plain. The duck does the same.&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>tag:pilgrimapp.org,2026:walk/2026-07-09/offering</id>
+    <title>🪵 Mandara-ji</title>
+    <updated>2026-07-09T00:00:00Z</updated>
+    <link rel="alternate" href="https://pilgrimapp.org/walk"/>
+    <content type="html">&lt;p&gt;An old camphor leans over the wall. Its shade arrives before the gate does.&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>tag:pilgrimapp.org,2026:walk/2026-07-08/offering</id>
+    <title>🪨 Iyadani-ji</title>
+    <updated>2026-07-08T00:00:00Z</updated>
+    <link rel="alternate" href="https://pilgrimapp.org/walk"/>
+    <content type="html">&lt;p&gt;Stairs climb the cliff. At the top, more stairs.&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>tag:pilgrimapp.org,2026:walk/2026-07-05/offering</id>
+    <title>🕯️ Jinne-in</title>
+    <updated>2026-07-05T00:00:00Z</updated>
+    <link rel="alternate" href="https://pilgrimapp.org/walk"/>
+    <content type="html">&lt;p&gt;An empty bowl on the altar. Nothing in it. That is what it holds.&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>tag:pilgrimapp.org,2026:walk/2026-07-03/offering</id>
+    <title>🌫️ Unpen-ji</title>
+    <updated>2026-07-03T00:00:00Z</updated>
+    <link rel="alternate" href="https://pilgrimapp.org/walk"/>
+    <content type="html">&lt;p&gt;Mist goes up the mountain. Rain comes down. The same water, going both ways.&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>tag:pilgrimapp.org,2026:walk/2026-06-30/offering</id>
+    <title>⛩️ Kichijo-ji</title>
+    <updated>2026-06-30T00:00:00Z</updated>
+    <link rel="alternate" href="https://pilgrimapp.org/walk"/>
+    <content type="html">&lt;p&gt;Marks scratched on the gatepost. Alone, nothing. Strung together, a road.&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>tag:pilgrimapp.org,2026:walk/2026-06-27/offering</id>
+    <title>🍃 Koon-ji</title>
+    <updated>2026-06-27T00:00:00Z</updated>
+    <link rel="alternate" href="https://pilgrimapp.org/walk"/>
+    <content type="html">&lt;p&gt;Wind fills the empty robe on the line. Nothing inside. Still it moves.&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>tag:pilgrimapp.org,2026:walk/2026-06-26/offering</id>
+    <title>🌫️ Yokomine-ji</title>
+    <updated>2026-06-26T00:00:00Z</updated>
+    <link rel="alternate" href="https://pilgrimapp.org/walk"/>
+    <content type="html">&lt;p&gt;Fog swallows the mountain. The stone steps climb into it and do not stop.&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>tag:pilgrimapp.org,2026:walk/2026-06-24/offering</id>
+    <title>🌿 Senyu-ji</title>
+    <updated>2026-06-24T00:00:00Z</updated>
+    <link rel="alternate" href="https://pilgrimapp.org/walk"/>
+    <content type="html">&lt;p&gt;The trail forks. The duck steps off it, into the wet grass.&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>tag:pilgrimapp.org,2026:walk/2026-06-22/offering</id>
+    <title>💧 Taisan-ji</title>
+    <updated>2026-06-22T00:00:00Z</updated>
+    <link rel="alternate" href="https://pilgrimapp.org/walk"/>
+    <content type="html">&lt;p&gt;Steam off the kettle. It climbs, bends, falls back as rain.&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>tag:pilgrimapp.org,2026:walk/2026-06-17/offering</id>
+    <title>🪨 Ishite-ji</title>
+    <updated>2026-06-17T00:00:00Z</updated>
+    <link rel="alternate" href="https://pilgrimapp.org/walk"/>
+    <content type="html">&lt;p&gt;A stone in a closed hand. The hand opens on its own. The stone stays.&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>tag:pilgrimapp.org,2026:walk/2026-06-16/offering</id>
+    <title>🌾 Hanta-ji</title>
+    <updated>2026-06-16T00:00:00Z</updated>
+    <link rel="alternate" href="https://pilgrimapp.org/walk"/>
+    <content type="html">&lt;p&gt;Rice cools in the bowl. A sparrow takes a grain. The bowl does not grow lighter.&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>tag:pilgrimapp.org,2026:walk/2026-06-15/offering</id>
+    <title>🌿 Jodo-ji</title>
+    <updated>2026-06-15T00:00:00Z</updated>
+    <link rel="alternate" href="https://pilgrimapp.org/walk"/>
+    <content type="html">&lt;p&gt;A seed on the temple step. No hand placed it. Green already in the crack.&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>tag:pilgrimapp.org,2026:walk/2026-06-14/offering</id>
+    <title>💧 Sairin-ji</title>
+    <updated>2026-06-14T00:00:00Z</updated>
+    <link rel="alternate" href="https://pilgrimapp.org/walk"/>
+    <content type="html">&lt;p&gt;Pines stand at the gate. A well holds the sky. The water does not reach for it.&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>tag:pilgrimapp.org,2026:walk/2026-06-13/offering</id>
+    <title>〰️ Yasaka-ji</title>
+    <updated>2026-06-13T00:00:00Z</updated>
+    <link rel="alternate" href="https://pilgrimapp.org/walk"/>
+    <content type="html">&lt;p&gt;A broom leans on the gate. The gravel lies even. No one tends it now.&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>tag:pilgrimapp.org,2026:walk/2026-06-11/offering</id>
+    <title>🪨 Iwaya-ji</title>
+    <updated>2026-06-11T00:00:00Z</updated>
+    <link rel="alternate" href="https://pilgrimapp.org/walk"/>
+    <content type="html">&lt;p&gt;A hall clings to the cliff. The cliff holds the mountain. No one holds the cliff.&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>tag:pilgrimapp.org,2026:walk/2026-06-10/offering</id>
+    <title>🌿 Daiho-ji</title>
+    <updated>2026-06-10T00:00:00Z</updated>
+    <link rel="alternate" href="https://pilgrimapp.org/walk"/>
+    <content type="html">&lt;p&gt;A cedar holds the slope. It asks the slope for nothing.&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>tag:pilgrimapp.org,2026:walk/2026-06-08/offering</id>
+    <title>🌧️ Butsumoku-ji</title>
+    <updated>2026-06-08T00:00:00Z</updated>
+    <link rel="alternate" href="https://pilgrimapp.org/walk"/>
+    <content type="html">&lt;p&gt;Rain on one tile, then the next. The roof does not hurry to finish.&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>tag:pilgrimapp.org,2026:walk/2026-06-06/offering</id>
+    <title>💧 Kanjizai-ji</title>
+    <updated>2026-06-06T00:00:00Z</updated>
+    <link rel="alternate" href="https://pilgrimapp.org/walk"/>
+    <content type="html">&lt;p&gt;Stream meets stream below the gate. Neither asks which is older. The water knows.&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>tag:pilgrimapp.org,2026:walk/2026-06-04/offering</id>
+    <title>🕯️ Kongofuku-ji</title>
+    <updated>2026-06-04T00:00:00Z</updated>
+    <link rel="alternate" href="https://pilgrimapp.org/walk"/>
+    <content type="html">&lt;p&gt;A lighthouse turns. No ship asks for it. The dark keeps coming.&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>tag:pilgrimapp.org,2026:walk/2026-06-02/offering</id>
+    <title>🌧️ Shoryu-ji</title>
+    <updated>2026-06-02T00:00:00Z</updated>
+    <link rel="alternate" href="https://pilgrimapp.org/walk"/>
+    <content type="html">&lt;p&gt;Rain falls into the sea. Each drop vanishes where it lands. The sea does not fill.&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>tag:pilgrimapp.org,2026:walk/2026-06-01/offering</id>
+    <title>🪨 Kiyotaki-ji</title>
+    <updated>2026-06-01T00:00:00Z</updated>
+    <link rel="alternate" href="https://pilgrimapp.org/walk"/>
+    <content type="html">&lt;p&gt;The stone step is worn smooth. Each foot finds the hollow the last foot leaves.&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>tag:pilgrimapp.org,2026:walk/2026-05-30/offering</id>
+    <title>☁️ Sekkei-ji</title>
+    <updated>2026-05-30T00:00:00Z</updated>
+    <link rel="alternate" href="https://pilgrimapp.org/walk"/>
+    <content type="html">&lt;p&gt;A feather drops on the stones. The wind takes it. Nothing here asks to be carried.&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>tag:pilgrimapp.org,2026:walk/2026-05-28/offering</id>
+    <title>🍃 Chikurin-ji</title>
+    <updated>2026-05-28T00:00:00Z</updated>
+    <link rel="alternate" href="https://pilgrimapp.org/walk"/>
+    <content type="html">&lt;p&gt;Light through bamboo. The shadows move. The bamboo does not.&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>tag:pilgrimapp.org,2026:walk/2026-05-26/offering</id>
+    <title>🪵 Tosa Kokubun-ji</title>
+    <updated>2026-05-26T00:00:00Z</updated>
+    <link rel="alternate" href="https://pilgrimapp.org/walk"/>
+    <content type="html">&lt;p&gt;Cedar pillars hold the gate. A swallow turns inside the eaves. The wood does not move.&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>tag:pilgrimapp.org,2026:walk/2026-05-25/offering</id>
+    <title>🌫️ Dainichi-ji</title>
+    <updated>2026-05-25T00:00:00Z</updated>
+    <link rel="alternate" href="https://pilgrimapp.org/walk"/>
+    <content type="html">&lt;p&gt;Mist sits on the temple roof. The tiles stay where they are. No one asks them to.&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>tag:pilgrimapp.org,2026:walk/2026-05-22/offering</id>
+    <title>🐚 Shinsho-ji</title>
+    <updated>2026-05-22T00:00:00Z</updated>
+    <link rel="alternate" href="https://pilgrimapp.org/walk"/>
+    <content type="html">&lt;p&gt;Stone steps climb from the harbor. A boat returns. No hand on the tiller.&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>tag:pilgrimapp.org,2026:walk/2026-05-20/offering</id>
+    <title>🌧️ Yakuo-ji</title>
+    <updated>2026-05-20T00:00:00Z</updated>
+    <link rel="alternate" href="https://pilgrimapp.org/walk"/>
+    <content type="html">&lt;p&gt;Rain falls on the healing temple's steps. Coins darken under water. The stairs forget which year is which.&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>tag:pilgrimapp.org,2026:walk/2026-05-18/offering</id>
+    <title>🗻 Tairyu-ji</title>
+    <updated>2026-05-18T00:00:00Z</updated>
+    <link rel="alternate" href="https://pilgrimapp.org/walk"/>
+    <content type="html">&lt;p&gt;The cable car hums up the mountain. Empty. The dragon stays in its rock.&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>tag:pilgrimapp.org,2026:walk/2026-05-16/offering</id>
+    <title>💧 Tatsue-ji</title>
+    <updated>2026-05-16T00:00:00Z</updated>
+    <link rel="alternate" href="https://pilgrimapp.org/walk"/>
+    <content type="html">&lt;p&gt;The river moves. The reflected mountain does not. Both stay where they are.&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>tag:pilgrimapp.org,2026:walk/2026-05-14/offering</id>
+    <title>🌀 Ido-ji</title>
+    <updated>2026-05-14T00:00:00Z</updated>
+    <link rel="alternate" href="https://pilgrimapp.org/walk"/>
+    <content type="html">&lt;p&gt;The bucket goes down. Comes up. Goes down. Comes up. The well keeps it.&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>tag:pilgrimapp.org,2026:walk/2026-05-13/offering</id>
+    <title>🪷 Kannon-ji</title>
+    <updated>2026-05-13T00:00:00Z</updated>
+    <link rel="alternate" href="https://pilgrimapp.org/walk"/>
+    <content type="html">&lt;p&gt;A stone bowl of rainwater. Birds drink, then leave it for the sky.&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>tag:pilgrimapp.org,2026:walk/2026-05-12/offering</id>
+    <title>💧 Awa Kokubun-ji</title>
+    <updated>2026-05-12T00:00:00Z</updated>
+    <link rel="alternate" href="https://pilgrimapp.org/walk"/>
+    <content type="html">&lt;p&gt;A stone basin. The water inside holds the sky. Nothing else stirs.&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>tag:pilgrimapp.org,2026:walk/2026-05-11/offering</id>
+    <title>🌧️ Joraku-ji</title>
+    <updated>2026-05-11T00:00:00Z</updated>
+    <link rel="alternate" href="https://pilgrimapp.org/walk"/>
+    <content type="html">&lt;p&gt;The kanji say eternal happiness. The rain says nothing.&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>tag:pilgrimapp.org,2026:walk/2026-05-05/offering</id>
+    <title>🔔 Dainichi-ji</title>
+    <updated>2026-05-05T00:00:00Z</updated>
+    <link rel="alternate" href="https://pilgrimapp.org/walk"/>
+    <content type="html">&lt;p&gt;A bell here. A bell there. Same name on both gates.&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>tag:pilgrimapp.org,2026:walk/2026-05-03/offering</id>
+    <title>🪨 Shozan-ji</title>
+    <updated>2026-05-03T00:00:00Z</updated>
+    <link rel="alternate" href="https://pilgrimapp.org/walk"/>
+    <content type="html">&lt;p&gt;Stone steps, slick with rain. Moss fills what feet have worn.&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>tag:pilgrimapp.org,2026:walk/2026-05-02/offering</id>
+    <title>🌿 Fujii-dera</title>
+    <updated>2026-05-02T00:00:00Z</updated>
+    <link rel="alternate" href="https://pilgrimapp.org/walk"/>
+    <content type="html">&lt;p&gt;Wisteria over the gate. Bees enter, leave, enter again.&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>tag:pilgrimapp.org,2026:walk/2026-05-01/offering</id>
+    <title>☁️ Kirihata-ji</title>
+    <updated>2026-05-01T00:00:00Z</updated>
+    <link rel="alternate" href="https://pilgrimapp.org/walk"/>
+    <content type="html">&lt;p&gt;Cloth on the bench. The wind lifts one corner.&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>tag:pilgrimapp.org,2026:walk/2026-04-30/offering</id>
+    <title>💧 Horin-ji</title>
+    <updated>2026-04-30T00:00:00Z</updated>
+    <link rel="alternate" href="https://pilgrimapp.org/walk"/>
+    <content type="html">&lt;p&gt;Rain across the rooftiles. Each tile drinks once and holds nothing.&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>tag:pilgrimapp.org,2026:walk/2026-04-27/offering</id>
+    <title>🌫️ Anraku-ji</title>
+    <updated>2026-04-27T00:00:00Z</updated>
+    <link rel="alternate" href="https://pilgrimapp.org/walk"/>
+    <content type="html">&lt;p&gt;Steam rises from a stone basin. Nothing asks where it goes.&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>tag:pilgrimapp.org,2026:walk/2026-04-26/offering</id>
+    <title>🌧️ Jizo-ji</title>
+    <updated>2026-04-26T00:00:00Z</updated>
+    <link rel="alternate" href="https://pilgrimapp.org/walk"/>
+    <content type="html">&lt;p&gt;Rain finds the stone lantern. The lantern keeps its shape.&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>tag:pilgrimapp.org,2026:walk/2026-04-25/offering</id>
+    <title>🔔 Dainichi-ji</title>
+    <updated>2026-04-25T00:00:00Z</updated>
+    <link rel="alternate" href="https://pilgrimapp.org/walk"/>
+    <content type="html">&lt;p&gt;A bell. No wind. The bell waits.&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>tag:pilgrimapp.org,2026:walk/2026-04-24/offering</id>
+    <title>💧 Konsen-ji</title>
+    <updated>2026-04-24T00:00:00Z</updated>
+    <link rel="alternate" href="https://pilgrimapp.org/walk"/>
+    <content type="html">&lt;p&gt;A bucket by the well. The rope is old. The water is older.&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>tag:pilgrimapp.org,2026:walk/2026-04-23/offering</id>
+    <title>🌿 Gokuraku-ji</title>
+    <updated>2026-04-23T00:00:00Z</updated>
+    <link rel="alternate" href="https://pilgrimapp.org/walk"/>
+    <content type="html">&lt;p&gt;Moss on the step. Older than the step.&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>tag:pilgrimapp.org,2026:walk/2026-04-22/offering</id>
+    <title>⛩️ Ryozen-ji</title>
+    <updated>2026-04-22T00:00:00Z</updated>
+    <link rel="alternate" href="https://pilgrimapp.org/walk"/>
+    <content type="html">&lt;p&gt;The gate. The gate was always going to be open.&lt;/p&gt;</content>
+  </entry>
+</feed>

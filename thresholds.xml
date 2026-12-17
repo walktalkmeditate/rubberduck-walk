@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom">
+  <id>tag:pilgrimapp.org,2026:walk/thresholds</id>
+  <title>duck tabi</title>
+  <author><name>duck tabi</name></author>
+  <link rel="alternate" href="https://pilgrimapp.org/walk"/>
+  <link rel="self" href="https://cdn.jsdelivr.net/gh/walktalkmeditate/rubberduck-walk@main/thresholds.xml"/>
+  <updated>2026-12-16T00:00:00Z</updated>
+  <entry>
+    <id>tag:pilgrimapp.org,2026:walk/2026-12-16/threshold</id>
+    <title>💧 Kumano Nachi Taisha</title>
+    <updated>2026-12-16T00:00:00Z</updated>
+    <link rel="alternate" href="https://pilgrimapp.org/walk"/>
+    <content type="html">&lt;p&gt;White water falls behind the red pagoda. It never arrives. The duck sits down at the bottom.&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>tag:pilgrimapp.org,2026:walk/2026-12-09/threshold</id>
+    <title>⛩️ Takijiri-oji</title>
+    <updated>2026-12-09T00:00:00Z</updated>
+    <link rel="alternate" href="https://pilgrimapp.org/walk"/>
+    <content type="html">&lt;p&gt;Rivers meet below the shrine. Neither asks where to go. The duck climbs the stone steps.&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>tag:pilgrimapp.org,2026:walk/2026-07-29/threshold</id>
+    <title>🕯️ Kōya-san Okunoin</title>
+    <updated>2026-07-29T00:00:00Z</updated>
+    <link rel="alternate" href="https://pilgrimapp.org/walk"/>
+    <content type="html">&lt;p&gt;Cedars stand in rows. A lamp burns in daylight. No one comes to relight it.&lt;/p&gt;</content>
+  </entry>
+</feed>
