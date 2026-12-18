@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-17T13:04:21Z",
+  "updatedAt": "2026-12-18T13:03:56Z",
   "context": {
     "route": "kumano-kodo-nakahechi",
     "stage": 2,
@@ -8,20 +8,20 @@
   },
   "bullets": [
     {
-      "kind": "noticing",
-      "text": "cold enough this morning that the kettle steam hung at the window like it had nowhere else to be."
+      "kind": "feeling",
+      "text": "the kind of tired where the coat stays on indoors for a while."
     },
     {
       "kind": "walk",
-      "text": "🌾 second day resting at nachi. clear sky. a straw rope hangs across the top of the falls, and the water bows under it all day."
+      "text": "☁️ third day resting at nachi. low cloud sat on the head of the falls, and the water came pouring out of the gray."
     },
     {
       "kind": "doing",
-      "text": "rereading the same paragraph of a library book for the third night running. the bookmark has stopped pretending."
+      "text": "writing a grocery list on the back of last week's grocery list."
     },
     {
-      "kind": "silly",
-      "text": "it's always the left sock that goes missing. i've stopped asking it questions."
+      "kind": "noticing",
+      "text": "the neighbor's christmas lights blink in some pattern. three nights in, still can't crack it."
     }
   ]
 }
