@@ -4,7 +4,7 @@
   "name": "Kumano Kodō",
   "startedAt": "2026-12-09",
   "restedAt": "2026-12-16",
-  "lastDate": "2026-12-18",
+  "lastDate": "2026-12-21",
   "km": 36,
   "path": [
     [
@@ -30,6 +30,26 @@
   ],
   "entries": [
     {
+      "date": "2026-12-21",
+      "route": "kumano-kodo-nakahechi",
+      "stage": 2,
+      "stageName": "Kumano Nachi Taisha",
+      "coords": [
+        135.89017,
+        33.66858
+      ],
+      "kind": "meditation",
+      "glyph": "🌀",
+      "paragraphs": [
+        "Low sun on the spray: a small rainbow, and the whole falls passes through it."
+      ],
+      "ageDays": 0,
+      "weather": "clear, 6°C",
+      "heard": "the way is found in the emptiness and the emptiness is fasting of the heart",
+      "heardId": "dd0d6170",
+      "stageNameJa": "熊野那智大社"
+    },
+    {
       "date": "2026-12-18",
       "route": "kumano-kodo-nakahechi",
       "stage": 2,
@@ -43,7 +63,7 @@
       "paragraphs": [
         "Low cloud covers the head of the falls, and the water pours out of the gray."
       ],
-      "ageDays": 0,
+      "ageDays": 3,
       "weather": "overcast, 8°C",
       "heard": "think good, say good, do good",
       "heardId": "797213f0",
@@ -63,7 +83,7 @@
       "paragraphs": [
         "All day the water bows under a straw rope at the top of the falls."
       ],
-      "ageDays": 1,
+      "ageDays": 4,
       "weather": "clear, 11°C",
       "heard": "you are born from above",
       "heardId": "449c5807",
@@ -83,7 +103,7 @@
       "paragraphs": [
         "White water falls behind the red pagoda. It never arrives. The duck sits down at the bottom."
       ],
-      "ageDays": 2,
+      "ageDays": 5,
       "weather": "overcast, 10°C",
       "heard": "dharma changes as consciousness changes",
       "heardId": "c487c764",
@@ -103,7 +123,7 @@
       "paragraphs": [
         "allow me to be me; others to be others"
       ],
-      "ageDays": 3,
+      "ageDays": 6,
       "weather": "overcast, 12°C",
       "heardId": "8125a5a4",
       "stageNameJa": "熊野速玉大社"
@@ -122,7 +142,7 @@
       "paragraphs": [
         "time is relative especially in sleep"
       ],
-      "ageDays": 4,
+      "ageDays": 7,
       "weather": "light rain, 11°C",
       "kmFromStart": 36,
       "kmSinceLastEntry": 7.5,
@@ -143,7 +163,7 @@
       "paragraphs": [
         "Rain falls through the gate without asking. The duck waits to be asked."
       ],
-      "ageDays": 5,
+      "ageDays": 8,
       "weather": "light rain, 10°C",
       "kmFromStart": 28.5,
       "kmSinceLastEntry": 15.9,
@@ -165,7 +185,7 @@
       "paragraphs": [
         "desire and let go"
       ],
-      "ageDays": 6,
+      "ageDays": 9,
       "weather": "clear, 6°C",
       "kmFromStart": 12.6,
       "kmSinceLastEntry": 9,
@@ -186,7 +206,7 @@
       "paragraphs": [
         "Big camphors lean over a small shrine. A leaf lands on the duck. The duck is ground now."
       ],
-      "ageDays": 7,
+      "ageDays": 10,
       "weather": "clear, 10°C",
       "kmFromStart": 3.6,
       "kmSinceLastEntry": 3.6,
@@ -208,7 +228,7 @@
       "paragraphs": [
         "Cedar roots cross the trail like steps. The duck uses them as steps. Rain uses them as roots."
       ],
-      "ageDays": 8,
+      "ageDays": 11,
       "weather": "light rain, 14°C",
       "kmFromStart": 0,
       "kmSinceLastEntry": 0,
@@ -230,7 +250,7 @@
       "paragraphs": [
         "Rivers meet below the shrine. Neither asks where to go. The duck climbs the stone steps."
       ],
-      "ageDays": 9,
+      "ageDays": 12,
       "weather": "overcast, 13°C",
       "kmFromStart": 0,
       "heard": "where am I going to where I end up is there a difference?",
