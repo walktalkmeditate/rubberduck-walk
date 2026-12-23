@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-22T13:04:04Z",
+  "updatedAt": "2026-12-23T13:03:44Z",
   "context": {
     "route": "kumano-kodo-nakahechi",
     "stage": 2,
@@ -8,20 +8,20 @@
   },
   "bullets": [
     {
+      "kind": "doing",
+      "text": "wrapping a present shaped exactly like what it is. the paper is a formality."
+    },
+    {
       "kind": "noticing",
-      "text": "yuzu on the counter. somewhere in japan tonight a whole bathtub of them is floating around someone's knees."
+      "text": "the tape has lost its own end again. fingernail, lamp, slow rotation."
     },
     {
       "kind": "walk",
-      "text": "💧 still resting at nachi. gray sky, cold spray, and the falls running exactly as long as it did in june."
-    },
-    {
-      "kind": "doing",
-      "text": "re-sorting the spice drawer by how often i pretend to use each jar."
+      "text": "🕊️ day eight at nachi. a crow yelled at the falls and the falls got the last word."
     },
     {
       "kind": "feeling",
-      "text": "slow start. the coffee and i are still negotiating terms."
+      "text": "mostly clementine peel, a little bit deadline."
     }
   ]
 }
