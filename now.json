@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-23T13:03:44Z",
+  "updatedAt": "2026-12-24T13:04:02Z",
   "context": {
     "route": "kumano-kodo-nakahechi",
     "stage": 2,
@@ -8,20 +8,20 @@
   },
   "bullets": [
     {
-      "kind": "doing",
-      "text": "wrapping a present shaped exactly like what it is. the paper is a formality."
-    },
-    {
-      "kind": "noticing",
-      "text": "the tape has lost its own end again. fingernail, lamp, slow rotation."
+      "kind": "silly",
+      "text": "santa's plate is already down one cookie. i am leading the investigation with my mouth full."
     },
     {
       "kind": "walk",
-      "text": "🕊️ day seven at nachi. a crow yelled at the falls and the falls got the last word."
+      "text": "∞ day eight at nachi. a kid told the falls to stop, and an old man looked up to see if it worked."
     },
     {
-      "kind": "feeling",
-      "text": "mostly clementine peel, a little bit deadline."
+      "kind": "noticing",
+      "text": "full moon on christmas eve. somebody left the big light on."
+    },
+    {
+      "kind": "doing",
+      "text": "simmering a stock out of every vegetable that missed its chance this week."
     }
   ]
 }
