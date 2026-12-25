@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-24T13:04:02Z",
+  "updatedAt": "2026-12-25T13:03:48Z",
   "context": {
     "route": "kumano-kodo-nakahechi",
     "stage": 2,
@@ -8,20 +8,20 @@
   },
   "bullets": [
     {
-      "kind": "silly",
-      "text": "santa's plate is already down one cookie. i am leading the investigation with my mouth full."
-    },
-    {
-      "kind": "walk",
-      "text": "∞ day eight at nachi. a kid told the falls to stop, and an old man looked up to see if it worked."
-    },
-    {
       "kind": "noticing",
-      "text": "full moon on christmas eve. somebody left the big light on."
+      "text": "the street is so quiet this morning that one new scooter counts as traffic."
     },
     {
       "kind": "doing",
-      "text": "simmering a stock out of every vegetable that missed its chance this week."
+      "text": "flattening boxes in my socks. the smallest present came in the largest one."
+    },
+    {
+      "kind": "walk",
+      "text": "〰️ day nine at nachi. the falls is so loud that two people had to stand nose to nose to keep arguing."
+    },
+    {
+      "kind": "feeling",
+      "text": "one chocolate orange in and it isn't even eight. no regrets, some foil."
     }
   ]
 }
