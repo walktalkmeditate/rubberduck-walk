@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-27T13:03:37Z",
+  "updatedAt": "2026-12-28T13:03:43Z",
   "context": {
     "route": "kumano-kodo-nakahechi",
     "stage": 2,
@@ -8,20 +8,20 @@
   },
   "bullets": [
     {
-      "kind": "doing",
-      "text": "peeling the price sticker off a mug in one piece. nobody talk to me."
-    },
-    {
-      "kind": "noticing",
-      "text": "a christmas tree already out on the curb, one ornament still riding along."
+      "kind": "silly",
+      "text": "the gym bag by the door has started making eye contact. it can wait for january like everybody else."
     },
     {
       "kind": "walk",
-      "text": "🪵 day eleven at nachi. one degree, overcast. a twig held on at the lip of the falls, then set a valley record."
+      "text": "◯ day twelve at nachi. clear, four degrees. somebody took the falls' picture and it held still, but only on the little screen."
+    },
+    {
+      "kind": "doing",
+      "text": "testing every pen in the drawer on the back of one envelope. the dead ones go back in, out of loyalty."
     },
     {
       "kind": "feeling",
-      "text": "sunday-shaped. two blankets deep, one foot out for steering."
+      "text": "monday in name only. slept like a dropped coat."
     }
   ]
 }
