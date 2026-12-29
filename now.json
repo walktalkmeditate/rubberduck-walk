@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-28T13:03:43Z",
+  "updatedAt": "2026-12-29T13:03:42Z",
   "context": {
     "route": "kumano-kodo-nakahechi",
     "stage": 2,
@@ -8,20 +8,20 @@
   },
   "bullets": [
     {
-      "kind": "silly",
-      "text": "the gym bag by the door has started making eye contact. it can wait for january like everybody else."
-    },
-    {
-      "kind": "walk",
-      "text": "◯ day twelve at nachi. clear, four degrees. somebody took the falls' picture and it held still, but only on the little screen."
-    },
-    {
-      "kind": "doing",
-      "text": "testing every pen in the drawer on the back of one envelope. the dead ones go back in, out of loyalty."
+      "kind": "noticing",
+      "text": "next year's calendar is leaning against this year's. they haven't been introduced."
     },
     {
       "kind": "feeling",
-      "text": "monday in name only. slept like a dropped coat."
+      "text": "tuesday, according to the trash truck. i'm taking its word."
+    },
+    {
+      "kind": "walk",
+      "text": "🕯️ day thirteen at nachi. clear, four degrees. the last lamp went off for the night. nobody has found the switch for the falls."
+    },
+    {
+      "kind": "silly",
+      "text": "one string of lights blinks out of time with the others. clearly the drummer."
     }
   ]
 }
