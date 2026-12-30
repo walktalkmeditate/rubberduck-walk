@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-29T13:03:42Z",
+  "updatedAt": "2026-12-30T13:03:43Z",
   "context": {
     "route": "kumano-kodo-nakahechi",
     "stage": 2,
@@ -8,20 +8,20 @@
   },
   "bullets": [
     {
-      "kind": "noticing",
-      "text": "next year's calendar is leaning against this year's. they haven't been introduced."
-    },
-    {
-      "kind": "feeling",
-      "text": "tuesday, according to the trash truck. i'm taking its word."
+      "kind": "doing",
+      "text": "eating the last of the cookies so january has nothing on me."
     },
     {
       "kind": "walk",
-      "text": "🕯️ day thirteen at nachi. clear, four degrees. the last lamp went off for the night. nobody has found the switch for the falls."
+      "text": "🕊️ day fourteen at nachi. overcast, five degrees. under the little bridge a wagtail stepped over the whole falls and kept its feet dry."
     },
     {
-      "kind": "silly",
-      "text": "one string of lights blinks out of time with the others. clearly the drummer."
+      "kind": "noticing",
+      "text": "a neighbor is sweeping the front step for the new year. the leaves are waiting on the next step down."
+    },
+    {
+      "kind": "feeling",
+      "text": "wednesday with its shoes off. the year is mostly packed."
     }
   ]
 }
