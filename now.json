@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-31T13:03:42Z",
+  "updatedAt": "2027-01-01T13:03:33Z",
   "context": {
     "route": "kumano-kodo-nakahechi",
     "stage": 2,
@@ -8,20 +8,20 @@
   },
   "bullets": [
     {
-      "kind": "silly",
-      "text": "the two calendars have finally been introduced. one of them isn't staying for dinner."
-    },
-    {
       "kind": "noticing",
-      "text": "the neighbor's leaves made it one step down. they'll be swept next year."
+      "text": "one party hat in the gutter, still at a good angle."
     },
     {
       "kind": "walk",
-      "text": "🔔 day fifteen at nachi. overcast, eight degrees. the temple bell counted out the old year. the falls lost count at the first drop."
+      "text": "🌫️ day sixteen at nachi. clear, one degree. everyone's breath was going up. the falls met it halfway, going down."
+    },
+    {
+      "kind": "silly",
+      "text": "the gym bag has seen the date. neither of us is bringing it up."
     },
     {
       "kind": "feeling",
-      "text": "thursday in its good shirt. planning to be asleep well before the year is."
+      "text": "friday, brand new, tags still on. moving slowly so as not to crease it."
     }
   ]
 }
