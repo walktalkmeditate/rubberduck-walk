@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2027-01-01T13:03:33Z",
+  "updatedAt": "2027-01-02T13:03:38Z",
   "context": {
     "route": "kumano-kodo-nakahechi",
     "stage": 2,
@@ -8,20 +8,20 @@
   },
   "bullets": [
     {
-      "kind": "noticing",
-      "text": "one party hat in the gutter, still at a good angle."
-    },
-    {
-      "kind": "walk",
-      "text": "🌫️ day sixteen at nachi. clear, one degree. everyone's breath was going up. the falls met it halfway, going down."
-    },
-    {
-      "kind": "silly",
-      "text": "the gym bag has seen the date. neither of us is bringing it up."
+      "kind": "doing",
+      "text": "wrote the wrong year on the first thing i dated. turned the six into a small bird and moved on."
     },
     {
       "kind": "feeling",
-      "text": "friday, brand new, tags still on. moving slowly so as not to crease it."
+      "text": "saturday with nowhere to be. the good kind of lost sock."
+    },
+    {
+      "kind": "walk",
+      "text": "△ day seventeen at nachi. clear, two degrees. icicles on the rock beside the falls. some of the water has found a seat."
+    },
+    {
+      "kind": "noticing",
+      "text": "a runner in very new shoes, walking."
     }
   ]
 }
